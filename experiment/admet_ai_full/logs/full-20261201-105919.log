@@ -1,0 +1,353 @@
+PIPELINE prediction
+REPORT benchmark_complete_waiting_for_estimate_report
+PROGRESS 1 1024 / 50000 RSS_GiB 1.31
+PROGRESS 1 11264 / 50000 RSS_GiB 1.35
+PROGRESS 1 21504 / 50000 RSS_GiB 1.36
+PROGRESS 1 31744 / 50000 RSS_GiB 1.36
+PROGRESS 1 41984 / 50000 RSS_GiB 1.36
+BATCH_DONE {"batch": 1, "file": "part-000001.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "df37c67afbb81c1a100bbc9f246554168618eb5b44f4a26766b623c610eb5569", "sha256": "fe9f8d38ccf7575b0ce4e733182f846585221c239d397254f88283c642af2639", "bytes": 29270646, "prediction_seconds": 509.1541384000593, "processing_seconds": 513.494070200104, "batch_assembly_seconds": 0.8248503000068013, "current_attempt_wall_seconds": 519.4768191000039, "peak_process_tree_RSS_bytes": 1483681792, "peak_cuda_allocated_bytes": 49616384, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T02:08:03.803512+00:00"}
+PROGRESS 2 1024 / 50000 RSS_GiB 1.41
+REPORT running
+PROGRESS 2 11264 / 50000 RSS_GiB 1.4
+PROGRESS 2 21504 / 50000 RSS_GiB 1.4
+PROGRESS 2 31744 / 50000 RSS_GiB 1.4
+PROGRESS 2 41984 / 50000 RSS_GiB 1.41
+BATCH_DONE {"batch": 2, "file": "part-000002.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "55f2cd7a0d7c12ea83a5f832128a9d588a165c5ab0721ebc625beb918b52893f", "sha256": "1e643e6cb4a7b602998ac93bd7058c64fa51de856668a75465a5e9c03c432faa", "bytes": 29308197, "prediction_seconds": 510.5924373000162, "processing_seconds": 514.9209155999852, "batch_assembly_seconds": 0.8091866999893682, "current_attempt_wall_seconds": 520.7878121999966, "peak_process_tree_RSS_bytes": 1517137920, "peak_cuda_allocated_bytes": 50474496, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T02:16:44.716615+00:00"}
+PROGRESS 3 1024 / 50000 RSS_GiB 1.42
+REPORT running
+PROGRESS 3 11264 / 50000 RSS_GiB 1.42
+PROGRESS 3 21504 / 50000 RSS_GiB 1.42
+PROGRESS 3 31744 / 50000 RSS_GiB 1.42
+PROGRESS 3 41984 / 50000 RSS_GiB 1.43
+BATCH_DONE {"batch": 3, "file": "part-000003.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "5fcbc8391f66997fcfd959027f8f9aff7f9fed63c2b7249b73644b0b860665ec", "sha256": "9bbbf1d3c5d62ca3ebbe5cbac4eb10bb9676f998ce035efcdd9905dc7664a778", "bytes": 29074309, "prediction_seconds": 536.8909621999628, "processing_seconds": 541.323460999949, "batch_assembly_seconds": 0.8467541999998502, "current_attempt_wall_seconds": 547.3948215000128, "peak_process_tree_RSS_bytes": 1550577664, "peak_cuda_allocated_bytes": 52210176, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T02:25:52.240512+00:00"}
+PROGRESS 4 1024 / 50000 RSS_GiB 1.43
+REPORT running
+PROGRESS 4 11264 / 50000 RSS_GiB 1.43
+PROGRESS 4 21504 / 50000 RSS_GiB 1.43
+PROGRESS 4 31744 / 50000 RSS_GiB 1.43
+PROGRESS 4 41984 / 50000 RSS_GiB 1.43
+BATCH_DONE {"batch": 4, "file": "part-000004.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "5f831b797394d1f9725c3eadf82b3905ae421905a9c2b1fbab67e280ac11b15f", "sha256": "6402275ba0752458d029b78d12731b75ec15a3de67ce2294b483a59c037776c4", "bytes": 29204673, "prediction_seconds": 546.0613176000334, "processing_seconds": 550.2235229000362, "batch_assembly_seconds": 0.8469124999974156, "current_attempt_wall_seconds": 556.3774847999885, "peak_process_tree_RSS_bytes": 1550577664, "peak_cuda_allocated_bytes": 52870656, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T02:35:08.739087+00:00"}
+PROGRESS 5 1024 / 50000 RSS_GiB 1.44
+REPORT running
+PROGRESS 5 11264 / 50000 RSS_GiB 1.44
+PROGRESS 5 21504 / 50000 RSS_GiB 1.44
+PROGRESS 5 31744 / 50000 RSS_GiB 1.44
+PROGRESS 5 41984 / 50000 RSS_GiB 1.44
+BATCH_DONE {"batch": 5, "file": "part-000005.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "cb5edb987dbdb0ba9fd52525d06edd39802d5ffb1440dff0eb48312c4670b176", "sha256": "9acca3bc1f76b553d4a3038427742ac24e60b2c68b6057a84386d2c3aa8507d1", "bytes": 29519631, "prediction_seconds": 523.9246953999391, "processing_seconds": 527.9753688999481, "batch_assembly_seconds": 0.8070244999980787, "current_attempt_wall_seconds": 533.8078775000031, "peak_process_tree_RSS_bytes": 1554608128, "peak_cuda_allocated_bytes": 52356096, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T02:44:02.678546+00:00"}
+PROGRESS 6 1024 / 50000 RSS_GiB 1.46
+REPORT running
+PROGRESS 6 11264 / 50000 RSS_GiB 1.45
+PROGRESS 6 21504 / 50000 RSS_GiB 1.45
+PROGRESS 6 31744 / 50000 RSS_GiB 1.45
+PROGRESS 6 41984 / 50000 RSS_GiB 1.45
+BATCH_DONE {"batch": 6, "file": "part-000006.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "1c21958520ac96d004b17e3509a7dda5e0f613987c5190692db1f4af75ef0aca", "sha256": "692433e19101416056a2f2ee61d613df3f6ec9d87ad8335a92284fe5e0e42c70", "bytes": 29473256, "prediction_seconds": 534.6456093000306, "processing_seconds": 538.7292238000082, "batch_assembly_seconds": 0.828700400001253, "current_attempt_wall_seconds": 544.6625857000035, "peak_process_tree_RSS_bytes": 1566191616, "peak_cuda_allocated_bytes": 52235264, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T02:53:07.473299+00:00"}
+PROGRESS 7 1024 / 50000 RSS_GiB 1.46
+REPORT running
+PROGRESS 7 11264 / 50000 RSS_GiB 1.45
+PROGRESS 7 21504 / 50000 RSS_GiB 1.45
+PROGRESS 7 31744 / 50000 RSS_GiB 1.45
+PROGRESS 7 41984 / 50000 RSS_GiB 1.45
+BATCH_DONE {"batch": 7, "file": "part-000007.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "a8b93e51bfc6ccff3e237d0e36dd1b582de8d50da38a5c1c4786984c5fe63e19", "sha256": "cd04b4398b2274acd746118a34a1ad2de00546d19b957bf032840ac73855f999", "bytes": 29550858, "prediction_seconds": 518.9064087999868, "processing_seconds": 523.0618523999728, "batch_assembly_seconds": 0.8194793000002392, "current_attempt_wall_seconds": 528.9750198000111, "peak_process_tree_RSS_bytes": 1569095680, "peak_cuda_allocated_bytes": 52538880, "peak_cuda_reserved_bytes": 71303168, "completed_utc": "2026-12-01T03:01:56.586180+00:00"}
+PROGRESS 8 1024 / 50000 RSS_GiB 1.45
+REPORT running
+PROGRESS 8 11264 / 50000 RSS_GiB 1.45
+PROGRESS 8 21504 / 50000 RSS_GiB 1.45
+PROGRESS 8 31744 / 50000 RSS_GiB 1.45
+PROGRESS 8 41984 / 50000 RSS_GiB 1.46
+BATCH_DONE {"batch": 8, "file": "part-000008.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "4330706ea15d01f15d2039b3e6870196d3b64a93ff7a9fdbd2c111ff24c0f776", "sha256": "75c9418ebfd7b28c35d8942a3f803a1ae709b85e82944fd069f5851736c60368", "bytes": 29373740, "prediction_seconds": 523.9991822000302, "processing_seconds": 528.2739984999789, "batch_assembly_seconds": 0.8186082000029273, "current_attempt_wall_seconds": 534.1786923000036, "peak_process_tree_RSS_bytes": 1575436288, "peak_cuda_allocated_bytes": 50631168, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T03:10:50.882641+00:00"}
+PROGRESS 9 1024 / 50000 RSS_GiB 1.46
+REPORT running
+PROGRESS 9 11264 / 50000 RSS_GiB 1.46
+PROGRESS 9 21504 / 50000 RSS_GiB 1.46
+PROGRESS 9 31744 / 50000 RSS_GiB 1.46
+PROGRESS 9 41984 / 50000 RSS_GiB 1.46
+BATCH_DONE {"batch": 9, "file": "part-000009.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "aa2bd32113d46b8a7eee9ed1513f6c95af0e849dcd2d6cb89ba39421653d6888", "sha256": "9de724c0e5439eab1a3d26de42f25c4968cf7ae66c0dcd3d6211107e19e41748", "bytes": 29348739, "prediction_seconds": 514.3515810000245, "processing_seconds": 518.6460814000893, "batch_assembly_seconds": 0.8425217999902088, "current_attempt_wall_seconds": 524.6169752999995, "peak_process_tree_RSS_bytes": 1580851200, "peak_cuda_allocated_bytes": 52400640, "peak_cuda_reserved_bytes": 71303168, "completed_utc": "2026-12-01T03:19:35.629609+00:00"}
+PROGRESS 10 1024 / 50000 RSS_GiB 1.47
+REPORT running
+PROGRESS 10 11264 / 50000 RSS_GiB 1.46
+PROGRESS 10 21504 / 50000 RSS_GiB 1.46
+PROGRESS 10 31744 / 50000 RSS_GiB 1.46
+PROGRESS 10 41984 / 50000 RSS_GiB 1.46
+BATCH_DONE {"batch": 10, "file": "part-000010.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "892f44cf3bd7c391a4c1993d1648be63b2d3fe5f0d8119af598844f2686d3f76", "sha256": "3f566d25f396799c1798c9a15c18ea3d0bbfeb3c875feff1889116ce57eb9885", "bytes": 29345977, "prediction_seconds": 523.2824911000062, "processing_seconds": 527.3884507999173, "batch_assembly_seconds": 0.8153620000084629, "current_attempt_wall_seconds": 533.3101764000021, "peak_process_tree_RSS_bytes": 1580851200, "peak_cuda_allocated_bytes": 52470272, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T03:28:29.062943+00:00"}
+PROGRESS 11 1024 / 50000 RSS_GiB 1.47
+REPORT running
+PROGRESS 11 11264 / 50000 RSS_GiB 1.47
+PROGRESS 11 21504 / 50000 RSS_GiB 1.47
+PROGRESS 11 31744 / 50000 RSS_GiB 1.47
+PROGRESS 11 41984 / 50000 RSS_GiB 1.47
+BATCH_DONE {"batch": 11, "file": "part-000011.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "195a662c17762bde34d0b5b2e22fcab149e63db4a9e705d6509788659ed7aefe", "sha256": "16721332d235899c820977e2c184df48ad435f082dead0a07b344280c9039154", "bytes": 29266154, "prediction_seconds": 541.386569099981, "processing_seconds": 545.6405566000612, "batch_assembly_seconds": 0.8148069000017131, "current_attempt_wall_seconds": 551.6887716999918, "peak_process_tree_RSS_bytes": 1585479680, "peak_cuda_allocated_bytes": 53662720, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T03:37:40.868466+00:00"}
+PROGRESS 12 1024 / 50000 RSS_GiB 1.47
+REPORT running
+PROGRESS 12 11264 / 50000 RSS_GiB 1.47
+PROGRESS 12 21504 / 50000 RSS_GiB 1.47
+PROGRESS 12 31744 / 50000 RSS_GiB 1.47
+PROGRESS 12 41984 / 50000 RSS_GiB 1.47
+BATCH_DONE {"batch": 12, "file": "part-000012.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "ab4d30c38bd10d2a2c8c1100671eea4821dcd770ed4395fc61dad3caf21ba3be", "sha256": "4adf436eb75c8b4339d5252d33d8fab18671cfce84ace82a2b5438eeead52102", "bytes": 29274698, "prediction_seconds": 537.5542562000337, "processing_seconds": 541.7267272999889, "batch_assembly_seconds": 0.8079943000047933, "current_attempt_wall_seconds": 547.7159973999951, "peak_process_tree_RSS_bytes": 1587130368, "peak_cuda_allocated_bytes": 52720640, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T03:46:48.716768+00:00"}
+PROGRESS 13 1024 / 50000 RSS_GiB 1.48
+REPORT running
+PROGRESS 13 11264 / 50000 RSS_GiB 1.47
+PROGRESS 13 21504 / 50000 RSS_GiB 1.47
+PROGRESS 13 31744 / 50000 RSS_GiB 1.47
+PROGRESS 13 41984 / 50000 RSS_GiB 1.47
+BATCH_DONE {"batch": 13, "file": "part-000013.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "3fbe3eb085d37d17a0c4b92b22413f330fd32bd6279ff2409606d72977c5fa4a", "sha256": "e2e21312bfce3aa95a418bf46d8d0ca2185c0bd98aec7e2b4956d664bcb67181", "bytes": 29350203, "prediction_seconds": 543.4051559999789, "processing_seconds": 547.5832912999904, "batch_assembly_seconds": 0.8137476999982027, "current_attempt_wall_seconds": 553.5758007999975, "peak_process_tree_RSS_bytes": 1589080064, "peak_cuda_allocated_bytes": 52575744, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T03:56:02.426984+00:00"}
+PROGRESS 14 1024 / 50000 RSS_GiB 1.48
+REPORT running
+PROGRESS 14 11264 / 50000 RSS_GiB 1.48
+PROGRESS 14 21504 / 50000 RSS_GiB 1.48
+PROGRESS 14 31744 / 50000 RSS_GiB 1.47
+PROGRESS 14 41984 / 50000 RSS_GiB 1.48
+BATCH_DONE {"batch": 14, "file": "part-000014.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "4570ed06b0d888f7a6b39d39fd3974935d78bfd047f081113ce2c434032e2e0a", "sha256": "91f93f77f11391088f78b4f05ddd50c332db7b2b538dfacf6556517fda30fd20", "bytes": 29477783, "prediction_seconds": 500.1129554999934, "processing_seconds": 504.2298616999469, "batch_assembly_seconds": 0.815772800007835, "current_attempt_wall_seconds": 510.2627141999983, "peak_process_tree_RSS_bytes": 1594703872, "peak_cuda_allocated_bytes": 52630016, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T04:04:32.821723+00:00"}
+PROGRESS 15 1024 / 50000 RSS_GiB 1.49
+REPORT running
+PROGRESS 15 11264 / 50000 RSS_GiB 1.48
+PROGRESS 15 21504 / 50000 RSS_GiB 1.48
+PROGRESS 15 31744 / 50000 RSS_GiB 1.48
+PROGRESS 15 41984 / 50000 RSS_GiB 1.48
+BATCH_DONE {"batch": 15, "file": "part-000015.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "67fc2a3a12140fe3da755d110c6bb8b8e71f463035c876ff445f9b8c9d8d7267", "sha256": "91c48a232ad4ad30533566ca85f5432b117845c249f4015b334f2b68bf56682f", "bytes": 29650324, "prediction_seconds": 535.668511800046, "processing_seconds": 539.870022800038, "batch_assembly_seconds": 0.7997933000006014, "current_attempt_wall_seconds": 545.8906878999987, "peak_process_tree_RSS_bytes": 1599070208, "peak_cuda_allocated_bytes": 52790784, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T04:13:38.828619+00:00"}
+PROGRESS 16 1024 / 50000 RSS_GiB 1.48
+REPORT running
+PROGRESS 16 11264 / 50000 RSS_GiB 1.48
+PROGRESS 16 21504 / 50000 RSS_GiB 1.48
+PROGRESS 16 31744 / 50000 RSS_GiB 1.48
+PROGRESS 16 41984 / 50000 RSS_GiB 1.48
+BATCH_DONE {"batch": 16, "file": "part-000016.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "c5e1b1f3275d5199d9bdd45b4bde6473b2aea3e329b110670fd6a0138f3f5f5e", "sha256": "226a7e2f21ebd99d5debeb2c92313a3a628e6b6e757f3876214a22c3c0e4d76b", "bytes": 29386085, "prediction_seconds": 521.7751863999729, "processing_seconds": 525.8851896999549, "batch_assembly_seconds": 0.8137296999921091, "current_attempt_wall_seconds": 531.855848399995, "peak_process_tree_RSS_bytes": 1606406144, "peak_cuda_allocated_bytes": 53947392, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T04:22:30.835877+00:00"}
+PROGRESS 17 1024 / 50000 RSS_GiB 1.49
+REPORT running
+PROGRESS 17 11264 / 50000 RSS_GiB 1.49
+PROGRESS 17 21504 / 50000 RSS_GiB 1.49
+PROGRESS 17 31744 / 50000 RSS_GiB 1.49
+PROGRESS 17 41984 / 50000 RSS_GiB 1.48
+BATCH_DONE {"batch": 17, "file": "part-000017.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "222036afead1ed1fa70b22a61147375d63e144511c383cb7d3085f1fbea69349", "sha256": "33bc711994f3bfed7459a73af735d0e0105bbf6aa943a236ab61453fbd465545", "bytes": 29096296, "prediction_seconds": 499.9075333999499, "processing_seconds": 503.96390089996567, "batch_assembly_seconds": 0.8383782000018982, "current_attempt_wall_seconds": 509.9635641999921, "peak_process_tree_RSS_bytes": 1606406144, "peak_cuda_allocated_bytes": 48603136, "peak_cuda_reserved_bytes": 71303168, "completed_utc": "2026-12-01T04:31:00.922628+00:00"}
+PROGRESS 18 1024 / 50000 RSS_GiB 1.49
+REPORT running
+PROGRESS 18 11264 / 50000 RSS_GiB 1.49
+PROGRESS 18 21504 / 50000 RSS_GiB 1.49
+PROGRESS 18 31744 / 50000 RSS_GiB 1.49
+PROGRESS 18 41984 / 50000 RSS_GiB 1.49
+BATCH_DONE {"batch": 18, "file": "part-000018.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "8ab382272dfd1af2d636d0ede307d2c75fdc66c7d1a7c8fd65124fa0e7ba642c", "sha256": "6fcb886acf15e08bea77c53b13eb841fb59bd04b8553991b0123eda1c9092131", "bytes": 28954008, "prediction_seconds": 487.4588833000453, "processing_seconds": 491.45344670003396, "batch_assembly_seconds": 0.8084278000023915, "current_attempt_wall_seconds": 497.41144429999986, "peak_process_tree_RSS_bytes": 1611091968, "peak_cuda_allocated_bytes": 47468032, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T04:39:18.464709+00:00"}
+PROGRESS 19 1024 / 50000 RSS_GiB 1.49
+REPORT running
+PROGRESS 19 11264 / 50000 RSS_GiB 1.49
+PROGRESS 19 21504 / 50000 RSS_GiB 1.49
+PROGRESS 19 31744 / 50000 RSS_GiB 1.49
+PROGRESS 19 41984 / 50000 RSS_GiB 1.49
+BATCH_DONE {"batch": 19, "file": "part-000019.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "a481ab30b427d44cae2bd624bf6be0362b0a42dac23925527f6d75dbd38eaa6d", "sha256": "5d94bf6c28fc7bef1a2b9bbff6cf0a651532aa60dc35b60909d5070bec9949d0", "bytes": 29058876, "prediction_seconds": 486.2027434000047, "processing_seconds": 490.23445759993047, "batch_assembly_seconds": 0.8084237000002759, "current_attempt_wall_seconds": 496.1740639000054, "peak_process_tree_RSS_bytes": 1611091968, "peak_cuda_allocated_bytes": 47649792, "peak_cuda_reserved_bytes": 71303168, "completed_utc": "2026-12-01T04:47:34.768500+00:00"}
+PROGRESS 20 1024 / 50000 RSS_GiB 1.49
+REPORT running
+PROGRESS 20 11264 / 50000 RSS_GiB 1.49
+PROGRESS 20 21504 / 50000 RSS_GiB 1.49
+PROGRESS 20 31744 / 50000 RSS_GiB 1.49
+PROGRESS 20 41984 / 50000 RSS_GiB 1.49
+BATCH_DONE {"batch": 20, "file": "part-000020.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "71701e6a0821e050276f9de02866379a860012b9285f9ade0291d95d2f61f3f7", "sha256": "33033ca147995d263df9e119b3b9f6ef91429fd4b21467e7e53b3c8e0e66e693", "bytes": 28970324, "prediction_seconds": 491.83018099999754, "processing_seconds": 495.84828300002846, "batch_assembly_seconds": 0.8144271999917692, "current_attempt_wall_seconds": 501.8773302999907, "peak_process_tree_RSS_bytes": 1613660160, "peak_cuda_allocated_bytes": 53300736, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T04:55:56.774816+00:00"}
+PROGRESS 21 1024 / 50000 RSS_GiB 1.51
+REPORT running
+PROGRESS 21 11264 / 50000 RSS_GiB 1.5
+PROGRESS 21 21504 / 50000 RSS_GiB 1.5
+PROGRESS 21 31744 / 50000 RSS_GiB 1.5
+PROGRESS 21 41984 / 50000 RSS_GiB 1.5
+BATCH_DONE {"batch": 21, "file": "part-000021.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "978861d08b86d42ffafb4e46151c757eae2d1cf5970f8b317dd634bef693f9a8", "sha256": "621f32e27b2758c11f3c0f5d9023dbe4fe15e25d8dd32696318f08906065e1f0", "bytes": 29104013, "prediction_seconds": 535.5056967999117, "processing_seconds": 539.6288285999035, "batch_assembly_seconds": 0.8092621999967378, "current_attempt_wall_seconds": 545.7402520000032, "peak_process_tree_RSS_bytes": 1618456576, "peak_cuda_allocated_bytes": 53401088, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T05:05:02.642209+00:00"}
+PROGRESS 22 1024 / 50000 RSS_GiB 1.5
+REPORT running
+PROGRESS 22 11264 / 50000 RSS_GiB 1.5
+PROGRESS 22 21504 / 50000 RSS_GiB 1.5
+PROGRESS 22 31744 / 50000 RSS_GiB 1.5
+PROGRESS 22 41984 / 50000 RSS_GiB 1.5
+BATCH_DONE {"batch": 22, "file": "part-000022.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "ea4f12ea405fcc613cb3eb7e316d011eb7d6f6b833e68d26c8f22428f1982207", "sha256": "e72a059dc1bf0aaa2d0fd099c2bfc89265a0c75d3e9df36f5752102f72ec4c19", "bytes": 28975620, "prediction_seconds": 526.9982595999463, "processing_seconds": 531.0614890999714, "batch_assembly_seconds": 0.8022873000008985, "current_attempt_wall_seconds": 537.201923200002, "peak_process_tree_RSS_bytes": 1619259392, "peak_cuda_allocated_bytes": 52833792, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T05:13:59.960117+00:00"}
+PROGRESS 23 1024 / 50000 RSS_GiB 1.51
+REPORT running
+PROGRESS 23 11264 / 50000 RSS_GiB 1.5
+PROGRESS 23 21504 / 50000 RSS_GiB 1.5
+PROGRESS 23 31744 / 50000 RSS_GiB 1.5
+PROGRESS 23 41984 / 50000 RSS_GiB 1.5
+BATCH_DONE {"batch": 23, "file": "part-000023.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "a0d38c365d3f9b63240a28c3b053c34c1648c93547b2758be0847ca635d8ae4b", "sha256": "dbfb62f43bb9a8c9b770f3ced37660679c0abb57ef13ac6e5052ffdd26f6838a", "bytes": 29166407, "prediction_seconds": 541.8618882999726, "processing_seconds": 545.9563654000522, "batch_assembly_seconds": 0.8144300999992993, "current_attempt_wall_seconds": 551.9209885000018, "peak_process_tree_RSS_bytes": 1626193920, "peak_cuda_allocated_bytes": 53430272, "peak_cuda_reserved_bytes": 71303168, "completed_utc": "2026-12-01T05:23:12.018210+00:00"}
+PROGRESS 24 1024 / 50000 RSS_GiB 1.5
+REPORT running
+PROGRESS 24 11264 / 50000 RSS_GiB 1.5
+PROGRESS 24 21504 / 50000 RSS_GiB 1.5
+PROGRESS 24 31744 / 50000 RSS_GiB 1.5
+PROGRESS 24 41984 / 50000 RSS_GiB 1.5
+BATCH_DONE {"batch": 24, "file": "part-000024.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "9c33ec426e20d12db2b8173e9ea1d3c1ccbc641fe7e65b8e63390fa8866e81c7", "sha256": "5189f9cb52fed77a3e01c9d69fe04556236456fe9a6d4b10d8bd4728a4f8511e", "bytes": 29133585, "prediction_seconds": 524.5276517999882, "processing_seconds": 528.574945699962, "batch_assembly_seconds": 0.8169942999957129, "current_attempt_wall_seconds": 534.4921800000011, "peak_process_tree_RSS_bytes": 1626193920, "peak_cuda_allocated_bytes": 52849664, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T05:32:06.638580+00:00"}
+PROGRESS 25 1024 / 50000 RSS_GiB 1.51
+REPORT running
+PROGRESS 25 11264 / 50000 RSS_GiB 1.51
+PROGRESS 25 21504 / 50000 RSS_GiB 1.51
+PROGRESS 25 31744 / 50000 RSS_GiB 1.51
+PROGRESS 25 41984 / 50000 RSS_GiB 1.51
+BATCH_DONE {"batch": 25, "file": "part-000025.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "82b79a82f0d8176d17a9fbcac71b9553f906dd16c97333a9f263ae86a1732332", "sha256": "4167bde474b79ef563bd448de9c28116e3f2e10a6889ad0ba065d5b9036048ca", "bytes": 29121116, "prediction_seconds": 552.3585348999914, "processing_seconds": 556.448896700007, "batch_assembly_seconds": 0.8156656999926781, "current_attempt_wall_seconds": 562.519687299995, "peak_process_tree_RSS_bytes": 1626558464, "peak_cuda_allocated_bytes": 55476224, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T05:41:29.295674+00:00"}
+PROGRESS 26 1024 / 50000 RSS_GiB 1.51
+REPORT running
+PROGRESS 26 11264 / 50000 RSS_GiB 1.51
+PROGRESS 26 21504 / 50000 RSS_GiB 1.51
+PROGRESS 26 31744 / 50000 RSS_GiB 1.51
+PROGRESS 26 41984 / 50000 RSS_GiB 1.51
+BATCH_DONE {"batch": 26, "file": "part-000026.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "117b2ba00741c1205a8d671a5b145a4beb426685a6b49535703adc5c7c6537df", "sha256": "27264250625a8fef4a44a3ebcf7bbb3da680b142df5c3f6bdaad9fc0ed0f99a9", "bytes": 29222391, "prediction_seconds": 580.8584652000136, "processing_seconds": 584.9367765000352, "batch_assembly_seconds": 0.8285465999942971, "current_attempt_wall_seconds": 590.9169762999954, "peak_process_tree_RSS_bytes": 1632817152, "peak_cuda_allocated_bytes": 55753216, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T05:51:20.361275+00:00"}
+PROGRESS 27 1024 / 50000 RSS_GiB 1.51
+REPORT running
+PROGRESS 27 11264 / 50000 RSS_GiB 1.51
+PROGRESS 27 21504 / 50000 RSS_GiB 1.51
+PROGRESS 27 31744 / 50000 RSS_GiB 1.51
+PROGRESS 27 41984 / 50000 RSS_GiB 1.51
+BATCH_DONE {"batch": 27, "file": "part-000027.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "73348a5602e8c193c7bc3554597796ac9d34cf15b46e2e0faca894f681fadcee", "sha256": "1369adbd66b3e78ffc68e6d81b16c8d8ef0457e0d2c2050af1dbcb6d06b30cff", "bytes": 29254212, "prediction_seconds": 590.4395748999959, "processing_seconds": 594.4581081000069, "batch_assembly_seconds": 0.8216524000017671, "current_attempt_wall_seconds": 600.5177204999927, "peak_process_tree_RSS_bytes": 1638465536, "peak_cuda_allocated_bytes": 56109056, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T06:01:21.005026+00:00"}
+PROGRESS 28 1024 / 50000 RSS_GiB 1.53
+REPORT running
+PROGRESS 28 11264 / 50000 RSS_GiB 1.52
+PROGRESS 28 21504 / 50000 RSS_GiB 1.52
+PROGRESS 28 31744 / 50000 RSS_GiB 1.52
+PROGRESS 28 41984 / 50000 RSS_GiB 1.52
+BATCH_DONE {"batch": 28, "file": "part-000028.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "5b5c9ef8fe36f173182546007dfe876b917278a563a4ebd88b334fc9b5039dec", "sha256": "9b55f0422c2e4cea8a43a5b5f033faf608f2f1f313cbd166269a15dd82da1bb6", "bytes": 29252108, "prediction_seconds": 591.8336527999782, "processing_seconds": 595.9326241999224, "batch_assembly_seconds": 0.8197795999876689, "current_attempt_wall_seconds": 602.0653406999918, "peak_process_tree_RSS_bytes": 1641123840, "peak_cuda_allocated_bytes": 56126976, "peak_cuda_reserved_bytes": 90177536, "completed_utc": "2026-12-01T06:11:23.201764+00:00"}
+PROGRESS 29 1024 / 50000 RSS_GiB 1.53
+REPORT running
+PROGRESS 29 11264 / 50000 RSS_GiB 1.52
+PROGRESS 29 21504 / 50000 RSS_GiB 1.52
+PROGRESS 29 31744 / 50000 RSS_GiB 1.52
+PROGRESS 29 41984 / 50000 RSS_GiB 1.52
+BATCH_DONE {"batch": 29, "file": "part-000029.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "dfa0d77de0025e2b205416a50af971b270afbbafb820d74f4d17efc0879bd17c", "sha256": "14ebb3efa52afdb89f678027618fce5f243889e03b1571f20bb446f5b534407c", "bytes": 29256864, "prediction_seconds": 590.2798406999646, "processing_seconds": 594.3872250999848, "batch_assembly_seconds": 0.8359474000026239, "current_attempt_wall_seconds": 600.3926557999948, "peak_process_tree_RSS_bytes": 1643872256, "peak_cuda_allocated_bytes": 55989248, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T06:21:23.739436+00:00"}
+PROGRESS 30 1024 / 50000 RSS_GiB 1.53
+REPORT running
+PROGRESS 30 11264 / 50000 RSS_GiB 1.52
+PROGRESS 30 21504 / 50000 RSS_GiB 1.52
+PROGRESS 30 31744 / 50000 RSS_GiB 1.52
+PROGRESS 30 41984 / 50000 RSS_GiB 1.52
+BATCH_DONE {"batch": 30, "file": "part-000030.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "fe90b86bdca3b25e23538dbf29aa6e56f0d725a180e39e3fe6fdac41662bd824", "sha256": "04ab39683426fab56ccfdafc7693d94ab76c2bb2a2eecf3c729c048c56e0c454", "bytes": 29250042, "prediction_seconds": 596.853014200009, "processing_seconds": 600.9111308999709, "batch_assembly_seconds": 0.8450721999979578, "current_attempt_wall_seconds": 607.0135047000076, "peak_process_tree_RSS_bytes": 1647616000, "peak_cuda_allocated_bytes": 56653312, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T06:31:30.877287+00:00"}
+PROGRESS 31 1024 / 50000 RSS_GiB 1.54
+REPORT running
+PROGRESS 31 11264 / 50000 RSS_GiB 1.53
+PROGRESS 31 21504 / 50000 RSS_GiB 1.53
+PROGRESS 31 31744 / 50000 RSS_GiB 1.53
+PROGRESS 31 41984 / 50000 RSS_GiB 1.53
+BATCH_DONE {"batch": 31, "file": "part-000031.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "f2567ef6d4f0bb220c304006fd458c952a0c72ae2885a3395262a55d98fe46da", "sha256": "4b72a2b1b9bbfbd010342e01379670f892d66549a89c5c7846b4ab76289c6a8f", "bytes": 29251495, "prediction_seconds": 593.5894406000443, "processing_seconds": 597.6439893999632, "batch_assembly_seconds": 0.8204404999996768, "current_attempt_wall_seconds": 603.7066691000073, "peak_process_tree_RSS_bytes": 1650409472, "peak_cuda_allocated_bytes": 56379392, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T06:41:34.733611+00:00"}
+PROGRESS 32 1024 / 50000 RSS_GiB 1.54
+REPORT running
+PROGRESS 32 11264 / 50000 RSS_GiB 1.53
+PROGRESS 32 21504 / 50000 RSS_GiB 1.53
+PROGRESS 32 31744 / 50000 RSS_GiB 1.53
+PROGRESS 32 41984 / 50000 RSS_GiB 1.53
+BATCH_DONE {"batch": 32, "file": "part-000032.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "5e7cb740fe178bf2c72315df50082c947bd46c4dfd3109d22437b564edde8d14", "sha256": "ec32cedcb1f1d7d058cf826fd89a5f91643b8b26fc50b3df8bc08525d1c071ea", "bytes": 29177475, "prediction_seconds": 574.9239555999666, "processing_seconds": 579.0008148999768, "batch_assembly_seconds": 0.8393556999944849, "current_attempt_wall_seconds": 585.0376433000056, "peak_process_tree_RSS_bytes": 1656156160, "peak_cuda_allocated_bytes": 56336896, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T06:51:19.914851+00:00"}
+PROGRESS 33 1024 / 50000 RSS_GiB 1.54
+REPORT running
+PROGRESS 33 11264 / 50000 RSS_GiB 1.53
+PROGRESS 33 21504 / 50000 RSS_GiB 1.53
+PROGRESS 33 31744 / 50000 RSS_GiB 1.53
+PROGRESS 33 41984 / 50000 RSS_GiB 1.53
+BATCH_DONE {"batch": 33, "file": "part-000033.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "49a807feacc36cf801fedb230361e5fe116dcc30a423024fa70464e84b8b59a2", "sha256": "93b1b8f762c0b4ecc1722307763b225c831c110ada26df0da0b189e8658dde5f", "bytes": 28934993, "prediction_seconds": 524.944446400099, "processing_seconds": 529.0358218000474, "batch_assembly_seconds": 0.8111716999992495, "current_attempt_wall_seconds": 535.12422350001, "peak_process_tree_RSS_bytes": 1656156160, "peak_cuda_allocated_bytes": 54454784, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T07:00:15.171593+00:00"}
+PROGRESS 34 1024 / 50000 RSS_GiB 1.53
+REPORT running
+PROGRESS 34 11264 / 50000 RSS_GiB 1.53
+PROGRESS 34 21504 / 50000 RSS_GiB 1.53
+PROGRESS 34 31744 / 50000 RSS_GiB 1.53
+PROGRESS 34 41984 / 50000 RSS_GiB 1.53
+BATCH_DONE {"batch": 34, "file": "part-000034.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "85ba9cf46aa65f86b645c22a5d8065d06a0648bcf917e5f63cd7cfe5269cd45a", "sha256": "73e555b41a41431a8d896e102249955e4edf86893f907c07f3d6b4131ab19670", "bytes": 28902254, "prediction_seconds": 513.4276977999834, "processing_seconds": 517.6216125000064, "batch_assembly_seconds": 0.8150217000074917, "current_attempt_wall_seconds": 523.6031555999944, "peak_process_tree_RSS_bytes": 1658642432, "peak_cuda_allocated_bytes": 53324800, "peak_cuda_reserved_bytes": 71303168, "completed_utc": "2026-12-01T07:08:58.912490+00:00"}
+PROGRESS 35 1024 / 50000 RSS_GiB 1.54
+REPORT running
+PROGRESS 35 11264 / 50000 RSS_GiB 1.54
+PROGRESS 35 21504 / 50000 RSS_GiB 1.54
+PROGRESS 35 31744 / 50000 RSS_GiB 1.54
+PROGRESS 35 41984 / 50000 RSS_GiB 1.54
+BATCH_DONE {"batch": 35, "file": "part-000035.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "4b5ea1c9134936dbc43eafb6cbc827a2260efb44d9afdbfab0f943db720019d1", "sha256": "aac1aec18145944792fbb048957904baed7b0176d73eac8d5b1fa11a7345ae43", "bytes": 28913593, "prediction_seconds": 515.323040000003, "processing_seconds": 519.5422417000227, "batch_assembly_seconds": 0.816230500000529, "current_attempt_wall_seconds": 525.4047911999951, "peak_process_tree_RSS_bytes": 1661874176, "peak_cuda_allocated_bytes": 53114368, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T07:17:44.449725+00:00"}
+PROGRESS 36 1024 / 50000 RSS_GiB 1.55
+REPORT running
+PROGRESS 36 11264 / 50000 RSS_GiB 1.54
+PROGRESS 36 21504 / 50000 RSS_GiB 1.54
+PROGRESS 36 31744 / 50000 RSS_GiB 1.54
+PROGRESS 36 41984 / 50000 RSS_GiB 1.54
+BATCH_DONE {"batch": 36, "file": "part-000036.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "91a931608a3dadff5d59196afb510b5ccd99ed4ad0d64ea94d60d3acdd4528f4", "sha256": "adf3937ac2c6fbb118fb2d1813226f578eee3caaaf4c7dfac3f95e6b8aad78f7", "bytes": 29104366, "prediction_seconds": 501.4238601000543, "processing_seconds": 505.5920094000612, "batch_assembly_seconds": 0.8165826999902492, "current_attempt_wall_seconds": 511.52263510000193, "peak_process_tree_RSS_bytes": 1666363392, "peak_cuda_allocated_bytes": 53439488, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T07:26:16.099889+00:00"}
+PROGRESS 37 1024 / 50000 RSS_GiB 1.55
+REPORT running
+PROGRESS 37 11264 / 50000 RSS_GiB 1.54
+PROGRESS 37 21504 / 50000 RSS_GiB 1.54
+PROGRESS 37 31744 / 50000 RSS_GiB 1.54
+PROGRESS 37 41984 / 50000 RSS_GiB 1.54
+BATCH_DONE {"batch": 37, "file": "part-000037.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "28e1c89ac80cf35f34344d854fbeb34b0f7a3f8f046165faea27baa552158dc8", "sha256": "ea73c547a7e23518b4225aab3ea3584a91bb950484fc48d66c6e8d68bc600ae5", "bytes": 29018155, "prediction_seconds": 513.280898699988, "processing_seconds": 517.7494457000139, "batch_assembly_seconds": 0.8193710999912582, "current_attempt_wall_seconds": 523.8165159999917, "peak_process_tree_RSS_bytes": 1667276800, "peak_cuda_allocated_bytes": 52874752, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T07:35:00.051949+00:00"}
+PROGRESS 38 1024 / 50000 RSS_GiB 1.55
+REPORT running
+PROGRESS 38 11264 / 50000 RSS_GiB 1.55
+PROGRESS 38 21504 / 50000 RSS_GiB 1.54
+PROGRESS 38 31744 / 50000 RSS_GiB 1.54
+PROGRESS 38 41984 / 50000 RSS_GiB 1.54
+BATCH_DONE {"batch": 38, "file": "part-000038.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "31c6e1dd143618d1220434d57e4b5da59b511236a0852d1d918204b9a252336b", "sha256": "50e0e115843738a9ae8d57e7289814f4c1259882624eafe455d490dff67ed8e8", "bytes": 28748682, "prediction_seconds": 528.8133222999168, "processing_seconds": 533.1256209999847, "batch_assembly_seconds": 0.8077589000022272, "current_attempt_wall_seconds": 539.2662198000035, "peak_process_tree_RSS_bytes": 1671426048, "peak_cuda_allocated_bytes": 53491712, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T07:43:59.468022+00:00"}
+PROGRESS 39 1024 / 50000 RSS_GiB 1.55
+REPORT running
+PROGRESS 39 11264 / 50000 RSS_GiB 1.55
+PROGRESS 39 21504 / 50000 RSS_GiB 1.55
+PROGRESS 39 31744 / 50000 RSS_GiB 1.55
+PROGRESS 39 41984 / 50000 RSS_GiB 1.55
+BATCH_DONE {"batch": 39, "file": "part-000039.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "781f77c3d8158aed334ff49c098848fbba608b385ca81fd2c5d794692e24be1e", "sha256": "2bcd5bd5c1be31ced610f9bb33a4f611bd89bd5ca89b5b3c74f9fd4f7f8dc0fe", "bytes": 28660652, "prediction_seconds": 539.078318899934, "processing_seconds": 543.3952174999285, "batch_assembly_seconds": 0.8228521999990335, "current_attempt_wall_seconds": 549.4456156000088, "peak_process_tree_RSS_bytes": 1674510336, "peak_cuda_allocated_bytes": 61536768, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T07:53:09.036040+00:00"}
+PROGRESS 40 1024 / 50000 RSS_GiB 1.55
+REPORT running
+PROGRESS 40 11264 / 50000 RSS_GiB 1.55
+PROGRESS 40 21504 / 50000 RSS_GiB 1.55
+PROGRESS 40 31744 / 50000 RSS_GiB 1.55
+PROGRESS 40 41984 / 50000 RSS_GiB 1.55
+BATCH_DONE {"batch": 40, "file": "part-000040.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "44cacc7b3959733068e1daa3ddd73211511e99c7250fe995e91dfc1daee62a34", "sha256": "076345465aedd9ac8bed5c82283d4feacc380734c47632ea9c1d6f89670d18c0", "bytes": 28395536, "prediction_seconds": 507.7893916999601, "processing_seconds": 512.1805673999625, "batch_assembly_seconds": 0.8174155000015162, "current_attempt_wall_seconds": 518.1502979999932, "peak_process_tree_RSS_bytes": 1676857344, "peak_cuda_allocated_bytes": 54446592, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T08:01:47.315899+00:00"}
+PROGRESS 41 1024 / 50000 RSS_GiB 1.56
+REPORT running
+PROGRESS 41 11264 / 50000 RSS_GiB 1.55
+PROGRESS 41 21504 / 50000 RSS_GiB 1.55
+PROGRESS 41 31744 / 50000 RSS_GiB 1.55
+PROGRESS 41 41984 / 50000 RSS_GiB 1.55
+BATCH_DONE {"batch": 41, "file": "part-000041.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "0709f333ce1d139e76252ad21a1df7e5634efb00902d0ba5d75cfb97223048f5", "sha256": "5a1e5a3ca64f9138635031c9f0323f3cd50526a0dc8bd5cf9382b8d4f61c581f", "bytes": 28754181, "prediction_seconds": 480.04371820000233, "processing_seconds": 484.5146994000097, "batch_assembly_seconds": 0.8173299000045517, "current_attempt_wall_seconds": 490.45513149999897, "peak_process_tree_RSS_bytes": 1676869632, "peak_cuda_allocated_bytes": 52639232, "peak_cuda_reserved_bytes": 71303168, "completed_utc": "2026-12-01T08:09:57.909519+00:00"}
+PROGRESS 42 1024 / 50000 RSS_GiB 1.56
+REPORT running
+PROGRESS 42 11264 / 50000 RSS_GiB 1.55
+PROGRESS 42 21504 / 50000 RSS_GiB 1.55
+PROGRESS 42 31744 / 50000 RSS_GiB 1.55
+PROGRESS 42 41984 / 50000 RSS_GiB 1.55
+BATCH_DONE {"batch": 42, "file": "part-000042.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "957b4176af5a8ba0f5ecfcf04fef0d92d8cd09531c9949f9084a8328b0cb8292", "sha256": "5802e75e6e0f333c3cf49f2706ca3001bf301baa718c659d7337699abba470bf", "bytes": 28483629, "prediction_seconds": 490.7125741999771, "processing_seconds": 494.9038818000263, "batch_assembly_seconds": 0.8039900000003399, "current_attempt_wall_seconds": 500.83420900000783, "peak_process_tree_RSS_bytes": 1680797696, "peak_cuda_allocated_bytes": 54658048, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T08:18:18.895345+00:00"}
+PROGRESS 43 1024 / 50000 RSS_GiB 1.56
+REPORT running
+PROGRESS 43 11264 / 50000 RSS_GiB 1.56
+PROGRESS 43 21504 / 50000 RSS_GiB 1.56
+PROGRESS 43 31744 / 50000 RSS_GiB 1.56
+PROGRESS 43 41984 / 50000 RSS_GiB 1.56
+BATCH_DONE {"batch": 43, "file": "part-000043.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "a50b38564ba6e354365522c250a0992115e9c90be56f69b77d4e50dde410695c", "sha256": "273b81d0cf1fec4e099cca825e8cfe20dac724b13617a21ef13c8b271e161566", "bytes": 28052644, "prediction_seconds": 442.9343004000111, "processing_seconds": 447.0110309999436, "batch_assembly_seconds": 0.8085683999961475, "current_attempt_wall_seconds": 452.94750270000077, "peak_process_tree_RSS_bytes": 1684672512, "peak_cuda_allocated_bytes": 49574912, "peak_cuda_reserved_bytes": 71303168, "completed_utc": "2026-12-01T08:25:52.011055+00:00"}
+PROGRESS 44 1024 / 50000 RSS_GiB 1.57
+REPORT running
+PROGRESS 44 11264 / 50000 RSS_GiB 1.56
+PROGRESS 44 21504 / 50000 RSS_GiB 1.57
+PROGRESS 44 31744 / 50000 RSS_GiB 1.57
+PROGRESS 44 41984 / 50000 RSS_GiB 1.57
+BATCH_DONE {"batch": 44, "file": "part-000044.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "1079a008e98938af78d603fe730f0a9020a1c5b2de6696143f5db0bd66074bff", "sha256": "ce0b1e5038727c729bf9974837afb758c3f384d5b4ac9760261d7f6d23fa3d79", "bytes": 28448012, "prediction_seconds": 555.1309691999631, "processing_seconds": 559.5280985999561, "batch_assembly_seconds": 0.8193409000086831, "current_attempt_wall_seconds": 565.6407604000124, "peak_process_tree_RSS_bytes": 1688911872, "peak_cuda_allocated_bytes": 56481280, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T08:35:17.818704+00:00"}
+PROGRESS 45 1024 / 50000 RSS_GiB 1.57
+REPORT running
+PROGRESS 45 11264 / 50000 RSS_GiB 1.57
+PROGRESS 45 21504 / 50000 RSS_GiB 1.57
+PROGRESS 45 31744 / 50000 RSS_GiB 1.57
+PROGRESS 45 41984 / 50000 RSS_GiB 1.57
+BATCH_DONE {"batch": 45, "file": "part-000045.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "2f42ee9f97ff282a9303b640e1b5f050bc5078e11fe0594359f81f93bf22c04b", "sha256": "4d6fe677fc301183bd5c384db7d3b8f24e4292d7a09823a285228919909baa63", "bytes": 28163300, "prediction_seconds": 580.7027672999975, "processing_seconds": 585.0209222999547, "batch_assembly_seconds": 0.817900300011388, "current_attempt_wall_seconds": 591.0415914000041, "peak_process_tree_RSS_bytes": 1694875648, "peak_cuda_allocated_bytes": 59005952, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T08:45:09.036170+00:00"}
+PROGRESS 46 1024 / 50000 RSS_GiB 1.57
+REPORT running
+PROGRESS 46 11264 / 50000 RSS_GiB 1.57
+PROGRESS 46 21504 / 50000 RSS_GiB 1.57
+PROGRESS 46 31744 / 50000 RSS_GiB 1.57
+PROGRESS 46 41984 / 50000 RSS_GiB 1.57
+BATCH_DONE {"batch": 46, "file": "part-000046.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "35a419218c0d3fcf65a17a33060bc3177ef0db17b9866c45c1bbf063abdb8204", "sha256": "856c2af67e951595b6431c3b23ebb70b5e4e770b80931ce037878b4257ab648b", "bytes": 28629024, "prediction_seconds": 562.7024994000531, "processing_seconds": 567.1192830000509, "batch_assembly_seconds": 0.8048367999872426, "current_attempt_wall_seconds": 573.1810712000006, "peak_process_tree_RSS_bytes": 1700253696, "peak_cuda_allocated_bytes": 55315968, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T08:54:42.369745+00:00"}
+PROGRESS 47 1024 / 50000 RSS_GiB 1.57
+REPORT running
+PROGRESS 47 11264 / 50000 RSS_GiB 1.57
+PROGRESS 47 21504 / 50000 RSS_GiB 1.57
+PROGRESS 47 31744 / 50000 RSS_GiB 1.57
+PROGRESS 47 41984 / 50000 RSS_GiB 1.57
+BATCH_DONE {"batch": 47, "file": "part-000047.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "eb97a8c64f220edd5c138f77bf7f3eaa3633f5bc218b0617b3e49251afd2b8db", "sha256": "81f4a328f48c84a50f11a11ebdd3a53629ccaf7077022de75edaa0a00925a7f0", "bytes": 29122279, "prediction_seconds": 591.0124146999733, "processing_seconds": 595.0563810999593, "batch_assembly_seconds": 0.8224914000020362, "current_attempt_wall_seconds": 601.0420191000012, "peak_process_tree_RSS_bytes": 1702531072, "peak_cuda_allocated_bytes": 55593984, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T09:04:43.557771+00:00"}
+PROGRESS 48 1024 / 50000 RSS_GiB 1.57
+REPORT running
+PROGRESS 48 11264 / 50000 RSS_GiB 1.57
+PROGRESS 48 21504 / 50000 RSS_GiB 1.57
+PROGRESS 48 31744 / 50000 RSS_GiB 1.57
+PROGRESS 48 41984 / 50000 RSS_GiB 1.57
+BATCH_DONE {"batch": 48, "file": "part-000048.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "fcc271b3d92f56679bbdf34d9f739b3d765defa22b13f34219439142b4aa3eae", "sha256": "9e88612f5ffca7180b6ad3feb424a6cf84e3dc067719e594b19cff054be3f28d", "bytes": 29188454, "prediction_seconds": 556.2919118000282, "processing_seconds": 560.4501173000463, "batch_assembly_seconds": 0.8140630999987479, "current_attempt_wall_seconds": 566.4338179999904, "peak_process_tree_RSS_bytes": 1702531072, "peak_cuda_allocated_bytes": 55475200, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T09:14:10.160827+00:00"}
+PROGRESS 49 1024 / 50000 RSS_GiB 1.58
+REPORT running
+PROGRESS 49 11264 / 50000 RSS_GiB 1.58
+PROGRESS 49 21504 / 50000 RSS_GiB 1.58
+PROGRESS 49 31744 / 50000 RSS_GiB 1.58
+PROGRESS 49 41984 / 50000 RSS_GiB 1.58
+BATCH_DONE {"batch": 49, "file": "part-000049.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "b1a8fe0ccf4032b06b4379563bc1195efb5de7ea0ac189785bc78e17edb13651", "sha256": "25347c70e374b6d85b65e5b4315a52045a26db685b4af0d71be8d4b03fd4a5d7", "bytes": 29071837, "prediction_seconds": 546.0711571000575, "processing_seconds": 550.1923693999997, "batch_assembly_seconds": 0.8105821999924956, "current_attempt_wall_seconds": 556.1884927999927, "peak_process_tree_RSS_bytes": 1705615360, "peak_cuda_allocated_bytes": 53066752, "peak_cuda_reserved_bytes": 88080384, "completed_utc": "2026-12-01T09:23:26.493849+00:00"}
+PROGRESS 50 1024 / 1912 RSS_GiB 1.57
+REPORT running
+BATCH_DONE {"batch": 50, "file": "part-000050.parquet", "rows": 1912, "errors": 0, "input_id_sha256": "05b1e07d93d9d4145e73f91db543a22220bbdcb760e6a3a9279f24da99abedcf", "sha256": "cbcee607269e9fba569562ca7777543bc4f984ed9f9ba3c45c92fc94f8d1e008", "bytes": 1185710, "prediction_seconds": 20.055797299995902, "processing_seconds": 20.240474799997173, "batch_assembly_seconds": 0.042893999998341314, "current_attempt_wall_seconds": 20.47811539999384, "peak_process_tree_RSS_bytes": 1705615360, "peak_cuda_allocated_bytes": 49942528, "peak_cuda_reserved_bytes": 67108864, "completed_utc": "2026-12-01T09:23:47.082896+00:00"}
+REPORT merging
+PIPELINE funnel_comparison
+FUNNELS [{"level": "loose", "Ro5_rows": 2501912, "activity_first_pass": 14466, "organic_activity_first_pass": 14322, "ADMET_first_pass": 2275758, "activity_ADMET_intersection": 11487, "final_organic_candidates": 11355, "final_overlap": 11355, "Jaccard": 1.0, "activity_first_total_estimated_seconds": 939.7671382034785, "ADMET_first_total_estimated_seconds": 27569.014577234066, "activity_first_ADMET_estimated_seconds": 160.1940626034773, "full_ADMET_observed_seconds": 26859.909035799632, "full_activity_previous_observed_seconds": 779.5730756000012, "ADMET_first_activity_estimated_seconds": 709.1055414344339, "unknown_ADMET_rows": 0, "unknown_ADMET_among_active": 0, "reference_target_retention": 0.9, "reference_actual_retained": 2328}, {"level": "normal", "Ro5_rows": 2501912, "activity_first_pass": 14466, "organic_activity_first_pass": 14322, "ADMET_first_pass": 1730895, "activity_ADMET_intersection": 7399, "final_organic_candidates": 7278, "final_overlap": 7278, "Jaccard": 1.0, "activity_first_total_estimated_seconds": 939.7671382034785, "ADMET_first_total_estimated_seconds": 27399.24021079326, "activity_first_ADMET_estimated_seconds": 160.1940626034773, "full_ADMET_observed_seconds": 26859.909035799632, "full_activity_previous_observed_seconds": 779.5730756000012, "ADMET_first_activity_estimated_seconds": 539.3311749936305, "unknown_ADMET_rows": 0, "unknown_ADMET_among_active": 0, "reference_target_retention": 0.75, "reference_actual_retained": 1940}, {"level": "strict", "Ro5_rows": 2501912, "activity_first_pass": 14466, "organic_activity_first_pass": 14322, "ADMET_first_pass": 889778, "activity_ADMET_intersection": 3408, "final_organic_candidates": 3304, "final_overlap": 3304, "Jaccard": 1.0, "activity_first_total_estimated_seconds": 939.7671382034785, "ADMET_first_total_estimated_seconds": 27137.15578630933, "activity_first_ADMET_estimated_seconds": 160.1940626034773, "full_ADMET_observed_seconds": 26859.909035799632, "full_activity_previous_observed_seconds": 779.5730756000012, "ADMET_first_activity_estimated_seconds": 277.24675050969734, "unknown_ADMET_rows": 0, "unknown_ADMET_among_active": 0, "reference_target_retention": 0.5, "reference_actual_retained": 1291}]
+PIPELINE report
+REPORT complete
+PIPELINE_COMPLETE

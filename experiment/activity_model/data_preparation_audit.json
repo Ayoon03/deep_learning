@@ -1,0 +1,29 @@
+{
+  "verified_utc": "2026-11-30T07:43:06.269378+00:00",
+  "all_20_remote_file_sha256_verified": true,
+  "combined_sha256_verified": true,
+  "duplicate_headers": 0,
+  "original_tsv_rows": 4447,
+  "domain_tagged_rows": 4447,
+  "relations": {
+    "=": 3659,
+    "<": 415,
+    ">": 373
+  },
+  "exact_positive_rows": 3659,
+  "eligible_measurement_rows": 3233,
+  "excluded_exact_rows": {
+    "multichain_target": 398,
+    "invalid_structure": 28
+  },
+  "pAffinity_formula_verified": true,
+  "per_domain_molecular_medians_verified": true,
+  "scaffold_cross_split_overlap": 0,
+  "serialized_gradient_boosting_predictions_verified": true,
+  "endpoint_counts": {
+    "IC50": 2806,
+    "Ki": 952,
+    "Kd": 689
+  },
+  "note": "EC50 column was inspected; zero nonempty EC50 values in downloaded rows. Complex target measurements retained in raw/unknown but excluded from training."
+}

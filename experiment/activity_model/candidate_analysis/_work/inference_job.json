@@ -1,0 +1,9 @@
+[
+  {
+    "mode": "predict",
+    "name": "JH2_WT_regression_MLP",
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\candidate_analysis\\_work\\scaled.npy",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_regression_MLP.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\candidate_analysis\\_work\\predictions.npy"
+  }
+]

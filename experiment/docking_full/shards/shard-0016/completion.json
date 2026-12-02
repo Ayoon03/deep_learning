@@ -1,0 +1,18 @@
+{
+  "shard": 16,
+  "units": 500,
+  "ID_rows": 500,
+  "success": 500,
+  "failed": 0,
+  "poses": 4500,
+  "reused_benchmark_units": 1,
+  "gnina_seconds": 3366.7293155679945,
+  "wall_seconds": 3368.1485297000036,
+  "completed_utc": "2026-12-02T03:12:38.806208+00:00",
+  "files": {
+    "results.parquet": "5336d98a56f356ba84fa3f9673490e7301a6a6f00fd93db09b2f72f62c6e92fa",
+    "pose_metrics.parquet": "348c3a76d8469d548d5e00bd7220270bbc79576c4feb2d6ed81d5c4a985e1858",
+    "poses.sdf": "7196efea7b9f756a332bc35dc58548dd02b43771520bedd29e1ca82924bd083c",
+    "attempts.json": "aeda8364b501f3c83a713dfb0d688c89ba6e1ea03b53ce81d230d12a799ccb57"
+  }
+}

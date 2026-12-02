@@ -1,0 +1,60 @@
+{
+  "created_utc": "2026-11-30T08:05:20.374549+00:00",
+  "source_file": "C:\\Users\\DS\\deep-learning\\기말 과제\\chembl_37_id_smiles.txt",
+  "source_sha256": "dac8af44afb68c7fa7e84c055a6ffd485004850866023d31e81c26ef259420a7",
+  "source_rows": 2897819,
+  "seed": 20261130,
+  "algorithm": "uniform unique row indices in random order; reject invalid/known/duplicate connectivity; no property matching",
+  "source_download_note": "Existing project ChEMBL 37 chemreps-derived TSV; not redownloaded",
+  "evaluation_background_n": 5000,
+  "classifier_background_n": 4500,
+  "pool_identity_overlap": 0,
+  "known_identity_exclusions": "All available BindingDB TYK2 molecules plus both benchmark drugs; stereo/isotope-free canonical connectivity",
+  "rejections": {
+    "known_TYK2_or_benchmark_identity": 10,
+    "duplicate_connectivity": 3
+  },
+  "dataset_counts": {
+    "jh2_mixed_classifier": {
+      "test": 743,
+      "train": 3462,
+      "validation": 742,
+      "positives": {
+        "test": 68,
+        "train": 312,
+        "validation": 67
+      }
+    },
+    "jh2_wt_classifier": {
+      "test": 698,
+      "train": 3390,
+      "validation": 709,
+      "positives": {
+        "test": 23,
+        "train": 240,
+        "validation": 34
+      }
+    },
+    "jh1_regression": {
+      "test": 45,
+      "train": 206,
+      "validation": 44
+    },
+    "jh2_wt_regression": {
+      "test": 23,
+      "train": 240,
+      "validation": 34,
+      "positives": {
+        "test": 23,
+        "train": 240,
+        "validation": 34
+      }
+    }
+  },
+  "positive_pAffinity_below_6": 39,
+  "WT_definition": "Exclude all explicit V731I measurements; remaining 297 are WT or no variant stated, not all experimentally verified WT",
+  "limitations": [
+    "Random background is not experimentally confirmed inactive",
+    "BindingDB positive group includes weak measured binders without potency threshold"
+  ]
+}

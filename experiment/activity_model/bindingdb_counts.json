@@ -1,0 +1,54 @@
+{
+  "source": "BindingDB linked TSV snapshot",
+  "tsv_rows": 4447,
+  "unique_reaction_ids": 4447,
+  "duplicate_reaction_rows": 0,
+  "activity_rows": 4447,
+  "exact_positive_activity_rows": 3659,
+  "excluded_censored_or_invalid_value_rows": 788,
+  "assay_description_mapped_reactions": 4397,
+  "assay_description_missing_reactions": 50,
+  "other_rejections": {},
+  "by_domain": {
+    "JH2": {
+      "raw_activity_rows": 688,
+      "exact_activity_rows": 448,
+      "eligible_measurement_rows": 448,
+      "unique_molecules": 447,
+      "explicit_mutant_measurement_rows": 150,
+      "wild_type_or_unspecified_unique_molecules": 297
+    },
+    "JH1": {
+      "raw_activity_rows": 414,
+      "exact_activity_rows": 309,
+      "eligible_measurement_rows": 307,
+      "unique_molecules": 295,
+      "explicit_mutant_measurement_rows": 0,
+      "wild_type_or_unspecified_unique_molecules": 295
+    },
+    "unknown": {
+      "raw_activity_rows": 3345,
+      "exact_activity_rows": 2902,
+      "eligible_measurement_rows": 2478,
+      "unique_molecules": 1606,
+      "explicit_mutant_measurement_rows": 210,
+      "wild_type_or_unspecified_unique_molecules": 1408
+    }
+  },
+  "source_completeness_note": "All 18 linked TSV files downloaded. Their pre-generated snapshot has fewer rows than the live web index; not claimed to be current whole BindingDB.",
+  "training_eligibility": "Exact positive measurements; valid RDKit parent+uncharged molecule; single-chain P29597; Homo sapiens/Human or unspecified organism. Explicit target variants retained and flagged, as no wild-type-only restriction was requested.",
+  "model_training_started": true,
+  "models_trained": [
+    "JH2 gradient boosting",
+    "JH2 CUDA MLP"
+  ],
+  "JH1_training_skipped": false,
+  "initial_training_JH1_skipped": true,
+  "minimum_300_rule": "Explicitly waived by user for JH1 295 and WT 297 on 2026-11-30",
+  "additional_models_trained": [
+    "jh1_regression",
+    "jh2_wt_regression",
+    "jh2_mixed_classifier",
+    "jh2_wt_classifier"
+  ]
+}

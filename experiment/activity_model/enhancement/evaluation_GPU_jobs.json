@@ -1,0 +1,37 @@
+[
+  {
+    "name": "original_jh2",
+    "mode": "predict",
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\original_jh2_external_scaled.npy",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\jh2_mlp.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\original_jh2_external_MLP.npy"
+  },
+  {
+    "name": "jh1_regression",
+    "mode": "predict",
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh1_regression_external_scaled.npy",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh1_regression_MLP.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh1_regression_external_MLP.npy"
+  },
+  {
+    "name": "jh2_wt_regression",
+    "mode": "predict",
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_regression_external_scaled.npy",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_regression_MLP.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_regression_external_MLP.npy"
+  },
+  {
+    "name": "jh2_mixed_classifier",
+    "mode": "predict",
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_mixed_classifier_external_scaled.npy",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_mixed_classifier_MLP.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_mixed_classifier_external_MLP.npy"
+  },
+  {
+    "name": "jh2_wt_classifier",
+    "mode": "predict",
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_classifier_external_scaled.npy",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_classifier_MLP.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_classifier_external_MLP.npy"
+  }
+]

@@ -1,0 +1,258 @@
+{
+  "primary_filter": "mixed MLP >= 0.1",
+  "primary_before": 14466,
+  "primary_excluded": 144,
+  "primary_retained": 14322,
+  "exclusion_reason_counts": {
+    "metal_in_source_structure;carbon_free_parent": 78,
+    "carbon_free_parent": 44,
+    "metal_in_source_structure": 21,
+    "simple_inorganic_carbon_parent": 1
+  },
+  "excluded_metal_element_counts": {
+    "Li": 3,
+    "K": 9,
+    "Ra": 2,
+    "Cs": 3,
+    "Na": 34,
+    "Ag": 6,
+    "Al": 8,
+    "Rb": 4,
+    "Zn": 7,
+    "Mg": 6,
+    "Ca": 11,
+    "Sr": 5,
+    "Ba": 4
+  },
+  "both_classifiers_ge_0_1_before_exclusion": 13940,
+  "both_classifiers_ge_0_1_after_exclusion": 13796,
+  "WT_role": "Report-only cross-check, not an independent validation or an inclusion requirement",
+  "threshold_diversity": [
+    {
+      "threshold": 0.1,
+      "molecules_before_exclusion": 14466,
+      "excluded_molecules": 144,
+      "molecules_after_exclusion": 14322,
+      "unique_parent_structures_after_exclusion": 14169,
+      "scaffold_types_before_exclusion": 7700,
+      "scaffold_types_after_exclusion": 7689,
+      "acyclic_molecules_after_exclusion": 1,
+      "new_scaffold_types_vs_previous_threshold": null,
+      "singleton_scaffold_types": 5547,
+      "top_20_scaffold_molecules": 773,
+      "top_20_scaffold_fraction": 0.05397290881161849,
+      "largest_scaffold_molecules": 57
+    },
+    {
+      "threshold": 0.05,
+      "molecules_before_exclusion": 27973,
+      "excluded_molecules": 267,
+      "molecules_after_exclusion": 27706,
+      "unique_parent_structures_after_exclusion": 27268,
+      "scaffold_types_before_exclusion": 14448,
+      "scaffold_types_after_exclusion": 14433,
+      "acyclic_molecules_after_exclusion": 47,
+      "new_scaffold_types_vs_previous_threshold": 6744,
+      "singleton_scaffold_types": 10381,
+      "top_20_scaffold_molecules": 1070,
+      "top_20_scaffold_fraction": 0.03861979354652422,
+      "largest_scaffold_molecules": 86
+    },
+    {
+      "threshold": 0.01,
+      "molecules_before_exclusion": 128852,
+      "excluded_molecules": 932,
+      "molecules_after_exclusion": 127920,
+      "unique_parent_structures_after_exclusion": 124496,
+      "scaffold_types_before_exclusion": 56812,
+      "scaffold_types_after_exclusion": 56784,
+      "acyclic_molecules_after_exclusion": 1916,
+      "new_scaffold_types_vs_previous_threshold": 42351,
+      "singleton_scaffold_types": 40058,
+      "top_20_scaffold_molecules": 5490,
+      "top_20_scaffold_fraction": 0.042917448405253286,
+      "largest_scaffold_molecules": 1095
+    }
+  ],
+  "high_score_low_similarity": [
+    {
+      "population": "primary_before_exclusion",
+      "similarity_reference": "max_tanimoto_jh2_447",
+      "population_n": 14466,
+      "score_at_least": 0.5,
+      "similarity_below": 0.4,
+      "count": 1128,
+      "scaffold_types": 784
+    },
+    {
+      "population": "primary_before_exclusion",
+      "similarity_reference": "max_tanimoto_jh2_unknown_2053",
+      "population_n": 14466,
+      "score_at_least": 0.5,
+      "similarity_below": 0.4,
+      "count": 1108,
+      "scaffold_types": 769
+    },
+    {
+      "population": "primary_before_exclusion",
+      "similarity_reference": "max_tanimoto_two_benchmark_drugs",
+      "population_n": 14466,
+      "score_at_least": 0.5,
+      "similarity_below": 0.4,
+      "count": 2131,
+      "scaffold_types": 1079
+    },
+    {
+      "population": "primary_after_exclusion",
+      "similarity_reference": "max_tanimoto_jh2_447",
+      "population_n": 14322,
+      "score_at_least": 0.5,
+      "similarity_below": 0.4,
+      "count": 1122,
+      "scaffold_types": 780
+    },
+    {
+      "population": "primary_after_exclusion",
+      "similarity_reference": "max_tanimoto_jh2_unknown_2053",
+      "population_n": 14322,
+      "score_at_least": 0.5,
+      "similarity_below": 0.4,
+      "count": 1102,
+      "scaffold_types": 765
+    },
+    {
+      "population": "primary_after_exclusion",
+      "similarity_reference": "max_tanimoto_two_benchmark_drugs",
+      "population_n": 14322,
+      "score_at_least": 0.5,
+      "similarity_below": 0.4,
+      "count": 2125,
+      "scaffold_types": 1075
+    }
+  ],
+  "regression_rows": 14466,
+  "regression_models": 6,
+  "no_retraining": true,
+  "top20": [
+    {
+      "scaffold_id": "BM00001",
+      "molecules": 57,
+      "representative_chembl_id": "CHEMBL5843380",
+      "bm_scaffold": "O=C(Nc1cc(-c2ccccc2)c2cc[nH]c2n1)C1CC1"
+    },
+    {
+      "scaffold_id": "BM00002",
+      "molecules": 51,
+      "representative_chembl_id": "CHEMBL4537259",
+      "bm_scaffold": "c1ccc(Nc2ccnc(Nc3ccccn3)c2)cc1"
+    },
+    {
+      "scaffold_id": "BM00003",
+      "molecules": 49,
+      "representative_chembl_id": "CHEMBL5986429",
+      "bm_scaffold": "O=C(Nc1cc(Nc2ccc(-c3cc[nH]n3)cc2)c2nc[nH]c2n1)C1CC1"
+    },
+    {
+      "scaffold_id": "BM00004",
+      "molecules": 45,
+      "representative_chembl_id": "CHEMBL3685016",
+      "bm_scaffold": "O=C(Nc1cc2ccc(-c3ccccc3)cc2cn1)C1CC1"
+    },
+    {
+      "scaffold_id": "BM00005",
+      "molecules": 44,
+      "representative_chembl_id": "CHEMBL6047057",
+      "bm_scaffold": "O=C(Nc1cc(Nc2ccccc2)c2nc[nH]c2n1)C1CC1"
+    },
+    {
+      "scaffold_id": "BM00006",
+      "molecules": 43,
+      "representative_chembl_id": "CHEMBL4640445",
+      "bm_scaffold": "c1ccc(Nc2ccnc(N3CCCCC3)n2)cc1"
+    },
+    {
+      "scaffold_id": "BM00007",
+      "molecules": 40,
+      "representative_chembl_id": "CHEMBL5931577",
+      "bm_scaffold": "O=c1[nH][nH]c2nc(Nc3ccccn3)cc(Nc3ccccc3)c12"
+    },
+    {
+      "scaffold_id": "BM00008",
+      "molecules": 40,
+      "representative_chembl_id": "CHEMBL5410378",
+      "bm_scaffold": "c1ccc(Nc2ccnc(Nc3ccc(N4CCOCC4)cc3)n2)cc1"
+    },
+    {
+      "scaffold_id": "BM00009",
+      "molecules": 38,
+      "representative_chembl_id": "CHEMBL3689545",
+      "bm_scaffold": "O=C(Nc1cc2ccc(-c3cccnc3)cc2cn1)C1CC1"
+    },
+    {
+      "scaffold_id": "BM00010",
+      "molecules": 37,
+      "representative_chembl_id": "CHEMBL5997746",
+      "bm_scaffold": "O=C(Nc1cc2cc(-c3cn[nH]c3)ccc2cn1)C1CCNCC1"
+    },
+    {
+      "scaffold_id": "BM00011",
+      "molecules": 37,
+      "representative_chembl_id": "CHEMBL5948791",
+      "bm_scaffold": "O=C1NCc2c(-c3cnc4ccccn34)ccc(Nc3ccc(N4CCCCC4)cn3)c21"
+    },
+    {
+      "scaffold_id": "BM00012",
+      "molecules": 37,
+      "representative_chembl_id": "CHEMBL5771912",
+      "bm_scaffold": "c1cc(Nc2ccc(N3CCNCC3)cc2)nc(Nc2ccc(N3CCNCC3)cc2)n1"
+    },
+    {
+      "scaffold_id": "BM00013",
+      "molecules": 35,
+      "representative_chembl_id": "CHEMBL5558240",
+      "bm_scaffold": "O=c1[nH]c2cnc(Nc3ccccc3)cc2n1C1CCCC1"
+    },
+    {
+      "scaffold_id": "BM00014",
+      "molecules": 35,
+      "representative_chembl_id": "CHEMBL6064228",
+      "bm_scaffold": "c1ccc(Nc2cc(Nc3ccccn3)nc3[nH]cnc23)cc1"
+    },
+    {
+      "scaffold_id": "BM00015",
+      "molecules": 33,
+      "representative_chembl_id": "CHEMBL3885087",
+      "bm_scaffold": "c1ccc(Nc2ccnc(Nc3ccccc3)n2)cc1"
+    },
+    {
+      "scaffold_id": "BM00016",
+      "molecules": 33,
+      "representative_chembl_id": "CHEMBL5434662",
+      "bm_scaffold": "c1ccc(Nc2ccncn2)cc1"
+    },
+    {
+      "scaffold_id": "BM00017",
+      "molecules": 31,
+      "representative_chembl_id": "CHEMBL1911011",
+      "bm_scaffold": "c1ccc2c(c1)ncn2-c1nc(N2CCOCC2)nc(N2CCOCC2)n1"
+    },
+    {
+      "scaffold_id": "BM00018",
+      "molecules": 30,
+      "representative_chembl_id": "CHEMBL3949300",
+      "bm_scaffold": "c1ccc(Nc2nc(Nc3ccc(N4CCOCC4)cc3)nc3c2CCN3)cc1"
+    },
+    {
+      "scaffold_id": "BM00019",
+      "molecules": 29,
+      "representative_chembl_id": "CHEMBL5775637",
+      "bm_scaffold": "c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1"
+    },
+    {
+      "scaffold_id": "BM00020",
+      "molecules": 29,
+      "representative_chembl_id": "CHEMBL4071150",
+      "bm_scaffold": "c1cncc(-c2nc(N3CCOCC3)nc(N3CCOCC3)n2)c1"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "deucravacitinib": {
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/deucravacitinib/property/IsomericSMILES,InChIKey/JSON",
+    "retrieved_utc_from_local_file_mtime": "2026-11-30T07:35:44.690650+00:00",
+    "sha256": "7f6c60ab6808d62133afc33739a4e729bed7dc83e17f00d395e8731adb664f67",
+    "crosscheck_url": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/N0A21N6RAU"
+  },
+  "TAK_279": {
+    "source_file": "../receptor/8S9A_ZSB_A901.sdf",
+    "sha256": "84fd5e8e37ee78b25cd42c6031bf2eefef5f6fe1988dfb16e4782e2f14fc5017",
+    "identity_verification_url": "https://www.rcsb.org/ligand/ZSB",
+    "InChIKey": "BWINBHTTZLVXGT-NVXWUHKLSA-N"
+  }
+}

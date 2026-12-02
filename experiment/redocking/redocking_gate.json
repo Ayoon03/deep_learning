@@ -1,0 +1,8 @@
+{
+  "any_RMSD_above_3": true,
+  "all_success": false,
+  "benchmark_allowed": false,
+  "no_full_screening": true,
+  "reference_frame_alignment": "No alignment; symmetry-aware heavy-atom in-place RMSD",
+  "inputs_unchanged": true
+}

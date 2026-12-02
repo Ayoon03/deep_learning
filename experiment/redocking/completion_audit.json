@@ -1,0 +1,26 @@
+{
+  "completed_utc": "2026-11-30T10:34:49.100117+00:00",
+  "Python": "3.14.7",
+  "RDKit": "2026.03.6",
+  "inputs_unchanged": true,
+  "input_sha256": {
+    "8S9A_A_receptor.pdb": "046da53b75e996b11b29f772b04717d952d2bb19e5d6e3f0fa0dc02591a0341c",
+    "8S9A_A_receptor_h.pdb": "3994f6322c6fc94b0043bc26d07fe83e951bcfc4150bfd316325e1ce999f9461",
+    "8S9A_A_receptor_h_std.pdb": "bcc08390215cdb36191df4a9f6c89230b7f57958d9550fdf4e0c2b002ffb10f4",
+    "8S9A_ZSB_A901.sdf": "84fd5e8e37ee78b25cd42c6031bf2eefef5f6fe1988dfb16e4782e2f14fc5017",
+    "docking_box.json": "6abd7f961ef7f1cf1d14ddbfc41c3a1f1e4ec2ffcdf49cca1b6194734a180ce1"
+  },
+  "source_candidate_rows": 14322,
+  "source_candidate_order_preserved": true,
+  "candidate_dataset_unchanged": true,
+  "initial_crystal_coordinates_used_for_ligand_generation": false,
+  "redocking_receptor_runs": 3,
+  "returned_poses": 27,
+  "all_final_pose_heavy_atom_centers_within_box": true,
+  "candidate_benchmark_dockings": 0,
+  "full_candidate_dockings": 0,
+  "speed_comparison_status": "not_run_due_to_user_RMSD_stop_gate",
+  "no_H_parser_warning": "Open Babel PerceiveBondOrders: Failed to kekulize aromatic bonds. Not observed in the two hydrogenated logs; successful RMSD does not validate all atom typing.",
+  "openbabel_size_retry": "Two difficult geometries were attempted with a 45-second container timeout; no usable output coordinates (0-byte SDF). Stereocenter correction warnings occurred. No output was included.",
+  "retry_scope": "Only coordinate generation/optimization for size analysis; no extra receptor docking or CNN inference."
+}

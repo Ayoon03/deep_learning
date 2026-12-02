@@ -1,0 +1,8 @@
+{
+  "file": "bindingdb_P29597.tsv",
+  "rows": 4447,
+  "source_files": 18,
+  "sha256": "1a54e194cd8a7916eaffb74116b1d12b089dcb8ab6689a39dd70227cf403f257",
+  "created_utc": "2026-11-30T07:35:16.725986+00:00",
+  "method": "Concatenated all TSV links associated with P29597 on the UniProt browse index; source_tsv retained; no measurement rows dropped"
+}

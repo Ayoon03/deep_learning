@@ -1,0 +1,10 @@
+{
+  "model_smiles": "CC1(C)[C@@H]2CC[C@]1(C)c1nnc(C3CC3)cc12",
+  "heavy_atoms": 17,
+  "rotatable_bonds": 1,
+  "status": "failed",
+  "error": "ValueError: ETKDG and random-coordinate retry failed",
+  "seconds": 18.503225000000384,
+  "geometry_repair": "Single-conformer EmbedMolecule, random coordinates, 15-second timeout; retry with ETKDG basic knowledge/experimental torsion preferences disabled",
+  "repair_attempts": 2
+}

@@ -1,0 +1,9 @@
+{
+  "source_sha256_verified": true,
+  "all_rows_used": 2501912,
+  "no_missing_scores": true,
+  "all_cross_tab_totals_equal_population": true,
+  "marginal_counts_match_previous_threshold_table": true,
+  "full_population_histogram_count_verified": true,
+  "seconds": 2.8680017000006046
+}

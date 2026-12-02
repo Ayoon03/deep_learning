@@ -1,0 +1,46 @@
+{
+  "pdb_id": "8S9A",
+  "auth_chain": "A",
+  "ligand_id": "ZSB",
+  "auth_residue_number": 901,
+  "units": "angstrom",
+  "heavy_atom_count": 34,
+  "method": "axis-aligned bounding-box midpoint unchanged; max(22 A, ligand extent plus 10 A rounded up to 0.1 A) per axis",
+  "min": [
+    3.604,
+    -41.833,
+    23.498
+  ],
+  "max": [
+    15.115,
+    -30.748,
+    29.614
+  ],
+  "centroid": [
+    8.679029411764704,
+    -37.13694117647059,
+    26.029823529411765
+  ],
+  "center": [
+    9.3595,
+    -36.2905,
+    26.556
+  ],
+  "ligand_extent": [
+    11.511,
+    11.084999999999997,
+    6.116
+  ],
+  "size": [
+    22.0,
+    22.0,
+    22.0
+  ],
+  "minimum_axis_size": 22.0,
+  "previous_size": [
+    21.6,
+    21.1,
+    16.2
+  ],
+  "change_reason": "User-requested minimum 22 A per axis: MW <=500 candidates may have 15-18 A long axes; avoid restricting pose/orientation search, especially with previous 16.2 A Z dimension."
+}

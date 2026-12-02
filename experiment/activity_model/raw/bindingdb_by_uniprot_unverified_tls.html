@@ -1,0 +1,689 @@
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+<!DOCTYPE HTML>
+<html lang="en">
+  <link rel="stylesheet" href="/rwd/bind/bdbstyles.css" type="text/css" />
+  <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C5ZFVSV64Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-C5ZFVSV64Q');
+</script>
+    <meta name="author" content="Tiqing Liu" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Protein-Ligand Binding and Molecular Recognition Database" />
+    <meta name="keywords" content="chemical biology, medicinal chemistry, docking, ligand, affinity, free energy, virtual screening, computational chemistry, validation, binding affinity, binding free energy, drug design, drug discovery, article, publication, pharmaceutical, ucsd, target, small molecule, compound, chemical, download, SAR, structure activity relationship, docking, pubchem, chembl, enzyme inhibition" />
+    <meta name="robots" content="index,follow" />
+    <meta name="google-site-verification" content="LkXOucyozYw197x6CUNV2WMjvf7B7BVxwnUNwyM_Mwg" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.0.0/jquery.min.js"></script>
+    <script src="https://kit.fontawesome.com/9fa68aceeb.js" crossorigin="anonymous"></script>
+    <script>
+      $(document).ready(function () {
+        if( ! $("#outline > ul").length ) {
+          $("#oldata").css("display","none");
+        }
+        $('#content > aside > ul > li > a').click(function(){
+          if ($(this).attr('class') != 'active'){
+            $('#content aside ul li ul').slideUp();
+            $(this).next().slideToggle();
+            $('#content aside ul li a').removeClass('active');
+            $(this).addClass('active');
+          }
+          else {
+            $('#content aside ul li ul').slideUp();
+            $('#content aside ul li a').removeClass('active');
+          }
+        });
+        $('#hamb').click(function(){
+          cacss =$('#content aside').css( "display" );
+          if( cacss == 'none' ) {
+            $('#content aside').css( "display", "block" );
+          }
+          else $('#content aside').css( "display", "none" );
+        });
+      });
+      function showHelp() {
+        var help = document.getElementById("help");
+        help.style.display = "block";
+      }
+      function hideHelp() {
+        var help = document.getElementById("help");
+        help.style.display = "none";
+      }
+    </script>
+    <title>UniProt in BDB</title>
+    <style type="text/css">
+      .item-1 {
+        grid-column-start: 1;
+        grid-column-end: 2;
+        grid-row-start: 1;
+        grid-row-end: 2;
+        text-align: left;
+      }
+      .item-2 {
+        grid-column-start: 2;
+        grid-column-end: 3;
+        grid-row-start: 1;
+        grid-row-end: 2;
+        text-align: left;
+      }
+      .item-3 {
+        grid-column-start: 3;
+        grid-column-end: 4;
+        grid-row-start: 1;
+        grid-row-end: 2;
+        text-align: left;
+      }
+      .item-4 {
+        grid-column-start: 4;
+        grid-column-end: 5;
+        grid-row-start: 1;
+        grid-row-end: 2;
+        text-align: left;
+      }
+      .item-5 {
+        grid-column-start: 5;
+        grid-column-end: 6;
+        grid-row-start: 1;
+        grid-row-end: 2;
+        text-align: left;
+      }
+      .item-6 {
+        grid-column-start: 6;
+        grid-column-end: 7;
+        grid-row-start: 1;
+        grid-row-end: 2;
+        text-align: left;
+      }
+      .item-7 {
+        grid-column-start: 7;
+        grid-column-end: 8;
+        grid-row-start: 1;
+        grid-row-end: 2;
+        text-align: left;
+      }
+      div.content_index p {
+        font-size: smaller;
+        margin: 0.25em;
+        padding: 0.25em;
+        display: block;
+        text-align: left;
+      }
+      div.index_table {
+        margin-top: 0.5em;
+        padding-top: 0.5em;
+        display: block;
+      }
+      div.index_table > ol {
+        margin: 0;
+        padding: 0;
+        font-size: 0.95em;
+      }
+      li.allLink {
+        font-weight: bold;
+      }
+      div.index_table > ol > li.grid {
+        display: grid;
+        grid-template-columns: 2.5fr 4fr 3fr 4fr 2fr 1.5fr 2fr;
+        grid-template-rows: auto auto auto auto auto auto auto;
+        grid-gap: 0.1em;
+        margin: 0.25em;
+        padding: 0.25em;
+        font-size: smaller;
+        width: 100%;
+      }
+      div.index_table > ol li:first-child {
+        font-weight: bold;
+      }
+      div.index_table > ol > li:nth-child(even) {
+        background-color: rgb(243,245,244);
+      }
+      div.index_table > ol > li:nth-child(odd) {
+        background-color: rgb(255,255,255);
+      }
+      @media (max-width: 800px) {
+        .item-1 {
+          grid-column-start: 1;
+          grid-column-end: 2;
+          grid-row-start: 1;
+          grid-row-end: 2;
+        }
+        .item-2 {
+          grid-column-start: 2;
+          grid-column-end: 3;
+          grid-row-start: 1;
+          grid-row-end: 2;
+        }
+        .item-3 {
+          grid-column-start: 1;
+          grid-column-end: 2;
+          grid-row-start: 2;
+          grid-row-end: 3;
+        }
+        .item-4 {
+          grid-column-start: 2;
+          grid-column-end: 3;
+          grid-row-start: 2;
+          grid-row-end: 3;
+        }
+        .item-5 {
+          grid-column-start: 4;
+          grid-column-end: 5;
+          grid-row-start: 1;
+          grid-row-end: 2;
+        }
+        .item-6 {
+          grid-column-start: 3;
+          grid-column-end: 4;
+          grid-row-start: 2;
+          grid-row-end: 3;
+        }
+        .item-7 {
+          grid-column-start: 4;
+          grid-column-end: 5;
+          grid-row-start: 2;
+          grid-row-end: 3;
+        }
+        div.index_table > ol > li.grid {
+          display: grid;
+          grid-template-columns: 3fr 6fr 2fr 4fr;
+          grid-template-rows: auto auto auto auto;
+        }
+      }
+      @media (max-width: 580px) {
+        .item-1 {
+          grid-column-start: 1;
+          grid-column-end: 2;
+          grid-row-start: 1;
+          grid-row-end: 2;
+        }
+        .item-2 {
+          grid-column-start: 1;
+          grid-column-end: 2;
+          grid-row-start: 2;
+          grid-row-end: 3;
+        }
+        .item-3 {
+          grid-column-start: 1;
+          grid-column-end: 2;
+          grid-row-start: 3;
+          grid-row-end: 4;
+        }
+        .item-4 {
+          grid-column-start: 1;
+          grid-column-end: 2;
+          grid-row-start: 4;
+          grid-row-end: 5;
+        }
+        .item-5 {
+          grid-column-start: 1;
+          grid-column-end: 2;
+          grid-row-start: 5;
+          grid-row-end: 6;
+        }
+        .item-6 {
+          grid-column-start: 1;
+          grid-column-end: 2;
+          grid-row-start: 6;
+          grid-row-end: 7;
+        }
+        .item-7 {
+          grid-column-start: 1;
+          grid-column-end: 2;
+          grid-row-start: 7;
+          grid-row-end: 8;
+        }
+        div.index_table > ol > li.grid {
+          display: grid;
+          grid-template-columns: 1fr;
+          grid-template-rows: auto;
+        }
+        div.index_table > ol > li:nth-child(1) {
+          display: none;
+        }
+        .item-1::before {
+          content: "Primary ID:";
+          font-size: 0.9em;
+          font-weight: bold;
+          margin: 0 0.2em 0 0;
+        }
+        .item-2::before {
+          content: "UniProt Name:";
+          font-size: 0.9em;
+          font-weight: bold;
+          margin: 0 0.2em 0 0;
+        }
+        .item-3::before {
+          content: "Secondary ID:";
+          font-size: 0.9em;
+          font-weight: bold;
+          margin: 0 0.2em 0 0;
+        }
+        .item-4::before {
+          content: "BDB Name:";
+          font-size: 0.9em;
+          font-weight: bold;
+          margin: 0 0.2em 0 0;
+        }
+        .item-5::before {
+          content: "Affinity Links:";
+          font-size: 0.9em;
+          font-weight: bold;
+          margin: 0 0.2em 0 0;
+        }
+        .item-6::before {
+          content: "Articles:";
+          font-size: 0.9em;
+          font-weight: bold;
+          margin: 0 0.2em 0 0;
+        }
+        .item-7::before {
+          content: "Download:";
+          font-size: 0.9em;
+          font-weight: bold;
+          margin: 0 0.2em 0 0;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="container">
+      <nav>
+        <img src="/images/BDB-banner-1a.png" alt="SSPPS at UCSD" />
+<section>
+  <ul>
+    <!--li><a href="https://twitter.com/BindingDb"><i class="fa fa-twitter" style="font-size:1.25em;color:#48d1cc"></i></a></li-->
+    <!--li><a href="https://mstdn.science/@bindingdb"><i class="fab fa-mastodon" style="font-size:1.25em;color:#ffffff"></i></a></li-->
+    <li><a href="/rwd/bind/index.jsp">Home</a></li>
+    <li><a href="/rwd/bind/aboutus.jsp">About</a></li>
+    <li><a href="/rwd/bind/info.jsp">Info</a></li>
+    <li><a href="/rwd/bind/chemsearch/marvin/Download.jsp">Download</a></li>
+    <li><a href="/rwd/bind/BindingDBRESTfulAPI.jsp">WebServices</a></li>
+    <!--li><a href="/rwd/bind/contributedata.jsp">Contribute&nbsp;Data</a></li-->
+    <li><a href="/rwd/bind/sendmail.jsp">Contact</a></li>
+    <!--li><a id="old" href="/bind">Classic Site</a></li-->
+  </ul>
+</section>
+<aside>
+   <div>
+     <a href="/rwd/bind/" id="hama">BindingDB</a>
+     <ul class="mbh">
+       <!--li><a href="/rwd/bind/index.jsp">Home</a></li-->
+       <li><a href="/rwd/bind/aboutus.jsp">About</a></li>
+       <li><a href="/rwd/bind/info.jsp">Info</a></li>
+       <li><a href="/rwd/bind/chemsearch/marvin/Download.jsp">Download</a></li>
+     </ul>
+     <ul class="mbh">
+       <li><a href="/rwd/bind/BindingDBRESTfulAPI.jsp">WebServices</a></li>
+       <!--li><a href="/rwd/bind/contributedata.jsp">Contribute&nbsp;Data</a></li-->
+       <li><a href="/rwd/bind/sendmail.jsp">Contact</a></li>
+     </ul>
+     <a href="#" id="hamb">&#9776;</a>
+     <!--a href="#" id="hamb"><i class="fa fa-bars" aria-hidden="true" style="font-size:1.25em;color:#ffffff"></i></a-->
+   </div>
+</aside>
+<!--a id="twt" href="https://twitter.com/BindingDb"><i class="fa fa-twitter" style="font-size:2.00em;color:#48d1cc"></i></a-->
+
+        <p>Search by UniProt Accession ID</p>
+        <hr class="title" />
+        
+      </nav>
+      <header>
+        <!--jsp:include page="header.jsp" /-->
+      </header>
+      <div id="content">
+        <section>
+          <div class="content_index">
+            <form  method="GET" action="/rwd/bind/ByUniProtids.jsp">
+              <b>UniProt Accession ID:</b>
+              <input type="text" name="uniprotids" size="6" />
+              <input type="submit" value="Search" name="Search" />
+              <br />
+              
+                &nbsp;<a href="/rwd/bind/ByUniProtids.jsp?anchor=A">A</a>
+              
+                &nbsp;<a href="/rwd/bind/ByUniProtids.jsp?anchor=B">B</a>
+              
+                &nbsp;<a href="/rwd/bind/ByUniProtids.jsp?anchor=C">C</a>
+              
+                &nbsp;<a href="/rwd/bind/ByUniProtids.jsp?anchor=D">D</a>
+              
+                &nbsp;<a href="/rwd/bind/ByUniProtids.jsp?anchor=E">E</a>
+              
+                &nbsp;<a href="/rwd/bind/ByUniProtids.jsp?anchor=F">F</a>
+              
+                &nbsp;<a href="/rwd/bind/ByUniProtids.jsp?anchor=G">G</a>
+              
+                &nbsp;<a href="/rwd/bind/ByUniProtids.jsp?anchor=H">H</a>
+              
+                &nbsp;<a href="/rwd/bind/ByUniProtids.jsp?anchor=I">I</a>
+              
+                &nbsp;<a href="/rwd/bind/ByUniProtids.jsp?anchor=J">J</a>
+              
+                &nbsp;<a href="/rwd/bind/ByUniProtids.jsp?anchor=K">K</a>
+              
+                &nbsp;<a href="/rwd/bind/ByUniProtids.jsp?anchor=O">O</a>
+              
+                &nbsp;<a href="/rwd/bind/ByUniProtids.jsp?anchor=P">P</a>
+              
+                &nbsp;<a href="/rwd/bind/ByUniProtids.jsp?anchor=Q">Q</a>
+              
+                &nbsp;<a href="/rwd/bind/ByUniProtids.jsp?anchor=R">R</a>
+              
+                &nbsp;<a href="/rwd/bind/ByUniProtids.jsp?anchor=S">S</a>
+              
+                &nbsp;<a href="/rwd/bind/ByUniProtids.jsp?anchor=V">V</a>
+              
+                &nbsp;<a href="/rwd/bind/ByUniProtids.jsp?anchor=W">W</a>
+              
+            </form>
+            <p>Protein Targets in BindingDB are mapped to UniProt entries based on 100% sequence identity, with the program BLAST.  Note that the BindingDB and UniProt sequences do not need to be exactly the same length to meet this criterion. UniProt's Secondary Accession IDs are obsolete IDs for the same protein, and are included here because older papers may use these IDs.  
+            </p>
+           <div class="index_table"><ol>
+             <li class="grid"><div class="item-1">Primary ID</div><div class="item-2">UniProt Recommended Name</div><div class="item-3">Secondary IDs</div><div class="item-4">BindingDB Name</div><div class="item-5">Affinity Link(s)</div><div class="item-6">Articles</div><div class="item-7">Downloads</div></li>
+             <li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A024B7W1/entry">A0A024B7W1</a></div><div class="item-2">Genome polyprotein</div><div class="item-3"></div><div class="item-4">Genome polyprotein</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=972&target=UNIPROT:A0A024B7W1&tag=polec50&column=EC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">EC50:&nbsp;1</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:9594">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_972_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_972_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_972.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A087WW23/entry">A0A087WW23</a></div><div class="item-2">Arachidonate 5-lipoxygenase-activating protein</div><div class="item-3"></div><div class="item-4">Arachidonate 5-lipoxygenase-activating protein</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=6837&target=UNIPROT:A0A087WW23&tag=polki&column=KI&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Ki:&nbsp;190 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:6679">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_6837_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_6837_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_6837.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A090N8E9/entry">A0A090N8E9</a></div><div class="item-2"></div><div class="item-3"></div><div class="item-4">Histone-lysine N-methyltransferase EZH2/Polycomb protein EED [40-441]/Polycomb protein SUZ12 [559-739]</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=50003645&target=UNIPROT:A0A090N8E9&tag=comkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;1</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:6067">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/rwd/data/downloads/ctenK5000/BDBcomp_50003645_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5000/BDBcomp_50003645_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5000/BDBcomp_50003645.tsv">TSV</a></div>
+</li>
+<li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A090N8E9/entry">A0A090N8E9</a></div><div class="item-2"></div><div class="item-3"></div><div class="item-4">Histone-binding protein RBBP4/Histone-lysine N-methyltransferase EZH2/Polycomb protein EED/Polycomb protein SUZ12/Zinc finger protein AEBP2</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=50003643&target=UNIPROT:A0A090N8E9&tag=comic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;3 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:6067">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/rwd/data/downloads/ctenK5000/BDBcomp_50003643_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5000/BDBcomp_50003643_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5000/BDBcomp_50003643.tsv">TSV</a></div>
+</li>
+<li class="allLink grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A090N8E9/entry">A0A090N8E9</a></div><div class="item-2"></div><div class="item-3"></div><div class="item-4">...</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=50003645,50003643&target=UNIPROT:A0A090N8E9&tag=comic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;3 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=50003645,50003643&target=UNIPROT:A0A090N8E9&tag=comkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;1</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:6067">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A0B4J268/entry">A0A0B4J268</a></div><div class="item-2">T cell receptor alpha variable 4</div><div class="item-3"></div><div class="item-4">T cell receptor alpha variable 4</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=49001225&target=UNIPROT:A0A0B4J268&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;232 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:5826">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK4900/BDBpoly_49001225_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK4900/BDBpoly_49001225_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK4900/BDBpoly_49001225.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A0C5B5G6/entry">A0A0C5B5G6</a></div><div class="item-2">Mitochondrial-derived peptide MOTS-c</div><div class="item-3"></div><div class="item-4">Mitochondrial-derived peptide MOTS-c/Humanin</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=434&target=UNIPROT:A0A0C5B5G6&tag=comic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;27 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:12552">1</a></div><div class="item-7"></div>
+</li>
+<li class="allLink grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A0C5B5G6/entry">A0A0C5B5G6</a></div><div class="item-2">Mitochondrial-derived peptide MOTS-c</div><div class="item-3"></div><div class="item-4">...</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=1812&complexid=434&blastSeq=UNIPROT:A0A0C5B5G6&tag=blastic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;27 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:12552">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A0C5PRQ1/entry">A0A0C5PRQ1</a></div><div class="item-2">Zinc metalloproteinase dpy-31</div><div class="item-3"></div><div class="item-4">Zinc metalloproteinase dpy-31</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50000292&target=UNIPROT:A0A0C5PRQ1&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;5 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50006414">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50000292_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50000292_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50000292.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A0D1DYD5/entry">A0A0D1DYD5</a></div><div class="item-2">Acetyl-CoA carboxylase</div><div class="item-3"></div><div class="item-4">Acetyl-CoA carboxylase</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=1240&target=UNIPROT:A0A0D1DYD5&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;45 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:10687">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_1240_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_1240_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_1240.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A0D1GTM7/entry">A0A0D1GTM7</a></div><div class="item-2"></div><div class="item-3"></div><div class="item-4">DNA-directed RNA polymerase subunit alpha/beta/beta'/omega</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=461&target=UNIPROT:A0A0D1GTM7&tag=comic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;6 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:12827">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A0G2K344/entry">A0A0G2K344</a></div><div class="item-2">Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform</div><div class="item-3"></div><div class="item-4">Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=598&target=UNIPROT:A0A0G2K344&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;37 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50016879">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_598_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_598_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_598.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A0G4Q818/entry">A0A0G4Q818</a></div><div class="item-2">Urease subunit gamma</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A0A379EIG0/entry">A0A379EIG0</a></div><div class="item-4">Urease subunit alpha [F36L]/beta/gamma</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=212&target=UNIPROT:A0A0G4Q818&tag=comki&column=KI&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Ki:&nbsp;11 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=212&target=UNIPROT:A0A0G4Q818&tag=comic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;11 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:1216">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/rwd/data/downloads/ctenK0/BDBcomp_212_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK0/BDBcomp_212_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK0/BDBcomp_212.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A0H3JRU9/entry">A0A0H3JRU9</a></div><div class="item-2">Pyruvate carboxylase</div><div class="item-3"></div><div class="item-4">Pyruvate carboxylase</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001905&target=UNIPROT:A0A0H3JRU9&tag=polki&column=KI&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Ki:&nbsp;10 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001905&target=UNIPROT:A0A0H3JRU9&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;22 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50022051">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A0H3JXA8/entry">A0A0H3JXA8</a></div><div class="item-2">D-histidine 2-aminobutanoyltransferase</div><div class="item-3"></div><div class="item-4">D-histidine 2-aminobutanoyltransferase</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001925&target=UNIPROT:A0A0H3JXA8&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;2 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001925&target=UNIPROT:A0A0H3JXA8&tag=polkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;4</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50022990">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A0K2E2J2/entry">A0A0K2E2J2</a></div><div class="item-2">RNA-directed RNA polymerase</div><div class="item-3"></div><div class="item-4">Genome polyprotein</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=1515&target=UNIPROT:A0A0K2E2J2&tag=polki&column=KI&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Ki:&nbsp;19 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=1515&target=UNIPROT:A0A0K2E2J2&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;28 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:11732">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_1515_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_1515_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_1515.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A0R4IM31/entry">A0A0R4IM31</a></div><div class="item-2">Olfactory receptor class A-like protein 1</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A8E0W7/entry">A8E0W7</a> <a href="https://www.uniprot.org/uniprotkb/B3DJV6/entry">B3DJV6</a> <a href="https://www.uniprot.org/uniprotkb/Q58QC6/entry">Q58QC6</a> <a href="https://www.uniprot.org/uniprotkb/Q597G5/entry">Q597G5</a></div><div class="item-4">Olfactory receptor class A-like protein 1</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=9913&target=UNIPROT:A0A0R4IM31&tag=polec50&column=EC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">EC50:&nbsp;11</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:8055">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_9913_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_9913_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_9913.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A143ZZK9/entry">A0A143ZZK9</a></div><div class="item-2">P-type sodium-transporting ATPase4</div><div class="item-3"></div><div class="item-4">P-type sodium-transporting ATPase4</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001890&target=UNIPROT:A0A143ZZK9&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;2 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001890&target=UNIPROT:A0A143ZZK9&tag=polec50&column=EC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">EC50:&nbsp;6</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50021917,50023351">2</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A144A134/entry">A0A144A134</a></div><div class="item-2">IMP-specific 5'-nucleotidase 1</div><div class="item-3"></div><div class="item-4">IMP-specific 5'-nucleotidase 1</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001933&target=UNIPROT:A0A144A134&tag=polkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;2</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50022319">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A1D8PKB4/entry">A0A1D8PKB4</a></div><div class="item-2">Serine/threonine protein kinase YCK2</div><div class="item-3"></div><div class="item-4">Serine/threonine protein kinase YCK2</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50005111&target=UNIPROT:A0A1D8PKB4&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;31 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50023229">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A2R8YG87/entry">A0A2R8YG87</a></div><div class="item-2">Chymotrypsin</div><div class="item-3"></div><div class="item-4">Chymotrypsinogen B</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001044&target=UNIPROT:A0A2R8YG87&tag=polki&column=KI&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Ki:&nbsp;15 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001044&target=UNIPROT:A0A2R8YG87&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;24 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50015182,50016906,50017875,50017915,50029447,50036999,50037218,50037244,50041455,50043246">10</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001044_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001044_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001044.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A379F7L6/entry">A0A379F7L6</a></div><div class="item-2"></div><div class="item-3"></div><div class="item-4">Urease subunit alpha [F36L]/beta/gamma</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=212&target=UNIPROT:A0A379F7L6&tag=comki&column=KI&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Ki:&nbsp;11 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=212&target=UNIPROT:A0A379F7L6&tag=comic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;11 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:1216">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/rwd/data/downloads/ctenK0/BDBcomp_212_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK0/BDBcomp_212_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK0/BDBcomp_212.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A5G2RFL7/entry">A0A5G2RFL7</a></div><div class="item-2">Platelet-activating factor acetylhydrolase</div><div class="item-3"></div><div class="item-4">Platelet-activating factor acetylhydrolase [136-227]</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50002703&target=UNIPROT:A0A5G2RFL7&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;14 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50005742">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50002703_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50002703_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50002703.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A7P0TAL9/entry">A0A7P0TAL9</a></div><div class="item-2">Serine/threonine-protein</div><div class="item-3"></div><div class="item-4">Interferon-induced, double-stranded RNA-activated protein kinase [252-551]/Eukaryotic translation initiation factor 2-alpha kinase 3 [536-1116]</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=486&target=UNIPROT:A0A7P0TAL9&tag=comic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;171 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:13394">1</a></div><div class="item-7"></div>
+</li>
+<li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A7P0TAL9/entry">A0A7P0TAL9</a></div><div class="item-2">Serine/threonine-protein</div><div class="item-3"></div><div class="item-4">Interferon-induced, double-stranded RNA-activated protein kinase /Eukaryotic translation initiation factor 2-alpha kinase 3 [536-1116]/Small ubiquitin-related modifier 1/eIF-2-alpha kinase GCN2 </div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=468&target=UNIPROT:A0A7P0TAL9&tag=comic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;171 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:12988">1</a></div><div class="item-7"></div>
+</li>
+<li class="allLink grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A7P0TAL9/entry">A0A7P0TAL9</a></div><div class="item-2">Serine/threonine-protein</div><div class="item-3"></div><div class="item-4">...</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=1978&complexid=486,468&blastSeq=UNIPROT:A0A7P0TAL9&tag=blastic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;342 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:12988,13394">2</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A8C0LZB8/entry">A0A8C0LZB8</a></div><div class="item-2"></div><div class="item-3"></div><div class="item-4">Receptor protein-tyrosine kinase</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=1049&target=UNIPROT:A0A8C0LZB8&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;5 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:10395">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_1049_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_1049_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_1049.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A8I3NP04/entry">A0A8I3NP04</a></div><div class="item-2">Glucagon receptor</div><div class="item-3"></div><div class="item-4">Uncharacterized protein [173-650]</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50004665&target=UNIPROT:A0A8I3NP04&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;2 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50032778,50040409">2</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50004665_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50004665_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50004665.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0A8M1PAD4/entry">A0A8M1PAD4</a></div><div class="item-2">Tyrosinase</div><div class="item-3"></div><div class="item-4">Tyrosinase precursor</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50007716&target=UNIPROT:A0A8M1PAD4&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;6 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50001985">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50007716_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50007716_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50007716.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0AAJ0YC41/entry">A0AAJ0YC41</a></div><div class="item-2"></div><div class="item-3"></div><div class="item-4">Choline trimethylamine-lyase</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=2089&target=UNIPROT:A0AAJ0YC41&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;5 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:4322">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_2089_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_2089_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_2089.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0AVT1/entry">A0AVT1</a></div><div class="item-2">Ubiquitin-like modifier-activating enzyme 6</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A6N8M7/entry">A6N8M7</a> <a href="https://www.uniprot.org/uniprotkb/B2RAV3/entry">B2RAV3</a> <a href="https://www.uniprot.org/uniprotkb/Q4W5K0/entry">Q4W5K0</a> <a href="https://www.uniprot.org/uniprotkb/Q6UV21/entry">Q6UV21</a> <a href="https://www.uniprot.org/uniprotkb/Q86T78/entry">Q86T78</a> <a href="https://www.uniprot.org/uniprotkb/Q86TC7/entry">Q86TC7</a> <a href="https://www.uniprot.org/uniprotkb/Q8N5T3/entry">Q8N5T3</a> <a href="https://www.uniprot.org/uniprotkb/Q8N9E4/entry">Q8N9E4</a> <a href="https://www.uniprot.org/uniprotkb/Q9H3T7/entry">Q9H3T7</a> <a href="https://www.uniprot.org/uniprotkb/Q9NVC9/entry">Q9NVC9</a></div><div class="item-4">Ubiquitin-like modifier-activating enzyme 6</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50006337&target=UNIPROT:A0AVT1&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;18 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50002119,50016433,50042513,935">4</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50006337_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50006337_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50006337.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0EPY1/entry">A0EPY1</a></div><div class="item-2"></div><div class="item-3"></div><div class="item-4">Dihydrofolate reductase</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=1095&target=UNIPROT:A0EPY1&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;18 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:10054">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_1095_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_1095_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_1095.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0FGR8/entry">A0FGR8</a></div><div class="item-2">Extended synaptotagmin-2</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A4D229/entry">A4D229</a> <a href="https://www.uniprot.org/uniprotkb/Q69YJ2/entry">Q69YJ2</a> <a href="https://www.uniprot.org/uniprotkb/Q6UKI4/entry">Q6UKI4</a> <a href="https://www.uniprot.org/uniprotkb/Q6ZTU0/entry">Q6ZTU0</a> <a href="https://www.uniprot.org/uniprotkb/Q6ZVU1/entry">Q6ZVU1</a> <a href="https://www.uniprot.org/uniprotkb/Q9BQS0/entry">Q9BQS0</a> <a href="https://www.uniprot.org/uniprotkb/Q9NW47/entry">Q9NW47</a> <a href="https://www.uniprot.org/uniprotkb/Q9ULJ2/entry">Q9ULJ2</a></div><div class="item-4">Extended synaptotagmin-2</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50002534&target=UNIPROT:A0FGR8&tag=polkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;2</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50022496">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0QP27/entry">A0QP27</a></div><div class="item-2">Trehalose monomycolate exporter MmpL3</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/I7G2R2/entry">I7G2R2</a></div><div class="item-4">Trehalose monomycolate exporter MmpL3</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001563&target=UNIPROT:A0QP27&tag=polki&column=KI&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Ki:&nbsp;2 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001563&target=UNIPROT:A0QP27&tag=polkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;2</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50019446,50019538">2</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001563_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001563_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001563.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0QVH7/entry">A0QVH7</a></div><div class="item-2">1-deoxy-D-xylulose 5-phosphate reductoisomerase</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/I7G8T5/entry">I7G8T5</a></div><div class="item-4">1-deoxy-D-xylulose 5-phosphate reductoisomerase</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50006037&target=UNIPROT:A0QVH7&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;5 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50039558">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50006037_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50006037_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50006037.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0R211/entry">A0R211</a></div><div class="item-2">Decaprenyl-phosphate N-acetylglucosaminephosphotransferase</div><div class="item-3"></div><div class="item-4">Decaprenyl-phosphate N-acetylglucosaminephosphotransferase</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001503&target=UNIPROT:A0R211&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;1 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50018880">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001503_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001503_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001503.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0R607/entry">A0R607</a></div><div class="item-2">Decaprenylphosphoryl-beta-D-ribose oxidase</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/I7FMU1/entry">I7FMU1</a></div><div class="item-4">Decaprenylphosphoryl-beta-D-ribose oxidase</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001299&target=UNIPROT:A0R607&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;1 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001299&target=UNIPROT:A0R607&tag=polkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;1</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50016897,50023207">2</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001299_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001299_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001299.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0R666/entry">A0R666</a></div><div class="item-2">HTH-type transcriptional regulator EthR</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/I7GGF8/entry">I7GGF8</a></div><div class="item-4">HTH-type transcriptional regulator EthR</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50006168&target=UNIPROT:A0R666&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;1 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50040503">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50006168_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50006168_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50006168.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A0SYQ0/entry">A0SYQ0</a></div><div class="item-2">Prostaglandin E synthase</div><div class="item-3"></div><div class="item-4">Prostaglandin E synthase</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50006918&target=UNIPROT:A0SYQ0&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;8 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50002614,50044757,50046990,50047864">4</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50006918_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50006918_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50006918.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A1L0T0/entry">A1L0T0</a></div><div class="item-2">2-hydroxyacyl-CoA lyase 2</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/O43341/entry">O43341</a> <a href="https://www.uniprot.org/uniprotkb/Q96F08/entry">Q96F08</a> <a href="https://www.uniprot.org/uniprotkb/Q99651/entry">Q99651</a> <a href="https://www.uniprot.org/uniprotkb/Q9BWN5/entry">Q9BWN5</a> <a href="https://www.uniprot.org/uniprotkb/Q9UEB2/entry">Q9UEB2</a></div><div class="item-4">2-hydroxyacyl-CoA lyase 2</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50002781&target=UNIPROT:A1L0T0&tag=polkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;1</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50022496">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A1L314/entry">A1L314</a></div><div class="item-2">Macrophage-expressed gene 1 protein</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A1L315/entry">A1L315</a> <a href="https://www.uniprot.org/uniprotkb/Q61889/entry">Q61889</a></div><div class="item-4">Macrophage-expressed gene 1 protein</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001650&target=UNIPROT:A1L314&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;2 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50020040">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001650_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001650_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001650.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A1L390/entry">A1L390</a></div><div class="item-2">Pleckstrin homology domain-containing family G member 3</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A1L389/entry">A1L389</a> <a href="https://www.uniprot.org/uniprotkb/B5MEC9/entry">B5MEC9</a> <a href="https://www.uniprot.org/uniprotkb/O60339/entry">O60339</a> <a href="https://www.uniprot.org/uniprotkb/Q6GMS3/entry">Q6GMS3</a> <a href="https://www.uniprot.org/uniprotkb/Q6P4B1/entry">Q6P4B1</a> <a href="https://www.uniprot.org/uniprotkb/Q7L3S3/entry">Q7L3S3</a> <a href="https://www.uniprot.org/uniprotkb/Q86SW7/entry">Q86SW7</a> <a href="https://www.uniprot.org/uniprotkb/Q8TEF5/entry">Q8TEF5</a> <a href="https://www.uniprot.org/uniprotkb/Q96EW6/entry">Q96EW6</a> <a href="https://www.uniprot.org/uniprotkb/Q9BT82/entry">Q9BT82</a></div><div class="item-4">Pleckstrin homology domain-containing family G member 3</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50004439&target=UNIPROT:A1L390&tag=polkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;1</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50022496">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A1L3X0/entry">A1L3X0</a></div><div class="item-2">Very long chain fatty acid elongase 7</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/Q589T3/entry">Q589T3</a> <a href="https://www.uniprot.org/uniprotkb/Q9H5D0/entry">Q9H5D0</a> <a href="https://www.uniprot.org/uniprotkb/Q9NT66/entry">Q9NT66</a></div><div class="item-4">Elongation of very long chain fatty acids protein 7</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001282&target=UNIPROT:A1L3X0&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;4 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50016617">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001282_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001282_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001282.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A1Z1Q3/entry">A1Z1Q3</a></div><div class="item-2">ADP-ribose glycohydrolase MACROD2</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A6NFF7/entry">A6NFF7</a> <a href="https://www.uniprot.org/uniprotkb/B0QZ39/entry">B0QZ39</a> <a href="https://www.uniprot.org/uniprotkb/B3KWV0/entry">B3KWV0</a> <a href="https://www.uniprot.org/uniprotkb/Q0P6D5/entry">Q0P6D5</a> <a href="https://www.uniprot.org/uniprotkb/Q495E0/entry">Q495E0</a> <a href="https://www.uniprot.org/uniprotkb/Q5W199/entry">Q5W199</a> <a href="https://www.uniprot.org/uniprotkb/Q6ZN71/entry">Q6ZN71</a></div><div class="item-4">ADP-ribose glycohydrolase MACROD2</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50007815&target=UNIPROT:A1Z1Q3&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;3 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50007815&target=UNIPROT:A1Z1Q3&tag=polkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;1</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50002610,50016474">2</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50007815_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50007815_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50007815.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A2AGL3/entry">A2AGL3</a></div><div class="item-2">Ryanodine receptor 3</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/P70184/entry">P70184</a> <a href="https://www.uniprot.org/uniprotkb/P70185/entry">P70185</a> <a href="https://www.uniprot.org/uniprotkb/Q3V1H0/entry">Q3V1H0</a> <a href="https://www.uniprot.org/uniprotkb/Q4JFC4/entry">Q4JFC4</a> <a href="https://www.uniprot.org/uniprotkb/Q60836/entry">Q60836</a> <a href="https://www.uniprot.org/uniprotkb/Q62175/entry">Q62175</a> <a href="https://www.uniprot.org/uniprotkb/Q62198/entry">Q62198</a> <a href="https://www.uniprot.org/uniprotkb/Q9QY91/entry">Q9QY91</a></div><div class="item-4">Ryanodine receptor 3</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50000115&target=UNIPROT:A2AGL3&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;1 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50005106">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50000115_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50000115_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50000115.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A2APX8/entry">A2APX8</a></div><div class="item-2">Sodium channel protein type 1 subunit alpha</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A2APX6/entry">A2APX6</a> <a href="https://www.uniprot.org/uniprotkb/A2APX7/entry">A2APX7</a> <a href="https://www.uniprot.org/uniprotkb/Q68V28/entry">Q68V28</a></div><div class="item-4">Sodium channel protein type 1 subunit alpha [1489-1708]</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50006959&target=UNIPROT:A2APX8&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;6 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50006959&target=UNIPROT:A2APX8&tag=polkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;1</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50046558,50046772">2</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50006959_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50006959_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50006959.tsv">TSV</a></div>
+</li>
+<li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A2APX8/entry">A2APX8</a></div><div class="item-2">Sodium channel protein type 1 subunit alpha</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A2APX6/entry">A2APX6</a> <a href="https://www.uniprot.org/uniprotkb/A2APX7/entry">A2APX7</a> <a href="https://www.uniprot.org/uniprotkb/Q68V28/entry">Q68V28</a></div><div class="item-4">Sodium channel protein type 1 subunit alpha/subunit beta-1/subunit beta-2</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=50001251&target=UNIPROT:A2APX8&tag=comic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;1 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50010964">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/rwd/data/downloads/ctenK5000/BDBcomp_50001251_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5000/BDBcomp_50001251_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5000/BDBcomp_50001251.tsv">TSV</a></div>
+</li>
+<li class="allLink grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A2APX8/entry">A2APX8</a></div><div class="item-2">Sodium channel protein type 1 subunit alpha</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A2APX6/entry">A2APX6</a> <a href="https://www.uniprot.org/uniprotkb/A2APX7/entry">A2APX7</a> <a href="https://www.uniprot.org/uniprotkb/Q68V28/entry">Q68V28</a></div><div class="item-4">...</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50006959,50000817&complexid=50001251&blastSeq=UNIPROT:A2APX8&tag=blastic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;7 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50006959,50000817&complexid=50001251&blastSeq=UNIPROT:A2APX8&tag=blastkd&column=KD&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;1</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50010964,50046558,50046772">3</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A2RI47/entry">A2RI47</a></div><div class="item-2">Thiamine transporter ThiT</div><div class="item-3"></div><div class="item-4">Thiamine transporter ThiT</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=6918&target=UNIPROT:A2RI47&tag=polkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;5</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:6751">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_6918_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_6918_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_6918.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A2RRP1/entry">A2RRP1</a></div><div class="item-2">NBAS subunit of NRZ tethering complex</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/O95790/entry">O95790</a> <a href="https://www.uniprot.org/uniprotkb/Q2VPJ7/entry">Q2VPJ7</a> <a href="https://www.uniprot.org/uniprotkb/Q53TK6/entry">Q53TK6</a> <a href="https://www.uniprot.org/uniprotkb/Q86V39/entry">Q86V39</a> <a href="https://www.uniprot.org/uniprotkb/Q8NFY8/entry">Q8NFY8</a> <a href="https://www.uniprot.org/uniprotkb/Q9Y3W5/entry">Q9Y3W5</a></div><div class="item-4">NBAS subunit of NRZ tethering complex</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50003026&target=UNIPROT:A2RRP1&tag=polkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;2</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50022496">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A2V9Z4/entry">A2V9Z4</a></div><div class="item-2">Albumin</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A2V9Z2/entry">A2V9Z2</a></div><div class="item-4">Albumin</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001622&target=UNIPROT:A2V9Z4&tag=polki&column=KI&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Ki:&nbsp;1 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50019763">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001622_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001622_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001622.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A3EZI9/entry">A3EZI9</a></div><div class="item-2">Genome polyprotein</div><div class="item-3"></div><div class="item-4">Genome polyprotein [1658-1692]</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=50000400&target=UNIPROT:A3EZI9&tag=comic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;4 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=50000400&target=UNIPROT:A3EZI9&tag=comkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;4</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:3833">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/rwd/data/downloads/ctenK5000/BDBcomp_50000400_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5000/BDBcomp_50000400_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5000/BDBcomp_50000400.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A3M3H0/entry">A3M3H0</a></div><div class="item-2">Adhesin Ata autotransporter</div><div class="item-3"></div><div class="item-4">Adhesin Ata autotransporter</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=457&target=UNIPROT:A3M3H0&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;87 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:11400,597">2</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_457_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_457_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_457.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A3QJX7/entry">A3QJX7</a></div><div class="item-2">Opioid receptor, delta 1a</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A0A8M1PAZ1/entry">A0A8M1PAZ1</a></div><div class="item-4">Opioid receptor homologue</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50007337&target=UNIPROT:A3QJX7&tag=polki&column=KI&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Ki:&nbsp;8 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50049044">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50007337_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50007337_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50007337.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A3RGC1/entry">A3RGC1</a></div><div class="item-2">Vitamin D3 receptor</div><div class="item-3"></div><div class="item-4">Vitamin D3 receptor</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50003890&target=UNIPROT:A3RGC1&tag=polkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;1</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50039088">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50003890_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50003890_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50003890.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A4D1B5/entry">A4D1B5</a></div><div class="item-2">Gamma-secretase-activating protein</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A4D1B6/entry">A4D1B6</a> <a href="https://www.uniprot.org/uniprotkb/Q3MJC0/entry">Q3MJC0</a> <a href="https://www.uniprot.org/uniprotkb/Q8ND73/entry">Q8ND73</a> <a href="https://www.uniprot.org/uniprotkb/Q9UMH3/entry">Q9UMH3</a> <a href="https://www.uniprot.org/uniprotkb/Q9Y4L9/entry">Q9Y4L9</a></div><div class="item-4">Gamma-secretase-activating protein</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=7163&target=UNIPROT:A4D1B5&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;3 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50018238,6894">2</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_7163_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_7163_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_7163.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A4D1E9/entry">A4D1E9</a></div><div class="item-2">GTP-binding protein 10</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/B4DFY6/entry">B4DFY6</a> <a href="https://www.uniprot.org/uniprotkb/Q3B7A6/entry">Q3B7A6</a> <a href="https://www.uniprot.org/uniprotkb/Q5H9V2/entry">Q5H9V2</a> <a href="https://www.uniprot.org/uniprotkb/Q8IXG8/entry">Q8IXG8</a> <a href="https://www.uniprot.org/uniprotkb/Q8N982/entry">Q8N982</a> <a href="https://www.uniprot.org/uniprotkb/Q8WU16/entry">Q8WU16</a> <a href="https://www.uniprot.org/uniprotkb/Q9BSP1/entry">Q9BSP1</a> <a href="https://www.uniprot.org/uniprotkb/Q9Y6T6/entry">Q9Y6T6</a></div><div class="item-4">GTP-binding protein 10</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50002670&target=UNIPROT:A4D1E9&tag=polkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;1</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50022496">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A4D1P6/entry">A4D1P6</a></div><div class="item-2">WD repeat-containing protein 91</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A6NK54/entry">A6NK54</a> <a href="https://www.uniprot.org/uniprotkb/C9JMI4/entry">C9JMI4</a> <a href="https://www.uniprot.org/uniprotkb/Q6FI65/entry">Q6FI65</a> <a href="https://www.uniprot.org/uniprotkb/Q6MZQ1/entry">Q6MZQ1</a> <a href="https://www.uniprot.org/uniprotkb/Q6P4I1/entry">Q6P4I1</a> <a href="https://www.uniprot.org/uniprotkb/Q96AE5/entry">Q96AE5</a> <a href="https://www.uniprot.org/uniprotkb/Q96G63/entry">Q96G63</a> <a href="https://www.uniprot.org/uniprotkb/Q9H062/entry">Q9H062</a> <a href="https://www.uniprot.org/uniprotkb/Q9H9B6/entry">Q9H9B6</a> <a href="https://www.uniprot.org/uniprotkb/Q9NVG7/entry">Q9NVG7</a> <a href="https://www.uniprot.org/uniprotkb/Q9NZY6/entry">Q9NZY6</a></div><div class="item-4">WD repeat-containing protein 91</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001700&target=UNIPROT:A4D1P6&tag=polkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;18</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50020552">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001700_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001700_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50001700.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A4IFJ5/entry">A4IFJ5</a></div><div class="item-2">Cytosolic phospholipase A2</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/Q1XD55/entry">Q1XD55</a></div><div class="item-4">Cytosolic phospholipase A2</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50000766&target=UNIPROT:A4IFJ5&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;69 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50007190,50007245">2</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50000766_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50000766_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50000766.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A4Q9F0/entry">A4Q9F0</a></div><div class="item-2">Tubulin polyglutamylase TTLL7</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A4Q9E9/entry">A4Q9E9</a> <a href="https://www.uniprot.org/uniprotkb/Q8C417/entry">Q8C417</a> <a href="https://www.uniprot.org/uniprotkb/Q9D5V3/entry">Q9D5V3</a></div><div class="item-4">Tubulin polyglutamylase TTLL7</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50006405&target=UNIPROT:A4Q9F0&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;1 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50043184">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50006405_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50006405_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50006405.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A5A4K9/entry">A5A4K9</a></div><div class="item-2">Growth hormone secretagogue receptor type 1</div><div class="item-3"></div><div class="item-4">Growth hormone secretagogue receptor type 1</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50003893&target=UNIPROT:A5A4K9&tag=polec50&column=EC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">EC50:&nbsp;1</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50041662">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50003893_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50003893_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50003893.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A5D7B7/entry">A5D7B7</a></div><div class="item-2">Prolyl endopeptidase FAP</div><div class="item-3"></div><div class="item-4">Prolyl endopeptidase FAP</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50007006&target=UNIPROT:A5D7B7&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;5 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50046844">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50007006_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50007006_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50007006.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A5D7T0/entry">A5D7T0</a></div><div class="item-2">Calcium/calmodulin-dependent protein kinase II inhibitor 2</div><div class="item-3"></div><div class="item-4">Calcium/calmodulin-dependent protein kinase II inhibitor 2</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=5262&target=UNIPROT:A5D7T0&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;3 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:5695">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_5262_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_5262_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_5262.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A5GZW8/entry">A5GZW8</a></div><div class="item-2">Succinate dehydrogenase [ubiquinone] cytochrome b small subunit, mitochondrial</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A7E1T4/entry">A7E1T4</a> <a href="https://www.uniprot.org/uniprotkb/A7E1T8/entry">A7E1T8</a></div><div class="item-4">Succinate dehydrogenase [ubiquinone] cytochrome b small/cytochrome b560 subunit, mitochondrial</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=50001693&target=UNIPROT:A5GZW8&tag=comic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;1 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50045755">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/rwd/data/downloads/ctenK5000/BDBcomp_50001693_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5000/BDBcomp_50001693_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5000/BDBcomp_50001693.tsv">TSV</a></div>
+</li>
+<li class="allLink grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A5GZW8/entry">A5GZW8</a></div><div class="item-2">Succinate dehydrogenase [ubiquinone] cytochrome b small subunit, mitochondrial</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A7E1T4/entry">A7E1T4</a> <a href="https://www.uniprot.org/uniprotkb/A7E1T8/entry">A7E1T8</a></div><div class="item-4">...</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50006854&complexid=50001693&blastSeq=UNIPROT:A5GZW8&tag=blastic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;1 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50045755">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A5HC98/entry">A5HC98</a></div><div class="item-2">RNA-directed RNA polymerase L</div><div class="item-3"></div><div class="item-4">RNA-directed RNA polymerase L</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001820&target=UNIPROT:A5HC98&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;12 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50021351">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A5LHX3/entry">A5LHX3</a></div><div class="item-2">Proteasome subunit beta type-11</div><div class="item-3"></div><div class="item-4">A5LHX3/O14818/P20618/P25786/P25787/P25788/P25789/P28062/P28065/P28066/P28070/P28072/P28074/P40306/P49720/P49721/P60900/Q8TAA3/Q99436</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=50000077&target=UNIPROT:A5LHX3&tag=comic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;215 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=50000077&target=UNIPROT:A5LHX3&tag=comec50&column=EC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">EC50:&nbsp;3</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50002436,50003365,50003400,50003707,50003805,50007950,50008393,50009743,50010256,50013950,50013990,50014225,50015886,50016246,50016535,50017666,50044165">17</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/rwd/data/downloads/ctenK5000/BDBcomp_50000077_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5000/BDBcomp_50000077_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5000/BDBcomp_50000077.tsv">TSV</a></div>
+</li>
+<li class="allLink grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A5LHX3/entry">A5LHX3</a></div><div class="item-2">Proteasome subunit beta type-11</div><div class="item-3"></div><div class="item-4">...</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50006565&complexid=50000077&blastSeq=UNIPROT:A5LHX3&tag=blastic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;215 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50006565&complexid=50000077&blastSeq=UNIPROT:A5LHX3&tag=blastec50&column=EC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">EC50:&nbsp;3</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50002436,50003365,50003400,50003707,50003805,50007950,50008393,50009743,50010256,50013950,50013990,50014225,50015886,50016246,50016535,50017666,50044165">17</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A5X5Y0/entry">A5X5Y0</a></div><div class="item-2">5-hydroxytryptamine receptor 3E</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A8IKD7/entry">A8IKD7</a> <a href="https://www.uniprot.org/uniprotkb/E9PGF1/entry">E9PGF1</a> <a href="https://www.uniprot.org/uniprotkb/Q495G1/entry">Q495G1</a> <a href="https://www.uniprot.org/uniprotkb/Q495G3/entry">Q495G3</a> <a href="https://www.uniprot.org/uniprotkb/Q6V706/entry">Q6V706</a> <a href="https://www.uniprot.org/uniprotkb/Q6V707/entry">Q6V707</a> <a href="https://www.uniprot.org/uniprotkb/Q7Z6B2/entry">Q7Z6B2</a></div><div class="item-4">5-hydroxytryptamine receptor 3A/3E</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=50017425&target=UNIPROT:A5X5Y0&tag=comic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;1 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50002545">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/rwd/data/downloads/ctenK5001/BDBcomp_50017425_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5001/BDBcomp_50017425_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5001/BDBcomp_50017425.tsv">TSV</a></div>
+</li>
+<li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A5X5Y0/entry">A5X5Y0</a></div><div class="item-2">5-hydroxytryptamine receptor 3E</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A8IKD7/entry">A8IKD7</a> <a href="https://www.uniprot.org/uniprotkb/E9PGF1/entry">E9PGF1</a> <a href="https://www.uniprot.org/uniprotkb/Q495G1/entry">Q495G1</a> <a href="https://www.uniprot.org/uniprotkb/Q495G3/entry">Q495G3</a> <a href="https://www.uniprot.org/uniprotkb/Q6V706/entry">Q6V706</a> <a href="https://www.uniprot.org/uniprotkb/Q6V707/entry">Q6V707</a> <a href="https://www.uniprot.org/uniprotkb/Q7Z6B2/entry">Q7Z6B2</a></div><div class="item-4">5-hydroxytryptamine receptor 3A/3B/3C/3D/3E</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=50000005&target=UNIPROT:A5X5Y0&tag=comki&column=KI&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Ki:&nbsp;84 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=50000005&target=UNIPROT:A5X5Y0&tag=comic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;38 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50006783,50017211,50018070,50036596,50037228,50037593,50037632,50041223,50041254">9</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/rwd/data/downloads/ctenK5000/BDBcomp_50000005_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5000/BDBcomp_50000005_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5000/BDBcomp_50000005.tsv">TSV</a></div>
+</li>
+<li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A5X5Y0/entry">A5X5Y0</a></div><div class="item-2">5-hydroxytryptamine receptor 3E</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A8IKD7/entry">A8IKD7</a> <a href="https://www.uniprot.org/uniprotkb/E9PGF1/entry">E9PGF1</a> <a href="https://www.uniprot.org/uniprotkb/Q495G1/entry">Q495G1</a> <a href="https://www.uniprot.org/uniprotkb/Q495G3/entry">Q495G3</a> <a href="https://www.uniprot.org/uniprotkb/Q6V706/entry">Q6V706</a> <a href="https://www.uniprot.org/uniprotkb/Q6V707/entry">Q6V707</a> <a href="https://www.uniprot.org/uniprotkb/Q7Z6B2/entry">Q7Z6B2</a></div><div class="item-4">5-hydroxytryptamine receptor 1A/1B/1D/1E/1F/2A/2B/2C/3A/3B/3C/3D/3E/4/5A/6/7</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=50004311&target=UNIPROT:A5X5Y0&tag=comki&column=KI&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Ki:&nbsp;1 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=50004311&target=UNIPROT:A5X5Y0&tag=comic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;15 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=50004311&target=UNIPROT:A5X5Y0&tag=comkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;3</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50047316,50048645,50048838">3</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/rwd/data/downloads/ctenK5000/BDBcomp_50004311_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5000/BDBcomp_50004311_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5000/BDBcomp_50004311.tsv">TSV</a></div>
+</li>
+<li class="allLink grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A5X5Y0/entry">A5X5Y0</a></div><div class="item-2">5-hydroxytryptamine receptor 3E</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A8IKD7/entry">A8IKD7</a> <a href="https://www.uniprot.org/uniprotkb/E9PGF1/entry">E9PGF1</a> <a href="https://www.uniprot.org/uniprotkb/Q495G1/entry">Q495G1</a> <a href="https://www.uniprot.org/uniprotkb/Q495G3/entry">Q495G3</a> <a href="https://www.uniprot.org/uniprotkb/Q6V706/entry">Q6V706</a> <a href="https://www.uniprot.org/uniprotkb/Q6V707/entry">Q6V707</a> <a href="https://www.uniprot.org/uniprotkb/Q7Z6B2/entry">Q7Z6B2</a></div><div class="item-4">...</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50002577&complexid=50017425,50000005,50004311&blastSeq=UNIPROT:A5X5Y0&tag=blastki&column=KI&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Ki:&nbsp;85 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50002577&complexid=50017425,50000005,50004311&blastSeq=UNIPROT:A5X5Y0&tag=blastic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;54 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50002577&complexid=50017425,50000005,50004311&blastSeq=UNIPROT:A5X5Y0&tag=blastkd&column=KD&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;3</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50002545,50006783,50017211,50018070,50036596,50037228,50037593,50037632,50041223,50041254,50047316,50048645,50048838">13</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A5YKK6/entry">A5YKK6</a></div><div class="item-2">CCR4-NOT transcription complex subunit 1</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/Q68DX7/entry">Q68DX7</a> <a href="https://www.uniprot.org/uniprotkb/Q7Z3K2/entry">Q7Z3K2</a> <a href="https://www.uniprot.org/uniprotkb/Q8IWB8/entry">Q8IWB8</a> <a href="https://www.uniprot.org/uniprotkb/Q8TB53/entry">Q8TB53</a> <a href="https://www.uniprot.org/uniprotkb/Q9BVZ6/entry">Q9BVZ6</a> <a href="https://www.uniprot.org/uniprotkb/Q9UFR8/entry">Q9UFR8</a> <a href="https://www.uniprot.org/uniprotkb/Q9UI27/entry">Q9UI27</a> <a href="https://www.uniprot.org/uniprotkb/Q9Y2L0/entry">Q9Y2L0</a></div><div class="item-4">CCR4-NOT transcription complex subunit 1</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50002279&target=UNIPROT:A5YKK6&tag=polkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;2</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50022496">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A6IPZ9/entry">A6IPZ9</a></div><div class="item-2">Protein-serine/threonine kinase</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/B5DFI9/entry">B5DFI9</a></div><div class="item-4">Protein-serine/threonine kinase/[Pyruvate dehydrogenase (acetyl-transferring)] kinase isozyme 1/2/4, mitochondrial</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=50021424&target=UNIPROT:A6IPZ9&tag=comic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;1 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50003558">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/rwd/data/downloads/ctenK5002/BDBcomp_50021424_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5002/BDBcomp_50021424_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5002/BDBcomp_50021424.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A6NDG6/entry">A6NDG6</a></div><div class="item-2">Phosphoglycolate phosphatase</div><div class="item-3"></div><div class="item-4">Glycerol-3-phosphate phosphatase</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50001779&target=UNIPROT:A6NDG6&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;1 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50021212">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A6NHL2/entry">A6NHL2</a></div><div class="item-2">Tubulin alpha chain-like 3</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/B4DKL2/entry">B4DKL2</a> <a href="https://www.uniprot.org/uniprotkb/Q4QQJ5/entry">Q4QQJ5</a> <a href="https://www.uniprot.org/uniprotkb/Q9H6Z0/entry">Q9H6Z0</a></div><div class="item-4">Tubulin alpha chain-like 3/1A chain/1B chain/1C chain/3C chain/3E chain/4A chain/8 chain</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=50002629&target=UNIPROT:A6NHL2&tag=comic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;1 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50008294">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/rwd/data/downloads/ctenK5000/BDBcomp_50002629_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5000/BDBcomp_50002629_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK5000/BDBcomp_50002629.tsv">TSV</a></div>
+</li>
+<li class="allLink grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A6NHL2/entry">A6NHL2</a></div><div class="item-2">Tubulin alpha chain-like 3</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/B4DKL2/entry">B4DKL2</a> <a href="https://www.uniprot.org/uniprotkb/Q4QQJ5/entry">Q4QQJ5</a> <a href="https://www.uniprot.org/uniprotkb/Q9H6Z0/entry">Q9H6Z0</a></div><div class="item-4">...</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50000543&complexid=50002629&blastSeq=UNIPROT:A6NHL2&tag=blastic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;1 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50008294">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A6NHR9/entry">A6NHR9</a></div><div class="item-2">Structural maintenance of chromosomes flexible hinge domain-containing protein 1</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/O75141/entry">O75141</a> <a href="https://www.uniprot.org/uniprotkb/Q6AHX6/entry">Q6AHX6</a> <a href="https://www.uniprot.org/uniprotkb/Q6ZTQ8/entry">Q6ZTQ8</a> <a href="https://www.uniprot.org/uniprotkb/Q9H6Q2/entry">Q9H6Q2</a> <a href="https://www.uniprot.org/uniprotkb/Q9UG39/entry">Q9UG39</a></div><div class="item-4">Structural maintenance of chromosomes flexible hinge domain-containing protein 1</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50005007&target=UNIPROT:A6NHR9&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;1 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50005007&target=UNIPROT:A6NHR9&tag=polkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;1</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50022590">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A6NNY8/entry">A6NNY8</a></div><div class="item-2">Ubiquitin carboxyl-terminal hydrolase 27</div><div class="item-3"></div><div class="item-4">Ubiquitin carboxyl-terminal hydrolase 27</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50000335&target=UNIPROT:A6NNY8&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;1 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50010408">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50000335_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50000335_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50000335.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A6T4N4/entry">A6T4N4</a></div><div class="item-2">UDP-N-acetylmuramate--L-alanine ligase</div><div class="item-3"></div><div class="item-4">UDP-N-acetylmuramate--L-alanine ligase [A299V,V378L,T444A]</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=6069&target=UNIPROT:A6T4N4&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;1 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:6234">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_6069_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_6069_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_6069.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A6T4N9/entry">A6T4N9</a></div><div class="item-2">UDP-3-O-acyl-N-acetylglucosamine deacetylase</div><div class="item-3"></div><div class="item-4">UDP-3-O-acyl-N-acetylglucosamine deacetylase</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=970&target=UNIPROT:A6T4N9&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;3 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:9597">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_970_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_970_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_970.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A6T5R0/entry">A6T5R0</a></div><div class="item-2">UDP-2,3-diacylglucosamine hydrolase</div><div class="item-3"></div><div class="item-4">UDP-2,3-diacylglucosamine hydrolase</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=1693&target=UNIPROT:A6T5R0&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;26 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:12265">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_1693_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_1693_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_1693.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A7MBE0/entry">A7MBE0</a></div><div class="item-2">Solute carrier family 22 member 1</div><div class="item-3"></div><div class="item-4">Solute carrier family 22 member 1</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=49000187&target=UNIPROT:A7MBE0&tag=polki&column=KI&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Ki:&nbsp;12 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:4880,5524">2</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK4900/BDBpoly_49000187_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK4900/BDBpoly_49000187_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK4900/BDBpoly_49000187.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A7MCY6/entry">A7MCY6</a></div><div class="item-2">TANK-binding kinase 1-binding protein 1</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/B2RZG6/entry">B2RZG6</a> <a href="https://www.uniprot.org/uniprotkb/O94873/entry">O94873</a> <a href="https://www.uniprot.org/uniprotkb/Q14DW3/entry">Q14DW3</a></div><div class="item-4">TANK-binding kinase 1-binding protein 1</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50003853&target=UNIPROT:A7MCY6&tag=polkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;2</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50022496">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A8MPY1/entry">A8MPY1</a></div><div class="item-2">Gamma-aminobutyric acid receptor subunit rho-3</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/Q9UIV9/entry">Q9UIV9</a></div><div class="item-4">Gamma-aminobutyric acid receptor subunit rho-3</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=49000586&target=UNIPROT:A8MPY1&tag=polki&column=KI&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Ki:&nbsp;5 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:5282">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK4900/BDBpoly_49000586_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK4900/BDBpoly_49000586_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK4900/BDBpoly_49000586.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A8MW92/entry">A8MW92</a></div><div class="item-2">PHD finger protein 20-like protein 1</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/A8MZC9/entry">A8MZC9</a> <a href="https://www.uniprot.org/uniprotkb/Q86U89/entry">Q86U89</a> <a href="https://www.uniprot.org/uniprotkb/Q86W43/entry">Q86W43</a> <a href="https://www.uniprot.org/uniprotkb/Q96BT0/entry">Q96BT0</a> <a href="https://www.uniprot.org/uniprotkb/Q9H702/entry">Q9H702</a> <a href="https://www.uniprot.org/uniprotkb/Q9HBK3/entry">Q9HBK3</a> <a href="https://www.uniprot.org/uniprotkb/Q9NYR3/entry">Q9NYR3</a> <a href="https://www.uniprot.org/uniprotkb/Q9Y381/entry">Q9Y381</a></div><div class="item-4">PHD finger protein 20-like protein 1</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50005098&target=UNIPROT:A8MW92&tag=polkd&column=Kd&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Kd:&nbsp;1</a> </div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50022619">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A8NS89/entry">A8NS89</a></div><div class="item-2">Trehalose-phosphatase</div><div class="item-3"></div><div class="item-4">Trehalose-phosphatase</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50007354&target=UNIPROT:A8NS89&tag=polki&column=KI&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Ki:&nbsp;9 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50049164">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50007354_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50007354_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50007354.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A8Q2D1/entry">A8Q2D1</a></div><div class="item-2">Zinc metalloproteinase dpy-31</div><div class="item-3"><a href="https://www.uniprot.org/uniprotkb/D5FM35/entry">D5FM35</a> <a href="https://www.uniprot.org/uniprotkb/D5FM36/entry">D5FM36</a></div><div class="item-4">Zinc metalloproteinase dpy-31</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50000294&target=UNIPROT:A8Q2D1&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;5 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50006414">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50000294_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50000294_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50000294.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A9CPF9/entry">A9CPF9</a></div><div class="item-2">Heat shock protein 75 kDa, mitochondrial</div><div class="item-3"></div><div class="item-4">Endoplasmin/Heat shock protein 75/Heat shock protein HSP 90-alpha/Heat shock protein HSP 90-beta</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?complexid=285&target=UNIPROT:A9CPF9&tag=comic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;137 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:8688">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/rwd/data/downloads/ctenK0/BDBcomp_285_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK0/BDBcomp_285_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ctenK0/BDBcomp_285.tsv">TSV</a></div>
+</li>
+<li class="allLink grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A9CPF9/entry">A9CPF9</a></div><div class="item-2">Heat shock protein 75 kDa, mitochondrial</div><div class="item-3"></div><div class="item-4">...</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=755&complexid=285&blastSeq=UNIPROT:A9CPF9&tag=blastic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;137 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:8688">1</a></div><div class="item-7"></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A9JQL9/entry">A9JQL9</a></div><div class="item-2">4,4'-diapophytoene synthase</div><div class="item-3"></div><div class="item-4">4,4'-diapophytoene synthase</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50003936&target=UNIPROT:A9JQL9&tag=polki&column=KI&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">Ki:&nbsp;40 </a><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=50003936&target=UNIPROT:A9JQL9&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;53 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:50000348,50002625,50020087,50028780,50030226,50040044,50040075,50044288,50047760,50049192">10</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50003936_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50003936_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK5000/BDBpoly_50003936.tsv">TSV</a></div>
+</li>
+</li><li class="grid"><div class="item-1"><a href="https://www.uniprot.org/uniprotkb/A9UEZ6/entry">A9UEZ6</a></div><div class="item-2">non-specific protein-tyrosine kinase</div><div class="item-3"></div><div class="item-4">Non-specific protein-tyrosine kinase [T818I]</div><div class="item-5"><a href="/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?polymerid=393&target=UNIPROT:A9UEZ6&tag=polic50&column=IC50&energyterm=kcal%2Fmole&startPg=0&Increment=50&submit=Search">IC50:&nbsp;201 </a></div><div class="item-6"><a href="/rwd/bind/ByPubMed.jsp?target=ARTICLES:154">1</a></div><div class="item-7"><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_393_2D.sdf">2D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_393_3D.sdf">3D</a>&nbsp;<a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?download_file=/rwd/data/downloads/ptenK0/BDBpoly_393.tsv">TSV</a></div>
+</li>
+</li>
+           </ol></div>
+          </div>
+        </section>
+        <aside>
+          <!--ul class="mbh">
+  <li><a href="/rwd/bind/index.jsp">Home</a></li>
+  <li><a href="/rwd/bind/aboutus.jsp">About</a></li>
+  <li><a href="/rwd/bind/info.jsp">Info</a></li>
+  <li><a href="/rwd/bind/chemsearch/marvin/SDFdownload.jsp?all_download=yes">Downloads</a></li>
+</ul>
+<ul class="mbh">
+  <li><a href="/rwd/bind/BindingDBRESTfulAPI.jsp">WebServices</a></li>
+  <li><a href="/rwd/bind/contributedata.jsp">Contribute&nbsp;Data</a></li>
+  <li><a href="/rwd/bind/sendmail.jsp">Contact&nbsp;us</a></li>
+</ul-->
+<ul>
+  <li>&nbsp;</li>
+  <li><a href="#">Targets<span class="ablue">&#9660;</span></a>
+    <ul>
+      <li><a href="/rwd/bind/BySequence.jsp">Sequence</a></li>
+      <li><a href="/rwd/bind/ByTargetNames.jsp">Name</a></li>
+      <li><a href="/rwd/bind/ByKI.jsp?specified=KI">Ki</a> <a href="/rwd/bind/ByKI.jsp?specified=IC50">IC50</a> <a href="/rwd/bind/ByKI.jsp?specified=Kd">Kd</a> <a href="/rwd/bind/ByKI.jsp?specified=EC50">EC50</a></li>
+      <li><a href="/rwd/bind/ByKI.jsp?specified=Kn">Rate Constant</a></li>
+      <li><a href="/rwd/bind/ByG.jsp?specified=G">&Delta;G&#176;</a> <a href="/rwd/bind/ByG.jsp?specified=H">&Delta;H&#176;</a> <a  href="/rwd/bind/ByG.jsp?specified=S">-T&Delta;S&#176;</a></li>
+      <li><a href="/rwd/bind/ByKI.jsp?specified=pH">pH (Enzymatic Assay)</a></li>
+      <li><a href="/rwd/bind/ByG.jsp?specified=pH">pH (ITC)</a></li>
+      <li><a href="/rwd/bind/ByEnzymeSubstrate.jsp">Substrate or Competitor</a></li>
+      <li><a href="/rwd/bind/ByMolWeight.jsp">Compound Mol. Wt.</a></li>
+      <li><a href="/rwd/bind/chemsearch/marvin/index.jsp">Chemical Structure</a></li>
+      <li><a href="/rwd/Pathways/pathways.jsp">Pathways</a></li>
+      <li><a href="/rwd/bind/BySourceOrganism.jsp">Source Organism</a></li>
+      <li><a href="/rwd/bind/ByMonomersTarget.jsp">Number of Compounds</a></li>
+      <li><a href="/rwd/bind/ByTargetMonomers.jsp">Monomer List in csv</a></li>
+      <li><a href="/rwd/bind/ByTargetHets.jsp">HET groups from PDB</a></li>
+    </ul>
+  </li>	
+  <li><a href="#">Compounds<span class="ablue">&#9660;</span></a>
+    <ul>
+      <li><a href="/rwd/bind/ByFDAdrugs.jsp">FDA Drugs</a></li>
+      <li><a href="/rwd/bind/BindingX.jsp">Important&nbsp;Compounds</a></li>
+      <li><a href="/rwd/bind/chemsearch/marvin/index.jsp">Chemical Structure</a></li>
+      <li><a href="/rwd/bind/ByLigandName.jsp">Name</a></li>
+      <li><a href="/rwd/bind/BySmiles.jsp">SMILES</a></li>
+      <li><a href="/rwd/bind/ByDataLigand.jsp">Data/Compound</a></li>
+      <li><a href="/rwd/bind/ByTargetsLigand.jsp">Targets/Compound</a></li>
+    </ul>
+  </li>
+  <li><a href="#">Publications<span class="ablue">&#9660;</span></a>
+    <ul>
+      <li><a href="/rwd/bind/ByAuthor.jsp">Author</a></li>
+      <li><a href="/rwd/bind/ByJournal.jsp">Journal/Citation</a></li>
+      <li><a href="/rwd/bind/ByInstitution.jsp">Institution</a></li>
+      <li><a href="/rwd/bind/ByPubMed.jsp">PubMed</a></li>
+      <li><a href="/rwd/bind/ByPCBioAssay.jsp">PubChem BioAssay</a></li>
+      <li><a href="/rwd/bind/ByPatent.jsp">US Patent</a></li>
+      <li><a href="/rwd/bind/ByWIPO.jsp">WIPO Patent</a></li>
+    </ul>
+  </li>
+  <li><a href="#">Special Datasets<span class="ablue">&#9660;</span></a>
+    <ul>
+      <li><a href="/rwd/bind/Covid19.jsp">Coronavirus Data</a></li>
+      <li><a href="/rwd/bind/ByD3R.jsp">D3R &amp; CSAR</a></li>
+      <li><a href="/rwd/bind/HostGuest.jsp">Host Guest Systems</a></li>
+      <li><a href="/rwd/validation_sets/index.jsp">Prot-Lig Validation Sets</a></li>
+    </ul>
+  </li>
+  <li><a href="#">Special Tools<span class="ablue">&#9660;</span></a>
+    <ul>
+      <li><a href="/rwd/bind/surflex_entry.jsp">3D Structure Series</a></li>
+      <li><a href="/rwd/bind/chemsearch/marvin/FMCT.jsp">Find My Compound's Targets</a></li>
+      <li><a href="/rwd/bind/as.jsp?opt=target_sequence">Find Compounds for My Targets</a></li>
+      <!--li><a href="/rwd/bind/vsOverview.jsp">Do Virtual Screening</a></li-->
+      <!--li><a href="/rwd/SCOP/scop.jsp">SCOP</a></li-->
+    </ul>
+  </li>			  
+  <li><a href="#">Other Databases<span class="ablue">&#9660;</span></a>
+    <ul>
+      <li>PDB <a href="/rwd/bind/ByPDBids.jsp">85%</a>&nbsp;<a href="/rwd/bind/ByPDBids_100.jsp">100%</a> Seq ID</li>
+      <li><a href="/rwd/bind/ByUniProtids.jsp">UniProtKB/Swiss-Prot</a></li>
+      <li><a href="/rwd/bind/ByTrembleids.jsp">UniProtKB/TrEMBL</a></li>
+      <li><a href="/rwd/bind/ByPubMed.jsp">PubMed</a></li>
+    </ul>
+  </li>
+  <li><a href="/rwd/bind/tutorials.jsp">Tutorials</a>
+  </li>
+  <li><a href="/rwd/mybdb/login.jsp">myBDB</a>
+  </li>
+  <!--li id="oldata" onclick="datanalysis()">Filter Results
+  </li-->
+</ul>
+
+        </aside>
+        <footer>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

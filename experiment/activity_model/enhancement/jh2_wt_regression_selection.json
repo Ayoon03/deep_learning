@@ -1,0 +1,30 @@
+{
+  "metric": "MAE",
+  "candidates": [
+    {
+      "complexity": 2,
+      "iterations": 100,
+      "validation_score": 0.8160772681025618
+    },
+    {
+      "complexity": 2,
+      "iterations": 300,
+      "validation_score": 0.7415252538232618
+    },
+    {
+      "complexity": 3,
+      "iterations": 100,
+      "validation_score": 0.7052401315708302
+    },
+    {
+      "complexity": 3,
+      "iterations": 300,
+      "validation_score": 0.6733771628478424
+    }
+  ],
+  "selected": {
+    "complexity": 3,
+    "iterations": 300,
+    "validation_score": 0.6733771628478424
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "source": "User-provided professor predict.py + delaney-processed.csv",
+  "source_predict_sha256": "9382a3f6e49e8084c31e8ab6c4ceeefae99f9a49a8a2c88c812966345adb0431",
+  "source_data_sha256": "8c06a76f0c6487d29ab0f903e6a7a7139f189ab3c1178f159c8be8964602f189",
+  "baseline_execution": "Unmodified AST prefix from original predict.py, ending at mae assignment; original candidate/output/filter statements not executed",
+  "feature_order": [
+    "MolWt",
+    "MolLogP",
+    "NumHDonors",
+    "NumHAcceptors",
+    "TPSA",
+    "NumRotatableBonds"
+  ],
+  "split": {
+    "method": "GroupShuffleSplit by RDKit Murcko scaffold",
+    "n_splits": 1,
+    "test_size": 0.2,
+    "random_state": 13,
+    "train_n": 1025,
+    "heldout_n": 103,
+    "scaffold_overlap": 0
+  },
+  "pipeline": [
+    "StandardScaler fitted on training rows",
+    "MLPRegressor hidden_layer_sizes=(32,16), early_stopping=True, max_iter=1000, random_state=13"
+  ],
+  "early_stopping_note": "Original sklearn MLP internal validation_fraction=0.1 and random internal split preserved; outer heldout remains scaffold-disjoint",
+  "actual_iterations": 456,
+  "training_rows": 1128,
+  "MAE": 0.7004056301369119,
+  "MAE_units": "log10 mol/L",
+  "professor_reference_MAE": 0.7,
+  "difference_from_reference": 0.0004056301369119719,
+  "reference_comparison": "higher",
+  "model_used_for_candidates": "Same training-fold fitted pipeline as MAE evaluation; no all-data refit",
+  "candidate_input": "model_smiles from retained primary candidates; professor feat function applied directly",
+  "candidate_rows": 14322,
+  "output_column": "pred_logS",
+  "units": "log10 mol/L",
+  "direction": "Higher / less negative means greater aqueous solubility",
+  "no_filtering": true,
+  "no_logS_threshold_applied": true,
+  "original_script_and_dataset_unchanged": true,
+  "candidate_source_sha256": "ac0bf2d8e0ade57ffefd35b80f6cc3b2497650713b2f74eeacd8a257cf4958e7",
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "rdkit": "2026.3.6",
+    "numpy": "2.5.3",
+    "pandas": "3.1.1"
+  },
+  "prediction_summary": {
+    "count": 14322.0,
+    "mean": -4.454058201430727,
+    "std": 1.203698010139143,
+    "min": -14.312513137796408,
+    "25%": -5.225190474845412,
+    "50%": -4.576423479447313,
+    "75%": -3.761302006189661,
+    "max": -0.06913774922888644
+  },
+  "output_sha256": "ba70c0a18b01ae75dc5578519de84ebb5c2695ae81e45629e302033f65100c84",
+  "created_utc": "2026-11-30T09:54:44.603583+00:00"
+}

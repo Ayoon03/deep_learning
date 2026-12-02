@@ -1,0 +1,14 @@
+﻿stage,n
+input_total,2897819
+target_rows,2897819
+processed,2897819
+valid_structure,2897804
+valid_unique_structure,2897639
+properties_and_scaffold_complete,2897804
+Ro5_pass_unique,2501912
+excluded_invalid,15
+excluded_duplicate,165
+excluded_Ro5,395727
+excluded_calculation_error,0
+PAINS_flagged_all_rows,162899
+remaining,0

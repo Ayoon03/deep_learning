@@ -1,0 +1,369 @@
+{
+  "protein_atoms": 4186,
+  "protein_residues": 264,
+  "ligand_heavy_atoms": 34,
+  "removed": "all waters, other chains, all nonprotein species, deposited hydrogens",
+  "altloc_policy": "highest occupancy per atom; ties prefer blank/A; output altloc blank",
+  "hydrogens_added": true,
+  "coordinates_transformed": false,
+  "ligand_sdf_roundtrip_max_coordinate_error": 0.0,
+  "files": {
+    "8S9A_A_receptor.pdb": "046da53b75e996b11b29f772b04717d952d2bb19e5d6e3f0fa0dc02591a0341c",
+    "8S9A_A_receptor_h.log": "c9754b6097ae0715d63dff307f5e4b36abb2328d0da9a8650743bfb19cfa3e69",
+    "8S9A_A_receptor_h.pdb": "3994f6322c6fc94b0043bc26d07fe83e951bcfc4150bfd316325e1ce999f9461",
+    "8S9A_A_receptor_h.pqr": "9ce43b550323459692af2a4c01b1f9c1a3f792164e2f6ef753e7be4348b459ca",
+    "8S9A_A_receptor_h_std.pdb": "bcc08390215cdb36191df4a9f6c89230b7f57958d9550fdf4e0c2b002ffb10f4",
+    "8S9A_ZSB_A901.pdb": "8dd24c6fc1d1b86cab5b34ec24b15c2249d670653634b23600050f24222c0a86",
+    "8S9A_ZSB_A901.sdf": "84fd5e8e37ee78b25cd42c6031bf2eefef5f6fe1988dfb16e4782e2f14fc5017",
+    "docking_box.json": "6abd7f961ef7f1cf1d14ddbfc41c3a1f1e4ec2ffcdf49cca1b6194734a180ce1",
+    "docking_box.txt": "5c19984a25404bca0c6d3a139613124deaea20cd237802f57fb902a15c9e6ef5",
+    "protonation_pH7_4.log": "5dcae3321353f3ef0e03457038dc62eb0198dd8ab75693a3a3727829b2a1985a",
+    "redocking_receptors.csv": "e328cdafc827c923952f418b57dc95dfc6cbda201784f2db6dc1a2f1f264d37f"
+  },
+  "initial_heavy_atom_preparation": {
+    "protein_atoms": 2093,
+    "protein_residues": 264,
+    "hydrogens_added": false,
+    "coordinates_transformed": false,
+    "terminal_atoms_rebuilt": false,
+    "missing_loops_rebuilt": false
+  },
+  "protonation": {
+    "pH": 7.4,
+    "tool": "PDB2PQR",
+    "version": "3.8.0",
+    "pKa_tool": "PROPKA",
+    "pKa_tool_version": "3.5.1",
+    "force_field": "AMBER",
+    "output_naming": "AMBER",
+    "hydrogen_bond_optimization": true,
+    "debumping": false,
+    "input_file": "8S9A_A_receptor.pdb",
+    "output_file": "8S9A_A_receptor_h.pdb",
+    "input_sha256_before": "046da53b75e996b11b29f772b04717d952d2bb19e5d6e3f0fa0dc02591a0341c",
+    "input_sha256_after": "046da53b75e996b11b29f772b04717d952d2bb19e5d6e3f0fa0dc02591a0341c",
+    "original_preserved": true,
+    "command": [
+      "python",
+      "-m",
+      "pdb2pqr",
+      "--ff=AMBER",
+      "--ffout=AMBER",
+      "--keep-chain",
+      "--titration-state-method=propka",
+      "--with-ph=7.4",
+      "--nodebump",
+      "--pdb-output=8S9A_A_receptor_h.pdb",
+      "8S9A_A_receptor.pdb",
+      "8S9A_A_receptor_h.pqr"
+    ],
+    "command_working_directory": "experiment/receptor",
+    "input_hydrogen_count": 0,
+    "output_hydrogen_count": 2092,
+    "added_hydrogen_count": 2092,
+    "output_atom_count": 4186,
+    "output_heavy_atom_count": 2094,
+    "output_residue_count": 264,
+    "added_heavy_atoms": [
+      {
+        "chain": "A",
+        "resnum": 868,
+        "icode": " ",
+        "resname": "ARG",
+        "name": "OXT",
+        "element": "O",
+        "xyz": [
+          -8.081,
+          -35.052,
+          53.957
+        ]
+      }
+    ],
+    "removed_heavy_atoms": [],
+    "changed_original_heavy_atoms": [
+      {
+        "chain": "A",
+        "resnum": 667,
+        "atom": "ND1",
+        "displacement_angstrom": 2.3360047088993627
+      },
+      {
+        "chain": "A",
+        "resnum": 667,
+        "atom": "CD2",
+        "displacement_angstrom": 2.040403391489046
+      },
+      {
+        "chain": "A",
+        "resnum": 667,
+        "atom": "CE1",
+        "displacement_angstrom": 1.7566954773096009
+      },
+      {
+        "chain": "A",
+        "resnum": 667,
+        "atom": "NE2",
+        "displacement_angstrom": 1.0379383411359284
+      },
+      {
+        "chain": "A",
+        "resnum": 816,
+        "atom": "OE1",
+        "displacement_angstrom": 2.104475944267361
+      },
+      {
+        "chain": "A",
+        "resnum": 816,
+        "atom": "NE2",
+        "displacement_angstrom": 2.387070589655867
+      },
+      {
+        "chain": "A",
+        "resnum": 825,
+        "atom": "ND1",
+        "displacement_angstrom": 2.332121995093738
+      },
+      {
+        "chain": "A",
+        "resnum": 825,
+        "atom": "CD2",
+        "displacement_angstrom": 2.028825029419738
+      },
+      {
+        "chain": "A",
+        "resnum": 825,
+        "atom": "CE1",
+        "displacement_angstrom": 1.7190279229843817
+      },
+      {
+        "chain": "A",
+        "resnum": 825,
+        "atom": "NE2",
+        "displacement_angstrom": 0.9378022179542956
+      },
+      {
+        "chain": "A",
+        "resnum": 840,
+        "atom": "OE1",
+        "displacement_angstrom": 2.209119734192784
+      },
+      {
+        "chain": "A",
+        "resnum": 840,
+        "atom": "NE2",
+        "displacement_angstrom": 2.2915852591601316
+      }
+    ],
+    "max_original_heavy_atom_displacement_angstrom": 2.387070589655867,
+    "observed_5A_pocket_heavy_coordinates_unchanged": true,
+    "protonation_residue_renaming": [
+      [
+        582,
+        "HIS",
+        "HID"
+      ],
+      [
+        594,
+        "HIS",
+        "HIE"
+      ],
+      [
+        648,
+        "HIS",
+        "HID"
+      ],
+      [
+        649,
+        "HIS",
+        "HID"
+      ],
+      [
+        667,
+        "HIS",
+        "HIE"
+      ],
+      [
+        669,
+        "HIS",
+        "HID"
+      ],
+      [
+        674,
+        "HIS",
+        "HID"
+      ],
+      [
+        692,
+        "HIS",
+        "HID"
+      ],
+      [
+        705,
+        "HIS",
+        "HID"
+      ],
+      [
+        732,
+        "HIS",
+        "HIE"
+      ],
+      [
+        825,
+        "HIS",
+        "HID"
+      ],
+      [
+        831,
+        "HIS",
+        "HID"
+      ]
+    ],
+    "terminus_model": "Observed chain ends SER577 / ARG868 treated as termini; ARG868 OXT rebuilt. Internal missing loops not rebuilt.",
+    "warnings": [
+      "Backbone gaps VAL610-GLN635 and PRO785-SER790 remain.",
+      "PROPKA reports backbone-nitrogen group interaction-atom warnings at GLN635 and SER790 (gap boundaries); see log. Their distances to the ligand exceed 5 A.",
+      "Protonation is a model-based pH 7.4 assignment for the incomplete isolated construct, not an experimental protonation measurement."
+    ],
+    "log": "protonation_pH7_4.log",
+    "prepared_utc": "2026-11-30T06:54:05.018287+00:00"
+  },
+  "summary_scope": "Current hydrogenated receptor; initial values preserved under initial_heavy_atom_preparation. Only terminal OXT rebuilt; no missing residues/loops rebuilt. coordinates_transformed refers to rigid-body translation/rotation, not local side-chain optimization.",
+  "terminal_atoms_rebuilt": true,
+  "terminal_atoms_rebuilt_details": [
+    {
+      "chain": "A",
+      "residue_number": 868,
+      "residue_name": "ARG",
+      "atom_name": "OXT"
+    }
+  ],
+  "missing_loops_rebuilt": false,
+  "standard_naming_copy": {
+    "input_file": "8S9A_A_receptor_h.pdb",
+    "output_file": "8S9A_A_receptor_h_std.pdb",
+    "method": "Only PDB columns 18-20 changed: HID/HIE/HIP to HIS; all other bytes including hydrogens and coordinates preserved.",
+    "residue_changes": [
+      {
+        "chain": "A",
+        "residue_number": 582,
+        "insertion_code": "",
+        "from_name": "HID",
+        "to_name": "HIS"
+      },
+      {
+        "chain": "A",
+        "residue_number": 594,
+        "insertion_code": "",
+        "from_name": "HIE",
+        "to_name": "HIS"
+      },
+      {
+        "chain": "A",
+        "residue_number": 648,
+        "insertion_code": "",
+        "from_name": "HID",
+        "to_name": "HIS"
+      },
+      {
+        "chain": "A",
+        "residue_number": 649,
+        "insertion_code": "",
+        "from_name": "HID",
+        "to_name": "HIS"
+      },
+      {
+        "chain": "A",
+        "residue_number": 667,
+        "insertion_code": "",
+        "from_name": "HIE",
+        "to_name": "HIS"
+      },
+      {
+        "chain": "A",
+        "residue_number": 669,
+        "insertion_code": "",
+        "from_name": "HID",
+        "to_name": "HIS"
+      },
+      {
+        "chain": "A",
+        "residue_number": 674,
+        "insertion_code": "",
+        "from_name": "HID",
+        "to_name": "HIS"
+      },
+      {
+        "chain": "A",
+        "residue_number": 692,
+        "insertion_code": "",
+        "from_name": "HID",
+        "to_name": "HIS"
+      },
+      {
+        "chain": "A",
+        "residue_number": 705,
+        "insertion_code": "",
+        "from_name": "HID",
+        "to_name": "HIS"
+      },
+      {
+        "chain": "A",
+        "residue_number": 732,
+        "insertion_code": "",
+        "from_name": "HIE",
+        "to_name": "HIS"
+      },
+      {
+        "chain": "A",
+        "residue_number": 825,
+        "insertion_code": "",
+        "from_name": "HID",
+        "to_name": "HIS"
+      },
+      {
+        "chain": "A",
+        "residue_number": 831,
+        "insertion_code": "",
+        "from_name": "HID",
+        "to_name": "HIS"
+      }
+    ],
+    "changed_residue_count": 12,
+    "hydrogen_count": 2092,
+    "atom_count": 4186,
+    "coordinates_unchanged": true,
+    "hydrogen_atom_names_and_coordinates_unchanged": true,
+    "source_sha256": "3994f6322c6fc94b0043bc26d07fe83e951bcfc4150bfd316325e1ce999f9461",
+    "output_sha256": "bcc08390215cdb36191df4a9f6c89230b7f57958d9550fdf4e0c2b002ffb10f4"
+  },
+  "redocking_receptors": [
+    {
+      "label": "수소 없음",
+      "file": "8S9A_A_receptor.pdb",
+      "naming": "PDB",
+      "pH": "",
+      "atom_count": 2093,
+      "hydrogen_count": 0,
+      "sha256": "046da53b75e996b11b29f772b04717d952d2bb19e5d6e3f0fa0dc02591a0341c"
+    },
+    {
+      "label": "AMBER 명명 수소",
+      "file": "8S9A_A_receptor_h.pdb",
+      "naming": "AMBER",
+      "pH": "7.4",
+      "atom_count": 4186,
+      "hydrogen_count": 2092,
+      "sha256": "3994f6322c6fc94b0043bc26d07fe83e951bcfc4150bfd316325e1ce999f9461"
+    },
+    {
+      "label": "표준 명명 수소",
+      "file": "8S9A_A_receptor_h_std.pdb",
+      "naming": "HIS residue names; atom names preserved",
+      "pH": "7.4",
+      "atom_count": 4186,
+      "hydrogen_count": 2092,
+      "sha256": "bcc08390215cdb36191df4a9f6c89230b7f57958d9550fdf4e0c2b002ffb10f4"
+    }
+  ],
+  "redocking_note": "Comparison manifest only; redocking has not been performed. Both hydrogenated files contain the same proton positions and local heavy-atom optimization. HIS naming alone does not change the protonation state."
+}

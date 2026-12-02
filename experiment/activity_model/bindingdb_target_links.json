@@ -1,0 +1,24 @@
+{
+  "accession": "P29597",
+  "index_url": "https://www.bindingdb.org/rwd/bind/ByUniProtids.jsp?anchor=P",
+  "links": [
+    "https://www.bindingdb.org/rwd/data/downloads/ctenK0/BDBcomp_367.tsv",
+    "https://www.bindingdb.org/rwd/data/downloads/ctenK5000/BDBcomp_50000124.tsv",
+    "https://www.bindingdb.org/rwd/data/downloads/ctenK5000/BDBcomp_50000449.tsv",
+    "https://www.bindingdb.org/rwd/data/downloads/ctenK5000/BDBcomp_50000450.tsv",
+    "https://www.bindingdb.org/rwd/data/downloads/ctenK5000/BDBcomp_50000451.tsv",
+    "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_1047.tsv",
+    "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_1057.tsv",
+    "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_1309.tsv",
+    "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_2098.tsv",
+    "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_355.tsv",
+    "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_486.tsv",
+    "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_4916.tsv",
+    "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_591.tsv",
+    "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_593.tsv",
+    "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_713.tsv",
+    "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_744.tsv",
+    "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_775.tsv",
+    "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_8753.tsv"
+  ]
+}

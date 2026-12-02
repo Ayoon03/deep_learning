@@ -1,0 +1,8 @@
+{
+  "synthetic_test": true,
+  "input_success_rows": 2,
+  "input_failed_rows": 1,
+  "output_rows": 3,
+  "reason_preserved": true,
+  "canonical_schema_matches": true
+}

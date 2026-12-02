@@ -1,0 +1,21 @@
+{
+  "result": {
+    "name": "rescore_e8",
+    "cnn": "rescore",
+    "exhaustiveness": 8,
+    "gnina_seconds": 417.90544954300003,
+    "seconds_per_molecule": 4.17905449543,
+    "successful_ligands": 100,
+    "failed_or_missing_ligands": 0,
+    "output_poses": 900,
+    "exit_code": 0,
+    "timed_out": false,
+    "projected_total_seconds": 68030.82813110496,
+    "projected_total_days": 0.7873938441100111,
+    "within_3_days": true,
+    "input_sha256": "b06a6fc568fe5c827b8be17f84c325ad3777d2298444233c2c5d3d3d9345e37c",
+    "output_sha256": "ff852aa6a8c105c8e26e40d72851951be8a5e4d31344932331bd4090a1ff2642"
+  },
+  "errors": [],
+  "missing_ids": []
+}

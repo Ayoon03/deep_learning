@@ -1,0 +1,21 @@
+{
+  "original_artifact_hashes_unchanged": true,
+  "random_background_pool_connectivity_overlap": 0,
+  "classification_scaffold_leakage": 0,
+  "strict_external_training_scaffold_overlap": 0,
+  "mixed_WT_shared_fold_assignments_equal": true,
+  "ROC_AUC_and_tied_EF_sanity_checks": true,
+  "CUDA_streaming_vs_independent_CPU_reload_max_abs_difference": {
+    "jh2_mixed_classifier": 5.21540641784668e-08,
+    "jh2_wt_classifier": 8.940696716308594e-08
+  },
+  "scored_candidates": 442,
+  "candidate_errors": 0,
+  "complete_resume_verified": true,
+  "files_sha256": {
+    "sampling_audit.json": "a086e50d3cd66b3a3e8d6c4c846bf80d17f6280f8ce9a17f6ebdd8f4f661e535",
+    "new_model_metrics.json": "cbb286cadd47d1b5238e6d38c04b172beeecfd3f08610c25a733ba0ebf754d14",
+    "screening_validation_metrics.json": "3ae928b59bcc184d8f410685bf6acc8bfb5ae515e3b9d3e747cd3a82514272b2",
+    "candidate_442_production_scores.csv": "0ab1d7f086a8ec1dc168e4ae90653c1c9d17800f9c5fea6f57c12cacd757b323"
+  }
+}

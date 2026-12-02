@@ -1,0 +1,39 @@
+{
+  "complete": true,
+  "total_rows": 2501912,
+  "score_complete_rows": 2501912,
+  "missing_scores": 0,
+  "status_counts": {
+    "ok": 2501907,
+    "ok_charge_preserved": 5
+  },
+  "source_passed_rows": 2501912,
+  "ordered_source_row_and_ID_sha256": "d7411afb7d4f3dd923ba2db2c9022a699f501e05f216d169515dfe797943b02e",
+  "full_coverage_verified": true,
+  "all_batch_hashes_verified": true,
+  "primary_le_secondary_similarity_all_rows": true,
+  "candidate_Morgan_calls": 2501912,
+  "reference_count_primary": 447,
+  "reference_count_combined": 2053,
+  "reference_unique_count": 2053,
+  "rows_per_full_batch": 50000,
+  "batches": 51,
+  "sum_processing_batch_seconds": 779.5730756000012,
+  "peak_process_tree_RSS_bytes": 3284295680,
+  "peak_cuda_allocated_bytes": 57286144,
+  "benchmark_estimated_total_seconds": 942.6949020822575,
+  "final_parquet_bytes": 168396699,
+  "final_parquet_sha256": "b8a8c8b79d584f469e72a3df1eadeeda9cc47c7109c5e8dd1e35bff3dd8965a2",
+  "GPU": {
+    "ready": true,
+    "GPU": "NVIDIA GeForce RTX 4060",
+    "torch": "2.12.0+cu126",
+    "cuda": "12.6"
+  },
+  "repaired_charge_preserving_rows": 5,
+  "feature_storage": "No accumulated dense features; 50000x2048 uint8 bits + 50000x16 float32 properties in shared memory, discarded after each run",
+  "reporting_note": "Distribution statistics read only four score columns (about 40 MB total), never all molecular features",
+  "summary_seconds": 15.110028999999486,
+  "completed_utc": "2026-11-30T08:39:32.902295+00:00",
+  "Morgan_call_count_scope": "Committed output batches plus exception overrides; excludes independent verification and the first uncommitted Windows flush retry"
+}

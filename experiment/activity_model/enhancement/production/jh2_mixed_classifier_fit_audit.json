@@ -1,0 +1,11 @@
+{
+  "task": "classification",
+  "GPU": "NVIDIA GeForce RTX 4060",
+  "torch_version": "2.12.0+cu126",
+  "cuda_version": "12.6",
+  "epochs": 1,
+  "training_rows": 4947,
+  "pos_weight": 10.067113876342773,
+  "selection": "Epoch count fixed from previous validation split; all development rows refitted; no new test performance claimed",
+  "seconds": 0.2239987850189209
+}

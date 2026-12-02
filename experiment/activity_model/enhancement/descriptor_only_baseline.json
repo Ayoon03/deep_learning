@@ -1,0 +1,53 @@
+{
+  "purpose": "Descriptor-only negative control; not selected or used as main model",
+  "heldout_test": {
+    "n": 743,
+    "positives": 68,
+    "assumed_negatives": 675,
+    "ROC_AUC": 0.9640522875816994,
+    "average_precision": 0.6049916164095931,
+    "EF_1pct": {
+      "value": 4.0974264705882355,
+      "selected_n": 8,
+      "expected_positive_hits": 3.0,
+      "recall": 0.04411764705882353,
+      "cutoff_score": 0.9960070252418518,
+      "tied_at_cutoff": 1,
+      "tie_policy": "uniform expected hits"
+    },
+    "EF_5pct": {
+      "value": 6.900928792569659,
+      "selected_n": 38,
+      "expected_positive_hits": 24.0,
+      "recall": 0.35294117647058826,
+      "cutoff_score": 0.9418635368347168,
+      "tied_at_cutoff": 1,
+      "tie_policy": "uniform expected hits"
+    }
+  },
+  "strict_external": {
+    "n": 4521,
+    "positives": 68,
+    "assumed_negatives": 4453,
+    "ROC_AUC": 0.9616979960634602,
+    "average_precision": 0.20787040269686172,
+    "EF_1pct": {
+      "value": 14.453324808184142,
+      "selected_n": 46,
+      "expected_positive_hits": 10.0,
+      "recall": 0.14705882352941177,
+      "cutoff_score": 0.9789616465568542,
+      "tied_at_cutoff": 1,
+      "tie_policy": "uniform expected hits"
+    },
+    "EF_5pct": {
+      "value": 13.472790878465924,
+      "selected_n": 227,
+      "expected_positive_hits": 46.0,
+      "recall": 0.6764705882352942,
+      "cutoff_score": 0.8399741649627686,
+      "tied_at_cutoff": 1,
+      "tie_policy": "uniform expected hits"
+    }
+  }
+}

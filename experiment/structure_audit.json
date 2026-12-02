@@ -1,0 +1,979 @@
+{
+  "8S9A": {
+    "resolution": "1.83",
+    "native_sequence_matches_P29597_575_869": true,
+    "construct_length": 295,
+    "N_terminal_tag": "",
+    "chains": {
+      "A": {
+        "ligand": "ZSB",
+        "ligand_resnum": 901,
+        "ligand_heavy_atoms": 34,
+        "ligand_occupancies": [
+          1.0
+        ],
+        "ligand_mean_B": 22.51411764705882,
+        "observed_residues": 264,
+        "missing_residues": 31,
+        "gaps": [
+          {
+            "start": 575,
+            "end": 576,
+            "anchors": [
+              {
+                "number": 577,
+                "residue": "SER",
+                "min_distance": 24.42825074687098
+              }
+            ]
+          },
+          {
+            "start": 611,
+            "end": 634,
+            "anchors": [
+              {
+                "number": 610,
+                "residue": "VAL",
+                "min_distance": 16.293276960399762
+              },
+              {
+                "number": 635,
+                "residue": "GLN",
+                "min_distance": 16.757149899573875
+              }
+            ]
+          },
+          {
+            "start": 786,
+            "end": 789,
+            "anchors": [
+              {
+                "number": 785,
+                "residue": "PRO",
+                "min_distance": 22.381683238027808
+              },
+              {
+                "number": 790,
+                "residue": "SER",
+                "min_distance": 21.254867574055268
+              }
+            ]
+          },
+          {
+            "start": 869,
+            "end": 869,
+            "anchors": [
+              {
+                "number": 868,
+                "residue": "ARG",
+                "min_distance": 28.57718550729021
+              }
+            ]
+          }
+        ],
+        "pocket_residues": [
+          {
+            "residue": "LEU",
+            "number": 595,
+            "min_distance": 3.1070690567059005
+          },
+          {
+            "residue": "GLY",
+            "number": 596,
+            "min_distance": 3.7596408225067854
+          },
+          {
+            "residue": "GLN",
+            "number": 597,
+            "min_distance": 3.729561445344844
+          },
+          {
+            "residue": "GLY",
+            "number": 598,
+            "min_distance": 3.4791349739688555
+          },
+          {
+            "residue": "THR",
+            "number": 599,
+            "min_distance": 4.972973280693278
+          },
+          {
+            "residue": "THR",
+            "number": 601,
+            "min_distance": 3.8876129041618497
+          },
+          {
+            "residue": "VAL",
+            "number": 603,
+            "min_distance": 3.678872243426507
+          },
+          {
+            "residue": "VAL",
+            "number": 640,
+            "min_distance": 3.5659097686668466
+          },
+          {
+            "residue": "LYS",
+            "number": 642,
+            "min_distance": 2.929974764937425
+          },
+          {
+            "residue": "THR",
+            "number": 687,
+            "min_distance": 4.218041668932439
+          },
+          {
+            "residue": "GLU",
+            "number": 688,
+            "min_distance": 3.163595381130023
+          },
+          {
+            "residue": "TYR",
+            "number": 689,
+            "min_distance": 3.477139310714808
+          },
+          {
+            "residue": "VAL",
+            "number": 690,
+            "min_distance": 2.973465572560078
+          },
+          {
+            "residue": "GLU",
+            "number": 691,
+            "min_distance": 3.522654654818002
+          },
+          {
+            "residue": "HIS",
+            "number": 692,
+            "min_distance": 4.6382189833125
+          },
+          {
+            "residue": "GLY",
+            "number": 693,
+            "min_distance": 3.9566396671926443
+          },
+          {
+            "residue": "PRO",
+            "number": 694,
+            "min_distance": 3.5926902550237356
+          },
+          {
+            "residue": "VAL",
+            "number": 697,
+            "min_distance": 3.3717962844918428
+          },
+          {
+            "residue": "ARG",
+            "number": 700,
+            "min_distance": 4.874635660232461
+          },
+          {
+            "residue": "ARG",
+            "number": 738,
+            "min_distance": 3.20986688079045
+          },
+          {
+            "residue": "ASN",
+            "number": 739,
+            "min_distance": 3.4358463548152147
+          },
+          {
+            "residue": "LEU",
+            "number": 741,
+            "min_distance": 3.4794725064373186
+          },
+          {
+            "residue": "SER",
+            "number": 758,
+            "min_distance": 3.6191615207321544
+          },
+          {
+            "residue": "ASP",
+            "number": 759,
+            "min_distance": 4.854446169270261
+          }
+        ],
+        "pocket_incomplete_residues": [],
+        "ligand_min": [
+          3.6040000915527344,
+          -41.83300018310547,
+          23.49799919128418
+        ],
+        "ligand_max": [
+          15.114999771118164,
+          -30.74799919128418,
+          29.61400032043457
+        ]
+      },
+      "B": {
+        "ligand": "ZSB",
+        "ligand_resnum": 901,
+        "ligand_heavy_atoms": 34,
+        "ligand_occupancies": [
+          1.0
+        ],
+        "ligand_mean_B": 23.118235294117643,
+        "observed_residues": 263,
+        "missing_residues": 32,
+        "gaps": [
+          {
+            "start": 575,
+            "end": 577,
+            "anchors": [
+              {
+                "number": 578,
+                "residue": "GLN",
+                "min_distance": 22.53794597891567
+              }
+            ]
+          },
+          {
+            "start": 611,
+            "end": 633,
+            "anchors": [
+              {
+                "number": 610,
+                "residue": "VAL",
+                "min_distance": 16.473455180671877
+              },
+              {
+                "number": 634,
+                "residue": "GLY",
+                "min_distance": 21.21852125248213
+              }
+            ]
+          },
+          {
+            "start": 786,
+            "end": 789,
+            "anchors": [
+              {
+                "number": 785,
+                "residue": "PRO",
+                "min_distance": 22.230609768678836
+              },
+              {
+                "number": 790,
+                "residue": "SER",
+                "min_distance": 21.036789128979446
+              }
+            ]
+          },
+          {
+            "start": 868,
+            "end": 869,
+            "anchors": [
+              {
+                "number": 867,
+                "residue": "THR",
+                "min_distance": 25.404769021948727
+              }
+            ]
+          }
+        ],
+        "pocket_residues": [
+          {
+            "residue": "LEU",
+            "number": 595,
+            "min_distance": 3.1747049510419045
+          },
+          {
+            "residue": "GLY",
+            "number": 596,
+            "min_distance": 3.771428717330073
+          },
+          {
+            "residue": "GLN",
+            "number": 597,
+            "min_distance": 3.722368230344686
+          },
+          {
+            "residue": "GLY",
+            "number": 598,
+            "min_distance": 3.611509702846691
+          },
+          {
+            "residue": "THR",
+            "number": 601,
+            "min_distance": 3.9649816041038286
+          },
+          {
+            "residue": "VAL",
+            "number": 603,
+            "min_distance": 3.5200879367769695
+          },
+          {
+            "residue": "VAL",
+            "number": 640,
+            "min_distance": 3.608219616235682
+          },
+          {
+            "residue": "LYS",
+            "number": 642,
+            "min_distance": 2.8778423086344027
+          },
+          {
+            "residue": "THR",
+            "number": 687,
+            "min_distance": 4.304020293386591
+          },
+          {
+            "residue": "GLU",
+            "number": 688,
+            "min_distance": 3.2529241066261854
+          },
+          {
+            "residue": "TYR",
+            "number": 689,
+            "min_distance": 3.4521538427451137
+          },
+          {
+            "residue": "VAL",
+            "number": 690,
+            "min_distance": 2.966323023090005
+          },
+          {
+            "residue": "GLU",
+            "number": 691,
+            "min_distance": 3.387675941384081
+          },
+          {
+            "residue": "HIS",
+            "number": 692,
+            "min_distance": 4.595564586409356
+          },
+          {
+            "residue": "GLY",
+            "number": 693,
+            "min_distance": 3.912860476899515
+          },
+          {
+            "residue": "PRO",
+            "number": 694,
+            "min_distance": 3.6432746651100536
+          },
+          {
+            "residue": "VAL",
+            "number": 697,
+            "min_distance": 3.287713605209245
+          },
+          {
+            "residue": "ARG",
+            "number": 700,
+            "min_distance": 4.839867447398387
+          },
+          {
+            "residue": "ARG",
+            "number": 738,
+            "min_distance": 3.1168350265558886
+          },
+          {
+            "residue": "ASN",
+            "number": 739,
+            "min_distance": 3.3548072965402755
+          },
+          {
+            "residue": "LEU",
+            "number": 741,
+            "min_distance": 3.3823005115223226
+          },
+          {
+            "residue": "SER",
+            "number": 758,
+            "min_distance": 3.4960998476466174
+          },
+          {
+            "residue": "ASP",
+            "number": 759,
+            "min_distance": 4.896595818090954
+          }
+        ],
+        "pocket_incomplete_residues": [],
+        "ligand_min": [
+          -20.520000457763672,
+          -29.349000930786133,
+          25.983999252319336
+        ],
+        "ligand_max": [
+          -9.005000114440918,
+          -18.319000244140625,
+          32.244998931884766
+        ]
+      },
+      "C": {
+        "ligand": "ZSB",
+        "ligand_resnum": 901,
+        "ligand_heavy_atoms": 34,
+        "ligand_occupancies": [
+          1.0
+        ],
+        "ligand_mean_B": 23.352941176470587,
+        "observed_residues": 261,
+        "missing_residues": 34,
+        "gaps": [
+          {
+            "start": 575,
+            "end": 577,
+            "anchors": [
+              {
+                "number": 578,
+                "residue": "GLN",
+                "min_distance": 22.328954819582172
+              }
+            ]
+          },
+          {
+            "start": 610,
+            "end": 634,
+            "anchors": [
+              {
+                "number": 609,
+                "residue": "ARG",
+                "min_distance": 16.27648488066558
+              },
+              {
+                "number": 635,
+                "residue": "GLN",
+                "min_distance": 18.321659137511492
+              }
+            ]
+          },
+          {
+            "start": 786,
+            "end": 789,
+            "anchors": [
+              {
+                "number": 785,
+                "residue": "PRO",
+                "min_distance": 22.060384907740232
+              },
+              {
+                "number": 790,
+                "residue": "SER",
+                "min_distance": 21.230733937434366
+              }
+            ]
+          },
+          {
+            "start": 868,
+            "end": 869,
+            "anchors": [
+              {
+                "number": 867,
+                "residue": "THR",
+                "min_distance": 25.25023754966695
+              }
+            ]
+          }
+        ],
+        "pocket_residues": [
+          {
+            "residue": "LEU",
+            "number": 595,
+            "min_distance": 3.1281964818179517
+          },
+          {
+            "residue": "GLY",
+            "number": 596,
+            "min_distance": 3.6990620682640216
+          },
+          {
+            "residue": "GLN",
+            "number": 597,
+            "min_distance": 3.488390631372333
+          },
+          {
+            "residue": "GLY",
+            "number": 598,
+            "min_distance": 3.569463048191816
+          },
+          {
+            "residue": "THR",
+            "number": 601,
+            "min_distance": 3.981641516610883
+          },
+          {
+            "residue": "VAL",
+            "number": 603,
+            "min_distance": 3.700832252246021
+          },
+          {
+            "residue": "VAL",
+            "number": 640,
+            "min_distance": 3.5851908854741326
+          },
+          {
+            "residue": "LYS",
+            "number": 642,
+            "min_distance": 2.891537611606356
+          },
+          {
+            "residue": "THR",
+            "number": 687,
+            "min_distance": 4.1949287831816955
+          },
+          {
+            "residue": "GLU",
+            "number": 688,
+            "min_distance": 3.3448965996766606
+          },
+          {
+            "residue": "TYR",
+            "number": 689,
+            "min_distance": 3.5966416713372262
+          },
+          {
+            "residue": "VAL",
+            "number": 690,
+            "min_distance": 2.896424647075189
+          },
+          {
+            "residue": "GLU",
+            "number": 691,
+            "min_distance": 3.3595206763787573
+          },
+          {
+            "residue": "HIS",
+            "number": 692,
+            "min_distance": 4.4265361127041105
+          },
+          {
+            "residue": "GLY",
+            "number": 693,
+            "min_distance": 3.7498559372558056
+          },
+          {
+            "residue": "PRO",
+            "number": 694,
+            "min_distance": 3.589969512397725
+          },
+          {
+            "residue": "VAL",
+            "number": 697,
+            "min_distance": 3.469106850935028
+          },
+          {
+            "residue": "ARG",
+            "number": 700,
+            "min_distance": 4.915099949062537
+          },
+          {
+            "residue": "ARG",
+            "number": 738,
+            "min_distance": 3.216035490650461
+          },
+          {
+            "residue": "ASN",
+            "number": 739,
+            "min_distance": 3.458294265431273
+          },
+          {
+            "residue": "LEU",
+            "number": 741,
+            "min_distance": 3.4915884506110384
+          },
+          {
+            "residue": "SER",
+            "number": 758,
+            "min_distance": 3.663293100147648
+          },
+          {
+            "residue": "ASP",
+            "number": 759,
+            "min_distance": 4.950856690050803
+          }
+        ],
+        "pocket_incomplete_residues": [],
+        "ligand_min": [
+          -42.900001525878906,
+          -84.41300201416016,
+          -6.438000202178955
+        ],
+        "ligand_max": [
+          -31.86199951171875,
+          -74.11900329589844,
+          -0.35100001096725464
+        ]
+      }
+    }
+  },
+  "6NZP": {
+    "resolution": "2.35",
+    "native_sequence_matches_P29597_575_869": true,
+    "construct_length": 317,
+    "N_terminal_tag": "MGSSHHHHHHSSGETVRFQGHM",
+    "chains": {
+      "A": {
+        "ligand": "LB7",
+        "ligand_resnum": 901,
+        "ligand_heavy_atoms": 31,
+        "ligand_occupancies": [
+          0.0,
+          1.0
+        ],
+        "ligand_mean_B": 42.63377358490567,
+        "observed_residues": 259,
+        "missing_residues": 58,
+        "gaps": [
+          {
+            "start": 553,
+            "end": 579,
+            "anchors": [
+              {
+                "number": 580,
+                "residue": "SER",
+                "min_distance": 14.871687342987775
+              }
+            ]
+          },
+          {
+            "start": 610,
+            "end": 635,
+            "anchors": [
+              {
+                "number": 609,
+                "residue": "ARG",
+                "min_distance": 16.194899398859825
+              },
+              {
+                "number": 636,
+                "residue": "GLU",
+                "min_distance": 15.13027791997517
+              }
+            ]
+          },
+          {
+            "start": 787,
+            "end": 791,
+            "anchors": [
+              {
+                "number": 786,
+                "residue": "GLY",
+                "min_distance": 20.593524598712246
+              },
+              {
+                "number": 792,
+                "residue": "SER",
+                "min_distance": 20.0115667861994
+              }
+            ]
+          }
+        ],
+        "pocket_residues": [
+          {
+            "residue": "LEU",
+            "number": 595,
+            "min_distance": 3.6455573779731707
+          },
+          {
+            "residue": "GLY",
+            "number": 596,
+            "min_distance": 4.086740273843979
+          },
+          {
+            "residue": "GLN",
+            "number": 597,
+            "min_distance": 3.181277326499726
+          },
+          {
+            "residue": "GLY",
+            "number": 598,
+            "min_distance": 3.4424189460385146
+          },
+          {
+            "residue": "VAL",
+            "number": 603,
+            "min_distance": 3.589585636981986
+          },
+          {
+            "residue": "VAL",
+            "number": 640,
+            "min_distance": 3.4988525625186733
+          },
+          {
+            "residue": "LYS",
+            "number": 642,
+            "min_distance": 2.8815114270336304
+          },
+          {
+            "residue": "ALA",
+            "number": 671,
+            "min_distance": 3.7388195537164384
+          },
+          {
+            "residue": "THR",
+            "number": 687,
+            "min_distance": 3.408591093364926
+          },
+          {
+            "residue": "GLU",
+            "number": 688,
+            "min_distance": 2.975228890391684
+          },
+          {
+            "residue": "TYR",
+            "number": 689,
+            "min_distance": 3.479809507244733
+          },
+          {
+            "residue": "VAL",
+            "number": 690,
+            "min_distance": 2.929605273604726
+          },
+          {
+            "residue": "GLU",
+            "number": 691,
+            "min_distance": 3.3563091021423603
+          },
+          {
+            "residue": "HIS",
+            "number": 692,
+            "min_distance": 3.1665618434467797
+          },
+          {
+            "residue": "GLY",
+            "number": 693,
+            "min_distance": 3.4270975951542813
+          },
+          {
+            "residue": "PRO",
+            "number": 694,
+            "min_distance": 3.9401557500089033
+          },
+          {
+            "residue": "ARG",
+            "number": 738,
+            "min_distance": 3.0738896120860564
+          },
+          {
+            "residue": "ASN",
+            "number": 739,
+            "min_distance": 3.635716850704402
+          },
+          {
+            "residue": "LEU",
+            "number": 741,
+            "min_distance": 3.371276652085195
+          },
+          {
+            "residue": "SER",
+            "number": 758,
+            "min_distance": 3.147337093114216
+          },
+          {
+            "residue": "ASP",
+            "number": 759,
+            "min_distance": 4.117136394130646
+          }
+        ],
+        "pocket_incomplete_residues": [],
+        "ligand_min": [
+          7.464000225067139,
+          -7.1020002365112305,
+          22.27400016784668
+        ],
+        "ligand_max": [
+          18.104999542236328,
+          1.2400000095367432,
+          31.981000900268555
+        ]
+      },
+      "B": {
+        "ligand": "LB7",
+        "ligand_resnum": 901,
+        "ligand_heavy_atoms": 31,
+        "ligand_occupancies": [
+          0.0,
+          1.0
+        ],
+        "ligand_mean_B": 42.76981132075473,
+        "observed_residues": 260,
+        "missing_residues": 57,
+        "gaps": [
+          {
+            "start": 553,
+            "end": 579,
+            "anchors": [
+              {
+                "number": 580,
+                "residue": "SER",
+                "min_distance": 15.50895836999288
+              }
+            ]
+          },
+          {
+            "start": 611,
+            "end": 634,
+            "anchors": [
+              {
+                "number": 610,
+                "residue": "VAL",
+                "min_distance": 16.50819299816974
+              },
+              {
+                "number": 635,
+                "residue": "GLN",
+                "min_distance": 17.632247154974113
+              }
+            ]
+          },
+          {
+            "start": 786,
+            "end": 790,
+            "anchors": [
+              {
+                "number": 785,
+                "residue": "PRO",
+                "min_distance": 21.11353537111574
+              },
+              {
+                "number": 791,
+                "residue": "LEU",
+                "min_distance": 19.29020274232816
+              }
+            ]
+          },
+          {
+            "start": 869,
+            "end": 869,
+            "anchors": [
+              {
+                "number": 868,
+                "residue": "ARG",
+                "min_distance": 28.528879249050014
+              }
+            ]
+          }
+        ],
+        "pocket_residues": [
+          {
+            "residue": "LEU",
+            "number": 595,
+            "min_distance": 3.4925560759959953
+          },
+          {
+            "residue": "GLY",
+            "number": 596,
+            "min_distance": 4.193230705494903
+          },
+          {
+            "residue": "GLN",
+            "number": 597,
+            "min_distance": 3.061404723236842
+          },
+          {
+            "residue": "GLY",
+            "number": 598,
+            "min_distance": 3.2954458526739514
+          },
+          {
+            "residue": "THR",
+            "number": 599,
+            "min_distance": 4.99283737740938
+          },
+          {
+            "residue": "VAL",
+            "number": 603,
+            "min_distance": 3.6627212439818404
+          },
+          {
+            "residue": "GLU",
+            "number": 605,
+            "min_distance": 4.702131488973408
+          },
+          {
+            "residue": "VAL",
+            "number": 640,
+            "min_distance": 3.393849669302923
+          },
+          {
+            "residue": "LYS",
+            "number": 642,
+            "min_distance": 2.6664085480665376
+          },
+          {
+            "residue": "ALA",
+            "number": 671,
+            "min_distance": 3.600677791775058
+          },
+          {
+            "residue": "THR",
+            "number": 687,
+            "min_distance": 3.177284758764791
+          },
+          {
+            "residue": "GLU",
+            "number": 688,
+            "min_distance": 3.06969892053183
+          },
+          {
+            "residue": "TYR",
+            "number": 689,
+            "min_distance": 3.558916070038114
+          },
+          {
+            "residue": "VAL",
+            "number": 690,
+            "min_distance": 2.874154790497443
+          },
+          {
+            "residue": "GLU",
+            "number": 691,
+            "min_distance": 3.1949493288714366
+          },
+          {
+            "residue": "HIS",
+            "number": 692,
+            "min_distance": 3.8719986840822673
+          },
+          {
+            "residue": "GLY",
+            "number": 693,
+            "min_distance": 3.3498520622448686
+          },
+          {
+            "residue": "PRO",
+            "number": 694,
+            "min_distance": 3.8488869327190907
+          },
+          {
+            "residue": "ARG",
+            "number": 738,
+            "min_distance": 3.1262492557449626
+          },
+          {
+            "residue": "ASN",
+            "number": 739,
+            "min_distance": 3.7342082641923544
+          },
+          {
+            "residue": "LEU",
+            "number": 741,
+            "min_distance": 3.338713892962663
+          },
+          {
+            "residue": "SER",
+            "number": 758,
+            "min_distance": 3.3196450657555423
+          },
+          {
+            "residue": "ASP",
+            "number": 759,
+            "min_distance": 4.038939193760984
+          }
+        ],
+        "pocket_incomplete_residues": [],
+        "ligand_min": [
+          -14.968000411987305,
+          -4.574999809265137,
+          33.19300079345703
+        ],
+        "ligand_max": [
+          -4.160999774932861,
+          4.461999893188477,
+          43.07500076293945
+        ]
+      }
+    }
+  }
+}

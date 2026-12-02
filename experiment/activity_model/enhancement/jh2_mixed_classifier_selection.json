@@ -1,0 +1,30 @@
+{
+  "metric": "ROC_AUC",
+  "candidates": [
+    {
+      "complexity": 7,
+      "iterations": 100,
+      "validation_score": 0.9997346600331675
+    },
+    {
+      "complexity": 7,
+      "iterations": 250,
+      "validation_score": 0.9997125483692648
+    },
+    {
+      "complexity": 15,
+      "iterations": 100,
+      "validation_score": 0.9996019900497513
+    },
+    {
+      "complexity": 15,
+      "iterations": 250,
+      "validation_score": 0.9996683250414593
+    }
+  ],
+  "selected": {
+    "complexity": 7,
+    "iterations": 100,
+    "validation_score": 0.9997346600331675
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "signature": {
+    "input_sha256": "ac0bf2d8e0ade57ffefd35b80f6cc3b2497650713b2f74eeacd8a257cf4958e7",
+    "versions": {
+      "admet-ai": "2.0.1",
+      "chemprop": "2.3.1",
+      "torch": "2.12.0+cu126",
+      "rdkit": "2026.9.2",
+      "pandas": "3.1.0",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "lightning": "2.6.6"
+    },
+    "model_sha256": {
+      "admet_classification\\model_0.pt": "9a5fb298a6564e8ef739890c90b02e831521073f49eefd2310fb56cdb61a2378",
+      "admet_classification\\model_1.pt": "2bf047553eef397060af376e78dd4e990114df8428e05f734c4e4aca284280ca",
+      "admet_classification\\model_2.pt": "0e9d7eb3ff0b53bd2f20e43a75e0872c682b0ee27059dd50735c416d97a3fd24",
+      "admet_classification\\model_3.pt": "4b35cb5686f23c6e3e5a4c587a5c4dd79b7f1f46be26684260c0b78366145d58",
+      "admet_classification\\model_4.pt": "9fdac559e3058b5f7b03780f9c696223d27adb94c78f9eb9aba6154e2dbff492",
+      "admet_regression\\model_0.pt": "c709dc4526dc7f6cf39cea64190f63adbb2b95e280d34582c492fc53da64a1a4",
+      "admet_regression\\model_1.pt": "57e8011a180cddf8acf66f94f5b123023c3fed503e3870a2f3f6f5300a7f3c82",
+      "admet_regression\\model_2.pt": "05e8509fea4ddc4686c521d75ee2fe770113cb93f09a849a6378b0a0e3ce113e",
+      "admet_regression\\model_3.pt": "04b265ff444190247b159932ab2225afc844bae9552299bf1ddf99b336c28d71",
+      "admet_regression\\model_4.pt": "b58c76493744edfb022e50e531a8ad82453bdf543c2195d878ecfd248795c7c8"
+    },
+    "drugbank_sha256": "85ebf5960916a2410ca979e4c5a8c8c5d29d4d71bac5d70b9c336f9b847de40b",
+    "metadata_sha256": "32d46092deab7a553e319bdecaaed5e7dc2300c992d74d0a68c13c37f4af9d2d",
+    "model_input": "Existing model_smiles; no additional standardization or filtering",
+    "batch_size": 1024
+  },
+  "input_rows": 14322,
+  "predicted_rows": 14322,
+  "unique_structures": 14169,
+  "duplicate_parent_rows_restored": 153,
+  "learned_endpoints": 41,
+  "classification_endpoints": 31,
+  "regression_endpoints": 10,
+  "RDKit_properties": 11,
+  "total_properties": 52,
+  "percentile_columns": 52,
+  "drugbank_reference_rows": 2845,
+  "ATC_filter": null,
+  "percentile_semantics": "Ascending raw prediction percentile among DrugBank approved reference predictions; 100 is a HIGH numerical value, not necessarily good; scipy percentileofscore kind=rank",
+  "device": "cuda",
+  "GPU": "NVIDIA GeForce RTX 4060",
+  "CUDA": "12.6",
+  "no_filtering": true,
+  "no_thresholds_applied": true,
+  "no_clipping": true,
+  "missing_predictions": 0,
+  "percentile_range_tolerance": 1e-10,
+  "percentile_raw_min": 0.0,
+  "percentile_raw_max": 100.00000000000001,
+  "raw_predictions_outside_metadata_range": [
+    {
+      "endpoint": "PPBR_AZ",
+      "below_metadata_min": 45,
+      "above_metadata_max": 1244
+    },
+    {
+      "endpoint": "VDss_Lombardo",
+      "below_metadata_min": 2832,
+      "above_metadata_max": 0
+    },
+    {
+      "endpoint": "Half_Life_Obach",
+      "below_metadata_min": 1174,
+      "above_metadata_max": 0
+    },
+    {
+      "endpoint": "Clearance_Hepatocyte_AZ",
+      "below_metadata_min": 1528,
+      "above_metadata_max": 0
+    },
+    {
+      "endpoint": "Clearance_Microsome_AZ",
+      "below_metadata_min": 791,
+      "above_metadata_max": 0
+    }
+  ],
+  "network_status": "pip install succeeded; all 10 pretrained checkpoints and DrugBank table bundled in wheel; no additional weight download required",
+  "input_sha256_unchanged": true,
+  "output_sha256": "14b991a6518e09e3c1b57c523f4a7d951b8c27595f4cc172a9a8ff18df986fb1",
+  "elapsed_inference_loop_seconds": 0.4336101000008057,
+  "batch_seconds_sum": 179.92230460000064,
+  "completed_utc": "2026-11-30T09:56:18.050188+00:00"
+}

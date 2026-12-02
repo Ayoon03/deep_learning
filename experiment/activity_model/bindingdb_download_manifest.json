@@ -1,0 +1,182 @@
+[
+  {
+    "url": "https://www.bindingdb.org/rwd/data/downloads/ctenK0/BDBcomp_367.tsv",
+    "final_url": "https://www.bindingdb.org/rwd/data/downloads/ctenK0/BDBcomp_367.tsv",
+    "file": "raw\\bindingdb\\BDBcomp_367.tsv",
+    "retrieved_utc": "2026-11-30T07:28:07.258281+00:00",
+    "sha256": "41eac2961d59c3d3d7f342ccc7f215eacefa3ad9a58fa8a2874a34a7fd199ce3",
+    "bytes": 159096,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/data/downloads/ctenK5000/BDBcomp_50000124.tsv",
+    "final_url": "https://www.bindingdb.org/rwd/data/downloads/ctenK5000/BDBcomp_50000124.tsv",
+    "file": "raw\\bindingdb\\BDBcomp_50000124.tsv",
+    "retrieved_utc": "2026-11-30T07:28:09.928464+00:00",
+    "sha256": "5e1c3f94ea3bb56e8535d71d82c279269b3abbdb3ac3c353ff7ca8e95dc83615",
+    "bytes": 561829,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/data/downloads/ctenK5000/BDBcomp_50000449.tsv",
+    "final_url": "https://www.bindingdb.org/rwd/data/downloads/ctenK5000/BDBcomp_50000449.tsv",
+    "file": "raw\\bindingdb\\BDBcomp_50000449.tsv",
+    "retrieved_utc": "2026-11-30T07:28:12.115434+00:00",
+    "sha256": "4012f6df2fc1b5cdbe53eae7b84ab1db29cd565a557116933f6db5d69197659f",
+    "bytes": 181563,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/data/downloads/ctenK5000/BDBcomp_50000450.tsv",
+    "final_url": "https://www.bindingdb.org/rwd/data/downloads/ctenK5000/BDBcomp_50000450.tsv",
+    "file": "raw\\bindingdb\\BDBcomp_50000450.tsv",
+    "retrieved_utc": "2026-11-30T07:28:14.567687+00:00",
+    "sha256": "bbc2f8ccc7916052aeb340dab91d600105ed86e88ac7abd2b222881587cf1de9",
+    "bytes": 859191,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/data/downloads/ctenK5000/BDBcomp_50000451.tsv",
+    "final_url": "https://www.bindingdb.org/rwd/data/downloads/ctenK5000/BDBcomp_50000451.tsv",
+    "file": "raw\\bindingdb\\BDBcomp_50000451.tsv",
+    "retrieved_utc": "2026-11-30T07:28:16.887649+00:00",
+    "sha256": "1574cdcf66ba473134606c35a28ef7e5437d7cb15a6714af8c64d6196dacf4e9",
+    "bytes": 315471,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_1047.tsv",
+    "final_url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_1047.tsv",
+    "file": "raw\\bindingdb\\BDBpoly_1047.tsv",
+    "retrieved_utc": "2026-11-30T07:28:19.511958+00:00",
+    "sha256": "acde7a0b3aeecfbf10badcfbbd2d8bc7634dde32022b3790dd60121352282db5",
+    "bytes": 400475,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_1057.tsv",
+    "final_url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_1057.tsv",
+    "file": "raw\\bindingdb\\BDBpoly_1057.tsv",
+    "retrieved_utc": "2026-11-30T07:28:21.424328+00:00",
+    "sha256": "87b6d5ee543e4838209187367a5529d17c1032a7bafb5a9027ab15857133eb9b",
+    "bytes": 31928,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_1309.tsv",
+    "final_url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_1309.tsv",
+    "file": "raw\\bindingdb\\BDBpoly_1309.tsv",
+    "retrieved_utc": "2026-11-30T07:28:23.774255+00:00",
+    "sha256": "6c68d8948a59ac6ca90ae5c39cc17cbe5c9565577fb971c23872f27184132384",
+    "bytes": 233102,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_2098.tsv",
+    "final_url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_2098.tsv",
+    "file": "raw\\bindingdb\\BDBpoly_2098.tsv",
+    "retrieved_utc": "2026-11-30T07:28:25.727534+00:00",
+    "sha256": "d3d3cc574f1c6c0237d0bcbf3bbcd15b73c87bc15934e6ecdbf540205631cc74",
+    "bytes": 31822,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_355.tsv",
+    "final_url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_355.tsv",
+    "file": "raw\\bindingdb\\BDBpoly_355.tsv",
+    "retrieved_utc": "2026-11-30T07:28:27.969397+00:00",
+    "sha256": "b0064b1ae3dc063afa674decfedb6b910f8c86cda1c778eca4a765177b1637ad",
+    "bytes": 111434,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_486.tsv",
+    "final_url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_486.tsv",
+    "file": "raw\\bindingdb\\BDBpoly_486.tsv",
+    "retrieved_utc": "2026-11-30T07:28:30.146037+00:00",
+    "sha256": "5d6e540b32549af777e838fae014b7abc1af72c168a5645cb6e8e9bf40879784",
+    "bytes": 123327,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_4916.tsv",
+    "final_url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_4916.tsv",
+    "file": "raw\\bindingdb\\BDBpoly_4916.tsv",
+    "retrieved_utc": "2026-11-30T07:28:33.971084+00:00",
+    "sha256": "081dad1ce2e5620a083e129955dd90e62aec912e7ffd5d0f525555276b9a920d",
+    "bytes": 8975106,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_591.tsv",
+    "final_url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_591.tsv",
+    "file": "raw\\bindingdb\\BDBpoly_591.tsv",
+    "retrieved_utc": "2026-11-30T07:28:36.094150+00:00",
+    "sha256": "3e231c979d203a637411a43bf3ae596b9723dd4eb68ddd0777a96e5c658692ac",
+    "bytes": 60524,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_593.tsv",
+    "final_url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_593.tsv",
+    "file": "raw\\bindingdb\\BDBpoly_593.tsv",
+    "retrieved_utc": "2026-11-30T07:28:38.287078+00:00",
+    "sha256": "0d6288462c85fc05572754342d1ef24d445d26d96a7ddf5657963ec1e5b3b635",
+    "bytes": 120825,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_713.tsv",
+    "final_url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_713.tsv",
+    "file": "raw\\bindingdb\\BDBpoly_713.tsv",
+    "retrieved_utc": "2026-11-30T07:28:40.759426+00:00",
+    "sha256": "c6d66d01d5a820445a5761673ac80e6f6eebe8539788c5a40e71a92f3ef34472",
+    "bytes": 687871,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_744.tsv",
+    "final_url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_744.tsv",
+    "file": "raw\\bindingdb\\BDBpoly_744.tsv",
+    "retrieved_utc": "2026-11-30T07:28:43.294662+00:00",
+    "sha256": "8663e8455e263e3c2bd95504c4c400254adcda600b188c16972e72b9514065b4",
+    "bytes": 824646,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_775.tsv",
+    "final_url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_775.tsv",
+    "file": "raw\\bindingdb\\BDBpoly_775.tsv",
+    "retrieved_utc": "2026-11-30T07:28:45.340539+00:00",
+    "sha256": "4497744203be1358b1331c00f017e2c09b44bab07586e2127007eb434516ac5f",
+    "bytes": 57084,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_8753.tsv",
+    "final_url": "https://www.bindingdb.org/rwd/data/downloads/ptenK0/BDBpoly_8753.tsv",
+    "file": "raw\\bindingdb\\BDBpoly_8753.tsv",
+    "retrieved_utc": "2026-11-30T07:28:47.122859+00:00",
+    "sha256": "9f5f9d0826dc651829a588a3df18af2bcbe766e83f4376798189007b1f973987",
+    "bytes": 2667,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/bind/downloads/BindingDB_Assays_202611_tsv.zip",
+    "final_url": "https://www.bindingdb.org/rwd/bind/downloads/BindingDB_Assays_202611_tsv.zip",
+    "file": "raw\\bindingdb\\BindingDB_Assays_202611_tsv.zip",
+    "retrieved_utc": "2026-11-30T07:29:09.360479+00:00",
+    "sha256": "2dae9d75b8af3a03b44470d8ef1d300069597765e2fc0cd9a90dd4e018296f14",
+    "bytes": 10148667,
+    "tls_certificate_verified": false
+  },
+  {
+    "url": "https://www.bindingdb.org/rwd/bind/downloads/BindingDB_rsid_eaids_202611_tsv.zip",
+    "final_url": "https://www.bindingdb.org/rwd/bind/downloads/BindingDB_rsid_eaids_202611_tsv.zip",
+    "file": "raw\\bindingdb\\BindingDB_rsid_eaids_202611_tsv.zip",
+    "retrieved_utc": "2026-11-30T07:29:13.391193+00:00",
+    "sha256": "6caebf119579bf352900ca6debda26f788480501f994586d3b1689be91fa9b62",
+    "bytes": 7565831,
+    "tls_certificate_verified": false
+  }
+]

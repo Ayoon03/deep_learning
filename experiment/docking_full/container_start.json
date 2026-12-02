@@ -1,0 +1,27 @@
+{
+  "container": "tyk2-docking-full-20261201",
+  "id": "be1e09df2c554b46ffa65356c2ceeaf8610c0eb6bb6e079c3167f20132705a5f",
+  "image_id": "sha256:9da3dc61eef272cecb60798933a9a977d028c47024845fdf1f05a941ce5e25a2",
+  "docker_creation_and_readiness_seconds": 0.441759399996954,
+  "started_utc": "2026-12-01T12:52:56.823500+00:00",
+  "command": [
+    "docker",
+    "run",
+    "-d",
+    "--name",
+    "tyk2-docking-full-20261201",
+    "--gpus",
+    "all",
+    "--cpus",
+    "16",
+    "--memory",
+    "12g",
+    "--label",
+    "tyk2_docking_owner=experiment/docking_full",
+    "--mount",
+    "type=bind,source=C:\\Users\\DS\\deep-learning\\기말 과제\\experiment,target=/work",
+    "gnina/gnina:v1.3.3",
+    "sleep",
+    "infinity"
+  ]
+}

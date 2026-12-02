@@ -1,0 +1,33 @@
+{
+  "updated_utc": "2026-11-30T08:59:55.409242+00:00",
+  "primary_model": "JH2_mixed_classifier_production_MLP",
+  "primary_score_column": "jh2_mixed_classifier_score",
+  "cross_check_model": "JH2_WT_classifier_production_MLP",
+  "cross_check_score_column": "jh2_wt_classifier_score",
+  "basis": "Explicit user instruction: keep mixed MLP primary, use WT for cross-check",
+  "selected_primary_threshold": 0.1,
+  "selected_cross_check_threshold": null,
+  "thresholds_reported": [
+    0.1,
+    0.5,
+    0.9,
+    0.99
+  ],
+  "threshold_comparison": ">=",
+  "action_for_mixed_only": "Primary-score pass with WT disagreement; flag for review, do not silently discard",
+  "action_for_WT_only": "Does not pass primary cutoff; WT alone does not override primary ranking",
+  "ranking_score_remains": "jh2_mixed_classifier_score",
+  "source_parquet": "full_ro5_screen/ro5_activity_scores.parquet",
+  "source_sha256": "b8a8c8b79d584f469e72a3df1eadeeda9cc47c7109c5e8dd1e35bff3dd8965a2",
+  "no_model_retraining": true,
+  "no_full_screen_rescoring": true,
+  "cross_check_reporting_threshold": 0.1,
+  "primary_threshold_basis": "Explicit user confirmation: mixed MLP >=0.1, 14,466 primary candidates",
+  "candidate_chemistry_filter": "candidate_analysis/preparation_audit.json",
+  "both_pass_is_independent_validation": false,
+  "additional_threshold_diversity": [
+    0.1,
+    0.05,
+    0.01
+  ]
+}

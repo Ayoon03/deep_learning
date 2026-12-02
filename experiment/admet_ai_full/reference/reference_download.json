@@ -1,0 +1,10 @@
+{
+  "url": "https://raw.githubusercontent.com/swansonk14/admet_ai/v_1.3.1/admet_ai/resources/data/drugbank_approved.csv",
+  "retrieved_utc": "2026-12-01T01:48:23.950681+00:00",
+  "sha256": "0cf42db285b0657b024d9b7e30ca99ecca12f4283c271b5d7da6a27e334d94ee",
+  "rows": 2579,
+  "bytes": 2733700,
+  "github_tag": "v_1.3.1",
+  "id_overlap_with_2_0_1": 2552,
+  "exact_SMILES_overlap_with_2_0_1": 2528
+}

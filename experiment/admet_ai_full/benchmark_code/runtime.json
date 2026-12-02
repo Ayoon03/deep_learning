@@ -1,0 +1,54 @@
+{
+  "started_utc": "2026-12-01T01:50:28.906642+00:00",
+  "pid": 9108,
+  "GPU": "NVIDIA GeForce RTX 4060",
+  "CUDA": "12.6",
+  "limits": {
+    "logical_cpu_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "logical_cpu_limit": 28,
+    "host_logical_cpus": 28,
+    "hard_working_set_max_bytes": 3758096384,
+    "host_batch_budget_bytes": 4294967296,
+    "child_data_loader_processes": 0
+  },
+  "torch_num_threads": 4,
+  "model_initialization_seconds": 0.06074780000199098,
+  "model_device": "cuda",
+  "CUDA_allocator_budget_bytes": 3221225472,
+  "signature": {
+    "manifest_sha256": "2e6f7ebb11e17c9f68cfef4b32dc299473c8721466f581cb9cb1c5927de501a1",
+    "code_sha256": {
+      "common.py": "9cd57862089cab5e7de59e498f72d3dc3b55cf02bb3b5490b34d00b10cb3363b",
+      "run_full.py": "e94d0f12ca70a4248d3d51258b054267bf9d558c7527dcaa3f191ba61174d606"
+    }
+  }
+}

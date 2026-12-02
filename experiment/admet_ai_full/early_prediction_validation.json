@@ -1,0 +1,13 @@
+{
+  "rows_inspected": 16384,
+  "prior_shared_candidates": 44,
+  "raw_prediction_max_absolute_difference": 1.52587890625e-05,
+  "raw_prediction_tolerance": {
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  "reference_rows": 2579,
+  "scipy_rank_percentile_checks": 156,
+  "passed": true,
+  "checked_utc": "2026-12-01T01:54:50.843736+00:00"
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "mode": "predict",
+    "name": "JH2_mixed_regression_MLP",
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\model_review\\JH2_mixed_regression_MLP_scaled.npy",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\jh2_mlp.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\model_review\\JH2_mixed_regression_MLP_scores.npy"
+  },
+  {
+    "mode": "predict",
+    "name": "JH1_regression_MLP",
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\model_review\\JH1_regression_MLP_scaled.npy",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh1_regression_MLP.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\model_review\\JH1_regression_MLP_scores.npy"
+  },
+  {
+    "mode": "predict",
+    "name": "JH2_WT_regression_MLP",
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\model_review\\JH2_WT_regression_MLP_scaled.npy",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_regression_MLP.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\model_review\\JH2_WT_regression_MLP_scores.npy"
+  },
+  {
+    "mode": "predict",
+    "name": "JH2_mixed_classifier_eval_MLP",
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\model_review\\JH2_mixed_classifier_eval_MLP_scaled.npy",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_mixed_classifier_MLP.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\model_review\\JH2_mixed_classifier_eval_MLP_scores.npy"
+  },
+  {
+    "mode": "predict",
+    "name": "JH2_WT_classifier_eval_MLP",
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\model_review\\JH2_WT_classifier_eval_MLP_scaled.npy",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_classifier_MLP.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\model_review\\JH2_WT_classifier_eval_MLP_scores.npy"
+  },
+  {
+    "mode": "predict",
+    "name": "JH2_mixed_classifier_production_MLP",
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\model_review\\JH2_mixed_classifier_production_MLP_scaled.npy",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\production\\jh2_mixed_classifier_MLP.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\model_review\\JH2_mixed_classifier_production_MLP_scores.npy"
+  },
+  {
+    "mode": "predict",
+    "name": "JH2_WT_classifier_production_MLP",
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\model_review\\JH2_WT_classifier_production_MLP_scaled.npy",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\production\\jh2_wt_classifier_MLP.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\model_review\\JH2_WT_classifier_production_MLP_scores.npy"
+  }
+]

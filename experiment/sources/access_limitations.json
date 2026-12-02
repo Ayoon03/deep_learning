@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-30",
+  "open_targets": {
+    "url": "https://api.platform.opentargets.org/api/v4/graphql",
+    "status": "Failed: DNS resolution of api.platform.opentargets.org",
+    "fallback": "Web-search indexed first-party TYK2 association page at https://platform.opentargets.org/target/ENSG00000105397/associations",
+    "observed": ["TYK2", "ENSG00000105397", "P29597", "psoriasis", "psoriasis vulgaris"],
+    "not_verified": ["current numerical scores", "datasource-level evidence", "complete evidence count", "platform direction of effect"]
+  },
+  "optional_ligand_downloads": {
+    "status": "models.rcsb.org ligand SDF and files.rcsb.org separate ZSB CCD download failed DNS",
+    "fallback": "Ligand coordinates and component bond orders extracted from successfully downloaded complete 8S9A mmCIF/PDB"
+  }
+}

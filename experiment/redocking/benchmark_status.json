@@ -1,0 +1,8 @@
+{
+  "status": "stopped_by_user_RMSD_gate",
+  "requested_molecules": 100,
+  "CNN_none_mean_seconds": null,
+  "CNN_rescore_mean_seconds": null,
+  "actual_benchmark_molecules": 0,
+  "reason": "Two receptor top-1 RMSDs exceed 3 A; no speed benchmarking or full screening was started"
+}

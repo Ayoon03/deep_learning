@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-12-01T01:50:23.370919+00:00",
+  "input_counts": {
+    "rows": 2501912,
+    "activity_pass": 14466
+  },
+  "organic_activity_candidates": 14322,
+  "disk_free_bytes": 171292069888,
+  "reference_rows": 2579,
+  "learned_monotonic_filter_endpoints": 30,
+  "percentile_equivalence_checks": "passed: all 52 endpoints, ties, below/above reference, NaN",
+  "docking_gate": "waived_by_user_no_docking_this_task",
+  "benchmark": "not_started",
+  "full_prediction": "not_started"
+}

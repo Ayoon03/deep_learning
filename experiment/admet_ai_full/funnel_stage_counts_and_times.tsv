@@ -1,0 +1,19 @@
+﻿level	path	stage_order	stage	input_rows	output_rows	seconds	timing_basis
+loose	activity_then_ADMET	1	activity	2501912	14466	779.5730756000012	previous_full_activity_pipeline_measured
+loose	activity_then_ADMET	2	organic	14466	14322		not_timed
+loose	activity_then_ADMET	3	ADMET	14322	11355	160.1940626034773	estimated_proportional_microbatch_cost
+loose	ADMET_then_activity	1	ADMET	2501912	2275758	26859.909035799632	measured_full_ADMET
+loose	ADMET_then_activity	2	activity	2275758	11487	709.1055414344339	estimated_proportional_previous_full_activity_cost
+loose	ADMET_then_activity	3	organic	11487	11355		not_timed
+normal	activity_then_ADMET	1	activity	2501912	14466	779.5730756000012	previous_full_activity_pipeline_measured
+normal	activity_then_ADMET	2	organic	14466	14322		not_timed
+normal	activity_then_ADMET	3	ADMET	14322	7278	160.1940626034773	estimated_proportional_microbatch_cost
+normal	ADMET_then_activity	1	ADMET	2501912	1730895	26859.909035799632	measured_full_ADMET
+normal	ADMET_then_activity	2	activity	1730895	7399	539.3311749936305	estimated_proportional_previous_full_activity_cost
+normal	ADMET_then_activity	3	organic	7399	7278		not_timed
+strict	activity_then_ADMET	1	activity	2501912	14466	779.5730756000012	previous_full_activity_pipeline_measured
+strict	activity_then_ADMET	2	organic	14466	14322		not_timed
+strict	activity_then_ADMET	3	ADMET	14322	3304	160.1940626034773	estimated_proportional_microbatch_cost
+strict	ADMET_then_activity	1	ADMET	2501912	889778	26859.909035799632	measured_full_ADMET
+strict	ADMET_then_activity	2	activity	889778	3408	277.24675050969734	estimated_proportional_previous_full_activity_cost
+strict	ADMET_then_activity	3	organic	3408	3304		not_timed

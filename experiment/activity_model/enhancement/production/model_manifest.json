@@ -1,0 +1,40 @@
+{
+  "jh2_mixed_classifier": {
+    "n_positive": 447,
+    "n_assumed_negative": 4500,
+    "MLP_epochs": 1,
+    "primary_algorithm": "MLP selected by validation AUC",
+    "checkpoint": "jh2_mixed_classifier_MLP.pt",
+    "scaler": "jh2_mixed_classifier_scaler.json",
+    "alternative_boosting": "jh2_mixed_classifier_boosting.joblib",
+    "performance_reference": "Heldout evaluation copies in parent directory; this refit has no independent heldout evaluation"
+  },
+  "jh2_wt_classifier": {
+    "n_positive": 297,
+    "n_assumed_negative": 4500,
+    "MLP_epochs": 1,
+    "primary_algorithm": "MLP selected by validation AUC",
+    "checkpoint": "jh2_wt_classifier_MLP.pt",
+    "scaler": "jh2_wt_classifier_scaler.json",
+    "alternative_boosting": "jh2_wt_classifier_boosting.joblib",
+    "performance_reference": "Heldout evaluation copies in parent directory; this refit has no independent heldout evaluation"
+  },
+  "default_screening_model": "jh2_mixed_classifier_MLP",
+  "companion_model": "jh2_wt_classifier_MLP",
+  "decision": "Use mixed model as requested main model and retain WT score for sensitivity review; no statistically established WT improvement on small common test",
+  "score_interpretation": "Positive-vs-assumed-background ranking score; not calibrated probability of TYK2 activity",
+  "reference_actives_file": "../jh2_mixed_regression.csv",
+  "files_sha256": {
+    "GPU_jobs.json": "9616f3f1473e3c85aa78d0d8176cd4e3fce7f450f1aae2ee685ad36cd74e0a04",
+    "jh2_mixed_classifier_boosting.joblib": "6fd33f03cf17883f56ca2ae004ac5816aa4b2066c2baa3923c5b02bd96c9a2ef",
+    "jh2_mixed_classifier_fit_audit.json": "855f77446da9b56c8f7a3da2a3e22aca48827ed5f2d094ce782de7953b34bc42",
+    "jh2_mixed_classifier_MLP.pt": "12151f2308c91471364b12d979f95501b53ad3ecfdcf7a650b89b2fa04fa5bfe",
+    "jh2_mixed_classifier_preprocessor.joblib": "822a6ea2228e1463610c70336e32adec63439b9aa245438501cbf9541e211825",
+    "jh2_mixed_classifier_scaler.json": "a60e2213cc4684483c2be100399d20de449031b3132035c551be57cd568f695a",
+    "jh2_wt_classifier_boosting.joblib": "767a1f5a7448d4d05d46053177930f6bc3ec6d55d232af4effd311468b36ba73",
+    "jh2_wt_classifier_fit_audit.json": "c26065e46179c97ef8be565bb6dd64809497199ea7513beac2d663ac250f0eb9",
+    "jh2_wt_classifier_MLP.pt": "4b6e07a885137fc6d7281e6ce30fb5cd4ec74f312914628a5dee0d41350293d5",
+    "jh2_wt_classifier_preprocessor.joblib": "e516a660d1944165ad81d53a09f2141b693067d34830ee86e1b05d4a3cefb63e",
+    "jh2_wt_classifier_scaler.json": "09b47ef77c7a140e0ca5f653ce65b1155f0e98a939d0de75078715e2bd2ba3c1"
+  }
+}

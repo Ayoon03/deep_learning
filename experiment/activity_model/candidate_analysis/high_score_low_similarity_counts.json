@@ -1,0 +1,56 @@
+[
+  {
+    "population": "primary_before_exclusion",
+    "similarity_reference": "max_tanimoto_jh2_447",
+    "population_n": 14466,
+    "score_at_least": 0.5,
+    "similarity_below": 0.4,
+    "count": 1128,
+    "scaffold_types": 784
+  },
+  {
+    "population": "primary_before_exclusion",
+    "similarity_reference": "max_tanimoto_jh2_unknown_2053",
+    "population_n": 14466,
+    "score_at_least": 0.5,
+    "similarity_below": 0.4,
+    "count": 1108,
+    "scaffold_types": 769
+  },
+  {
+    "population": "primary_before_exclusion",
+    "similarity_reference": "max_tanimoto_two_benchmark_drugs",
+    "population_n": 14466,
+    "score_at_least": 0.5,
+    "similarity_below": 0.4,
+    "count": 2131,
+    "scaffold_types": 1079
+  },
+  {
+    "population": "primary_after_exclusion",
+    "similarity_reference": "max_tanimoto_jh2_447",
+    "population_n": 14322,
+    "score_at_least": 0.5,
+    "similarity_below": 0.4,
+    "count": 1122,
+    "scaffold_types": 780
+  },
+  {
+    "population": "primary_after_exclusion",
+    "similarity_reference": "max_tanimoto_jh2_unknown_2053",
+    "population_n": 14322,
+    "score_at_least": 0.5,
+    "similarity_below": 0.4,
+    "count": 1102,
+    "scaffold_types": 765
+  },
+  {
+    "population": "primary_after_exclusion",
+    "similarity_reference": "max_tanimoto_two_benchmark_drugs",
+    "population_n": 14322,
+    "score_at_least": 0.5,
+    "similarity_below": 0.4,
+    "count": 2125,
+    "scaffold_types": 1075
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "batch": 38,
+  "file": "part-000038.parquet",
+  "rows": 50000,
+  "errors": 0,
+  "input_id_sha256": "31c6e1dd143618d1220434d57e4b5da59b511236a0852d1d918204b9a252336b",
+  "sha256": "50e0e115843738a9ae8d57e7289814f4c1259882624eafe455d490dff67ed8e8",
+  "bytes": 28748682,
+  "prediction_seconds": 528.8133222999168,
+  "processing_seconds": 533.1256209999847,
+  "batch_assembly_seconds": 0.8077589000022272,
+  "current_attempt_wall_seconds": 539.2662198000035,
+  "peak_process_tree_RSS_bytes": 1671426048,
+  "peak_cuda_allocated_bytes": 53491712,
+  "peak_cuda_reserved_bytes": 88080384,
+  "completed_utc": "2026-12-01T07:43:59.468022+00:00"
+}

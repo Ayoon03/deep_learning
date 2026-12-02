@@ -1,0 +1,384 @@
+{
+  "rows": 14322,
+  "unique_structures": 14169,
+  "geometry_success": 14319,
+  "geometry_failures": 3,
+  "measurement_source_counts": {
+    "initial_ETKDG_MMFF_500": 14284,
+    "convergence_refinements": 35,
+    "repairs": 3
+  },
+  "geometry_quality_counts": {
+    "all_conformers_converged": 13865,
+    "some_conformers_unconverged": 449,
+    "force_field_unavailable": 5,
+    "not_generated": 3
+  },
+  "quantiles": [
+    {
+      "quantile": 0.0,
+      "heavy_atoms": 1.0,
+      "max_sampled_length_A": 0.0,
+      "smallest_observed_cube_edge_A": 3.4
+    },
+    {
+      "quantile": 0.25,
+      "heavy_atoms": 25.0,
+      "max_sampled_length_A": 12.8928092937,
+      "smallest_observed_cube_edge_A": 11.7112817027
+    },
+    {
+      "quantile": 0.5,
+      "heavy_atoms": 30.0,
+      "max_sampled_length_A": 14.8858542531,
+      "smallest_observed_cube_edge_A": 12.8686013243
+    },
+    {
+      "quantile": 0.75,
+      "heavy_atoms": 33.0,
+      "max_sampled_length_A": 16.9109413218,
+      "smallest_observed_cube_edge_A": 13.9760785727
+    },
+    {
+      "quantile": 0.9,
+      "heavy_atoms": 36.0,
+      "max_sampled_length_A": 18.7219139154,
+      "smallest_observed_cube_edge_A": 14.9061223566
+    },
+    {
+      "quantile": 0.95,
+      "heavy_atoms": 38.0,
+      "max_sampled_length_A": 19.9387788843,
+      "smallest_observed_cube_edge_A": 15.5475616787
+    },
+    {
+      "quantile": 0.99,
+      "heavy_atoms": 43.0,
+      "max_sampled_length_A": 22.4915958358,
+      "smallest_observed_cube_edge_A": 17.0175570642
+    },
+    {
+      "quantile": 1.0,
+      "heavy_atoms": 86.0,
+      "max_sampled_length_A": 29.5072472752,
+      "smallest_observed_cube_edge_A": 20.8953013499
+    }
+  ],
+  "length_over_22A": 194,
+  "fits_in_some_sampled_conformer": 14319,
+  "does_not_fit_in_sampled_conformers": 0,
+  "all_sampled_conformers_fit": 14317,
+  "largest_by_heavy_atoms": [
+    {
+      "chembl_id": "CHEMBL410784",
+      "source_row_number": 2649,
+      "model_smiles": "C[N+]1(CCOCCOCCN)CC23C4=c5c6c7c8c9c%10c%11c%12c%13c%14c%15c%16c%17c%18c%19c%20c%21c%22c(c2c%20c2c%20c%23c%24c(c5c7c5c9c7c%11c(c%12%16)c9c%17c(c%192)c%23c9c7c%245)C%203C1)C4C1C=6C2c3c1c-%22c(c-%14c3C%13C%10C82)C%211C[N+](C)(CCOCCOCCN)CC%15%181",
+      "heavy_atoms": 86,
+      "rotatable_bonds": 16,
+      "status": "ok",
+      "error": "",
+      "force_field": "MMFF94s",
+      "conformers": 1.0,
+      "seed": 700081630.0,
+      "random_coordinate_retry": true,
+      "converged_conformers": 1.0,
+      "max_heavy_atom_length_A": 16.9661694053,
+      "min_heavy_atom_length_A": 16.9661694053,
+      "max_vdw_diameter_A": 20.1661694053,
+      "min_sampled_cube_edge_A": 16.3234091613,
+      "best_extent_x_A": 16.3234091613,
+      "best_extent_y_A": 16.2517665058,
+      "best_extent_z_A": 14.687776764,
+      "any_sampled_conformer_fits_22A": true,
+      "all_sampled_conformers_fit_22A": true,
+      "length_over_22A": false,
+      "all_sampled_diameters_over_cube_diagonal": false,
+      "seconds": 15.7957006,
+      "oriented_structure_file": "repairs/28853cd48bdc5285.mol",
+      "measurement_source": "repairs",
+      "geometry_quality": "all_conformers_converged",
+      "geometry_repair": "Single-conformer EmbedMolecule, random coordinates, 15-second timeout; retry with ETKDG basic knowledge/experimental torsion preferences disabled",
+      "repair_attempts": 2.0
+    }
+  ],
+  "longest": [
+    {
+      "chembl_id": "CHEMBL5278651",
+      "source_row_number": 1370154,
+      "model_smiles": "O=C(NCCc1ccc(F)cc1)[C@@H]1CN(C(=O)[C@H]2CC[C@@H](C(=O)N3C[C@@H](C(=O)NCCc4ccc(F)cc4)[C@H](C(=O)NCCc4ccc(F)cc4)C3)CC2)C[C@H]1C(=O)NCCc1ccc(F)cc1",
+      "heavy_atoms": 68,
+      "rotatable_bonds": 18,
+      "status": "ok",
+      "error": "",
+      "force_field": "MMFF94s",
+      "conformers": 3.0,
+      "seed": 450818195.0,
+      "random_coordinate_retry": false,
+      "converged_conformers": 3.0,
+      "max_heavy_atom_length_A": 29.5072472752,
+      "min_heavy_atom_length_A": 25.1380704391,
+      "max_vdw_diameter_A": 32.5072472752,
+      "min_sampled_cube_edge_A": 20.8474242502,
+      "best_extent_x_A": 19.0585565971,
+      "best_extent_y_A": 19.1649511684,
+      "best_extent_z_A": 20.8474242502,
+      "any_sampled_conformer_fits_22A": true,
+      "all_sampled_conformers_fit_22A": false,
+      "length_over_22A": true,
+      "all_sampled_diameters_over_cube_diagonal": false,
+      "seconds": 1.6305072,
+      "oriented_structure_file": "convergence_refinements/99a9c7885d39b2ee.mol",
+      "measurement_source": "convergence_refinements",
+      "geometry_quality": "all_conformers_converged",
+      "geometry_repair": "Same seeded ETKDG conformer generation; extended MMFF94s optimization to maxIters=10000",
+      "repair_attempts": null
+    }
+  ],
+  "widest_required_cube": [
+    {
+      "chembl_id": "CHEMBL4292272",
+      "source_row_number": 2889901,
+      "model_smiles": "COc1cc(C(=O)NC(=[Se])Nc2ccc([Se][Se]c3ccc(NC(=[Se])NC(=O)c4cc(OC)c(OC)c(OC)c4)cc3)cc2)cc(OC)c1OC",
+      "heavy_atoms": 50,
+      "rotatable_bonds": 17,
+      "status": "ok",
+      "error": "",
+      "force_field": "none",
+      "conformers": 3.0,
+      "seed": 969023763.0,
+      "random_coordinate_retry": false,
+      "converged_conformers": 0.0,
+      "max_heavy_atom_length_A": 28.8214631751,
+      "min_heavy_atom_length_A": 26.3207622739,
+      "max_vdw_diameter_A": 32.2214631751,
+      "min_sampled_cube_edge_A": 20.8953013499,
+      "best_extent_x_A": 19.7819222427,
+      "best_extent_y_A": 20.8953013499,
+      "best_extent_z_A": 19.2081935098,
+      "any_sampled_conformer_fits_22A": true,
+      "all_sampled_conformers_fit_22A": true,
+      "length_over_22A": true,
+      "all_sampled_diameters_over_cube_diagonal": false,
+      "seconds": 0.2412942,
+      "oriented_structure_file": "large_structures/388cf809356b4a6b.mol",
+      "measurement_source": "initial_ETKDG_MMFF_500",
+      "geometry_quality": "force_field_unavailable",
+      "geometry_repair": null,
+      "repair_attempts": null
+    }
+  ],
+  "geometry_failure_IDs": [
+    "CHEMBL4471304",
+    "CHEMBL6068559",
+    "CHEMBL1741786"
+  ],
+  "docked_candidates": 0,
+  "definition": "Maximum heavy-atom center-to-center distance over up to three unconstrained conformers; not a global maximum over all conformations.",
+  "fit_method": "Rotate each sampled conformer (64 fixed rotations + identity + PCA; Powell for difficult orientations), include heavy-atom van der Waals radii, require each extent <=22 A.",
+  "limitations": [
+    "Finite conformer sampling; maximum length and best cube edge are sampled estimates.",
+    "Some generated conformers have not converged or lack force-field parameters; quality flags retained per row.",
+    "Hydrogen van der Waals spheres are not included in this heavy-atom envelope.",
+    "Box fit is not pocket compatibility and does not establish adequate pose-search margin.",
+    "Geometry failures are unknown, not counted as fitting or excluded from the candidate set."
+  ],
+  "source_sha256": "bd821ce907ae326cda89c910acb6d0c94137382e28ac7c2b5b20aed62c6e4151",
+  "final_parquet_sha256": "ef9300b04b47c580d8ba11a2eddce7e0b84b2c42f58f9171f281a85fa569aeee",
+  "retry_records": [
+    {
+      "file": "candidate_sizes\\repairs\\28853cd48bdc5285.json",
+      "sha256": "2eb97c88d2c5b32917cd5dd168f1342b99a41ad05d3315a60560406645da5a4d",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\repairs\\7a90e23e076a4d3a.json",
+      "sha256": "d4f297bc5f4f7926c0761ecc40e23d6ca6779ec4546a28a9568cc5ec8d788b2b",
+      "status": "failed"
+    },
+    {
+      "file": "candidate_sizes\\repairs\\aa6dd6d3aa06849f.json",
+      "sha256": "b04ba4589dabac48dcfc3635e295278cfc3674acd80cd675e51cb3c76d8d66fd",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\repairs\\cc0e2fb7bdfaaaa8.json",
+      "sha256": "8169a1a260a35e74ae4b9d043ebfc8a63b86cb570d7b8ab96216d99ae5b78790",
+      "status": "failed"
+    },
+    {
+      "file": "candidate_sizes\\repairs\\d935969f79edbd85.json",
+      "sha256": "d35c807fac2f0133e1f21796924e79de4fcd7d688a7435b3fb86007b14ce2446",
+      "status": "failed"
+    },
+    {
+      "file": "candidate_sizes\\repairs\\ed63e33ec8204cdc.json",
+      "sha256": "47570b181f947a66471157c6472f5a8e091a33bb7747a0c29138fd78bac59626",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\038f940b6f72b88f.json",
+      "sha256": "1781b25e45920a17cc8c93a7ab4b42b150a1724481d92a48c5bf077b6210824b",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\09bfb4228a294067.json",
+      "sha256": "352d50835d1d615845f7c03d09b0c64d33b83629ba76f8acdd95948dc13914c2",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\0cb06a27344a26a6.json",
+      "sha256": "da169d5af38a6273f05e9e794faa8ed58ac21d8ce5bb5e958312bdde83ec86ab",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\0dd97440a940ad51.json",
+      "sha256": "3504691031562400d7035bce15c0a82e6a5f75b879396a9c616ebe12227ea32c",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\0e5da2f265723784.json",
+      "sha256": "fb6c78949ff83138082b4ea30240ff129985a5f44dca4e26d20ea30ba6f4e0c5",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\12eebe13bf5a7caa.json",
+      "sha256": "40bb76945da974aeca08ee00edcac84a4ff63e2bebcf98eaf5356f012bc12684",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\15b12fd248acc143.json",
+      "sha256": "48d41846b02cfaad80e3e98d273c126e64bfeb10993c37056acc3204021d889c",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\1a8667fc07f8f583.json",
+      "sha256": "bd2a4a80ccf05fecf082fd979f88d0c60fc901c5d36e09bb8ec5588f29072664",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\21ac37ce2b5ed805.json",
+      "sha256": "0ca92992e6e3183526951d4673174ba028f33adf04914373eed8256b575ae1da",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\349a8a6948330453.json",
+      "sha256": "614cd2ed8c27b82d0bedb94a85cef6a329faebc1094f27ada75420da7d7726db",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\3766e5694ee0ae9a.json",
+      "sha256": "09b51a289b6c1cb78cd2c5dc49c93a8c8abd731fb199d24a3b92ccc6ca95a4d6",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\40a6d8b67e694705.json",
+      "sha256": "84cb2c238a0dd4eb68fe56400908d63c789462b5de4fb52747679a4af2870042",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\4a6f0afa522b9f2a.json",
+      "sha256": "481b44658f6f0c32e31568a6c0429df1be7421b6b490dc3aedfa731291718a08",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\4b44962ff37914d9.json",
+      "sha256": "fa97d7f80336e68a771c3f3fb5ab6fa79653141d716b8e98ade43be59b0e7cc2",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\4e905dfb508ffb09.json",
+      "sha256": "dd1a18594b60fef73a9ff9cd1ab3f6fc40c4bce4a68aae27e561d628abc04bd5",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\5f27c2c14834ff9b.json",
+      "sha256": "120d0921c4c99dd4d49db5f31c2fe0ef8da311647c727a5edcac57979148aef7",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\6282e6e03c775f18.json",
+      "sha256": "9310a26c546e2b30fd508d3126172b3f45dff8779c1da22cc57999dcd83f70fe",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\63290ff2f2e37b06.json",
+      "sha256": "d70b8f693654d456c489576c993809d95d0feef705dba3b9460315684d22fe09",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\64ad3a9cbf934f4a.json",
+      "sha256": "f91919510afd3e0c6065d96dd773b5d015615386b04cde94ae0f0cd19562f9ef",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\654d988b333d42a6.json",
+      "sha256": "ac882bea0303eac155451b64df58900fcf3d3ed443c9536bb2a33a76819ba782",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\6d1923d37586f04d.json",
+      "sha256": "7cb312d3a4a32a1a717dbf1be536ed1b1f2b3ef7a18e8d26227b9e527031b216",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\6ea5ad6868c0fd08.json",
+      "sha256": "35ea7e0459f4cc2992073a441bf8ee8ffbe53c93909798329b146d776c33f2e3",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\82a94c175633bcb0.json",
+      "sha256": "61f0648fa1ab3aea749b53f2b7453123be366e823062af29e3e06a74fd21ec1b",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\85f0a2b6b1d0a8f0.json",
+      "sha256": "94357cd30ae34cedacd5c7c08694b52d1923b031a4071209e14322fcd90f07cc",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\95fbbfeafa0389dc.json",
+      "sha256": "abdcf282a3103f2dfba444d817ff7df7b30d4f7770d9a33ededd2f1b597e7f1c",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\98303ff458c9d5d0.json",
+      "sha256": "a7b73927bff336af4f53b0a94da3e421d1a464df9f62c32e5c81078fef4693f9",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\99a9c7885d39b2ee.json",
+      "sha256": "759205186cbc0648b9a9008f56e449b2345ed68c9db76cab50b2668146a27779",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\a1caba49899ea812.json",
+      "sha256": "649bce72fb629f21d3159b9a0c82992b18309a2bc0cb4080d550d51106568f55",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\b56802113a8417a4.json",
+      "sha256": "978c0474e34af40ef71b924dcfff84c6ac8d69901217f5df53abb4c7a6ee9e47",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\b71295d38acd1ad2.json",
+      "sha256": "238d1a36d0430e20ad9bb3f6f80311045f475d7e01570ea2f086597a282f2d22",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\b9db221640ec872a.json",
+      "sha256": "607801c28031b955b723bb0a3fba5463364020fb9a0089f25d6208ba096766a7",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\bc4f2bcea0cd1940.json",
+      "sha256": "d2a90ee7e9e2abf1c82410f6175064a9eced5cd78f1dc9a8128f389f717c3733",
+      "status": "ok"
+    },
+    {
+      "file": "candidate_sizes\\convergence_refinements\\cb77a74a31afe6db.json",
+      "sha256": "2afe42c3427b03816919d0ef451f5eef8c21892d0ddd55481f3a53970c636377",
+      "status": "ok"
+    }
+  ]
+}

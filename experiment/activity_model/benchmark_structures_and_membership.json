@@ -1,0 +1,50 @@
+[
+  {
+    "name": "deucravacitinib",
+    "smiles": "[2H]C([2H])([2H])NC(=O)c1nnc(NC(=O)C2CC2)cc1Nc1cccc(-c2ncn(C)n2)c1OC",
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/134821691",
+    "verification_url": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/N0A21N6RAU",
+    "scaffold": "O=C(Nc1cc(Nc2cccc(-c3nc[nH]n3)c2)cnn1)C1CC1",
+    "InChIKey": "BZZKEPGENYLQSC-FIBGUPNXSA-N",
+    "present_in_download": true,
+    "exact_download_rows": 1,
+    "download_domains": [
+      "unknown"
+    ],
+    "exact_monomer_ids": [
+      "50507816"
+    ],
+    "isotope_stereo_agnostic_download_rows": 1,
+    "isotope_stereo_agnostic_monomer_ids": [
+      "50507816"
+    ],
+    "present_in_aggregated_JH2": false,
+    "included_in_training": false,
+    "included_in_validation": false,
+    "exact_dataset_split": [],
+    "benchmark_scaffold_molecules_held_out": 0,
+    "full_InChIKey_match_rows": 1,
+    "InChIKey_connectivity_block_match_rows": 1
+  },
+  {
+    "name": "TAK-279",
+    "smiles": "CNc1cc(Nc2cccn(-c3ccccn3)c2=O)nc2c(C(=O)N[C@@H]3CC[C@H]3OC)cnn12",
+    "source_url": "https://www.rcsb.org/ligand/ZSB",
+    "structure_file": "../receptor/8S9A_ZSB_A901.sdf",
+    "scaffold": "O=C(NC1CCC1)c1cnn2ccc(Nc3cccn(-c4ccccn4)c3=O)nc12",
+    "InChIKey": "BWINBHTTZLVXGT-NVXWUHKLSA-N",
+    "present_in_download": false,
+    "exact_download_rows": 0,
+    "download_domains": [],
+    "exact_monomer_ids": [],
+    "isotope_stereo_agnostic_download_rows": 0,
+    "isotope_stereo_agnostic_monomer_ids": [],
+    "present_in_aggregated_JH2": false,
+    "included_in_training": false,
+    "included_in_validation": false,
+    "exact_dataset_split": [],
+    "benchmark_scaffold_molecules_held_out": 0,
+    "full_InChIKey_match_rows": 0,
+    "InChIKey_connectivity_block_match_rows": 0
+  }
+]

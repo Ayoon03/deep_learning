@@ -1,0 +1,12 @@
+{
+  "default": "production/jh2_mixed_classifier_MLP.pt",
+  "companion": "production/jh2_wt_classifier_MLP.pt",
+  "basis": "Algorithm chosen using development validation AUC. Mixed model retained as default; WT superiority not established by paired small-test comparison.",
+  "primary_use": "Exploratory ranking with similarity and WT sensitivity scores; not a calibrated probability or established selectivity predictor",
+  "WT_MLP_minus_mixed_MLP_AUC_CI": {
+    "replicates": 500,
+    "lower": -0.00024328240938173426,
+    "upper": 0.06253883506726801
+  },
+  "JH1_limit": "295 molecules; heldout MLP R2 near zero, so JH2-JH1 predicted differences are exploratory only"
+}

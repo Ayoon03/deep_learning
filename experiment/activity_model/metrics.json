@@ -1,0 +1,1486 @@
+{
+  "schema_version": 2,
+  "updated_utc": "2026-11-30T08:17:35.640510+00:00",
+  "target": "human TYK2 UniProt P29597",
+  "historical_original_report": {
+    "source": "BindingDB P29597 linked TSV snapshots + 202611 assay descriptions",
+    "created_utc": "2026-11-30T07:39:16.762017+00:00",
+    "target": "human TYK2 (UniProt P29597)",
+    "outcome": "median pAffinity = 9-log10(value_nM)",
+    "counts": {
+      "JH2": {
+        "raw_activity_rows": 688,
+        "exact_activity_rows": 448,
+        "eligible_measurement_rows": 448,
+        "unique_molecules": 447,
+        "explicit_mutant_measurement_rows": 150,
+        "wild_type_or_unspecified_unique_molecules": 297
+      },
+      "JH1": {
+        "raw_activity_rows": 414,
+        "exact_activity_rows": 309,
+        "eligible_measurement_rows": 307,
+        "unique_molecules": 295,
+        "explicit_mutant_measurement_rows": 0,
+        "wild_type_or_unspecified_unique_molecules": 295
+      },
+      "unknown": {
+        "raw_activity_rows": 3345,
+        "exact_activity_rows": 2902,
+        "eligible_measurement_rows": 2478,
+        "unique_molecules": 1606,
+        "explicit_mutant_measurement_rows": 210,
+        "wild_type_or_unspecified_unique_molecules": 1408
+      }
+    },
+    "split": {
+      "method": "Bemis-Murcko; largest groups first; deterministic hashed tie-breaking; benchmark scaffolds forced to test",
+      "seed": 20261130,
+      "intended_fractions": [
+        0.7,
+        0.15,
+        0.15
+      ],
+      "n_molecules": {
+        "train": 312,
+        "validation": 67,
+        "test": 68
+      },
+      "n_scaffolds": {
+        "train": 33,
+        "validation": 27,
+        "test": 65
+      },
+      "scaffold_overlap_between_splits": 0
+    },
+    "domains": {
+      "JH2": {
+        "models": {
+          "gradient_boosting": {
+            "train": {
+              "n": 312,
+              "MAE": 0.27731155822183684,
+              "R2": 0.9392307280906773,
+              "Spearman": 0.8989486323024026
+            },
+            "validation": {
+              "n": 67,
+              "MAE": 0.5418083682336018,
+              "R2": 0.2318874327212832,
+              "Spearman": 0.5109667368352898
+            },
+            "test": {
+              "n": 68,
+              "MAE": 0.7212502819136327,
+              "R2": 0.33406473639739986,
+              "Spearman": 0.6218621108778475
+            },
+            "test_subgroups": {
+              "WT_or_unspecified": {
+                "n": 23,
+                "MAE": 1.144877484435763,
+                "R2": 0.32172547691108333,
+                "Spearman": 0.7358668201572366
+              },
+              "explicit_mutant_included": {
+                "n": 45,
+                "MAE": 0.5047296816037913,
+                "R2": -0.5453059759071286,
+                "Spearman": 0.45668830724865944
+              }
+            }
+          },
+          "MLP_GPU": {
+            "train": {
+              "n": 312,
+              "MAE": 0.18132629990577698,
+              "R2": 0.9713754653930664,
+              "Spearman": 0.9497427488365882
+            },
+            "validation": {
+              "n": 67,
+              "MAE": 0.43100762367248535,
+              "R2": 0.4502658247947693,
+              "Spearman": 0.5136558568897454
+            },
+            "test": {
+              "n": 68,
+              "MAE": 0.6101900935173035,
+              "R2": 0.4647839069366455,
+              "Spearman": 0.5258632358157093
+            },
+            "test_subgroups": {
+              "WT_or_unspecified": {
+                "n": 23,
+                "MAE": 0.825542857088418,
+                "R2": 0.46700452135686277,
+                "Spearman": 0.6793770438815793
+              },
+              "explicit_mutant_included": {
+                "n": 45,
+                "MAE": 0.500121026588758,
+                "R2": -0.3060289052254208,
+                "Spearman": 0.29777482456345283
+              }
+            }
+          }
+        }
+      },
+      "JH1": {
+        "status": "skipped",
+        "unique_molecules": 295,
+        "reason": "fewer than 300 unique eligible molecules"
+      }
+    },
+    "limitations": [
+      "Partial pre-generated BindingDB snapshot, not all current database records",
+      "JH2 includes 150 explicitly annotated V731I mutant measurements; WT/unspecified-only unique count is 297",
+      "Assay endpoints/constructs differ; pAffinity is a pooled surrogate, not a direct clinical potency estimate",
+      "One scaffold holdout; no guarantee of successful prediction for new chemotypes"
+    ],
+    "median_train_baseline": {
+      "n": 68,
+      "MAE": 0.7775511741638184,
+      "R2": -0.11917304992675781,
+      "Spearman": null
+    },
+    "benchmarks": [
+      {
+        "name": "deucravacitinib",
+        "model": "gradient_boosting",
+        "predicted_pAffinity": 8.921589666753524,
+        "percentile_reference": "held-out JH2 test predictions from same model",
+        "reference_n": 68,
+        "top_percent": 41.1764705882353,
+        "fraction_strictly_above_percent": 41.1764705882353,
+        "rank_if_appended": 29,
+        "max_train_Morgan_Tanimoto": 0.5301204819277109,
+        "present_in_download": true,
+        "present_in_aggregated_JH2": false,
+        "included_in_training": false
+      },
+      {
+        "name": "TAK-279",
+        "model": "gradient_boosting",
+        "predicted_pAffinity": 8.031588734006847,
+        "percentile_reference": "held-out JH2 test predictions from same model",
+        "reference_n": 68,
+        "top_percent": 69.11764705882354,
+        "fraction_strictly_above_percent": 69.11764705882354,
+        "rank_if_appended": 48,
+        "max_train_Morgan_Tanimoto": 0.2653061224489796,
+        "present_in_download": false,
+        "present_in_aggregated_JH2": false,
+        "included_in_training": false
+      },
+      {
+        "name": "deucravacitinib",
+        "model": "MLP_GPU",
+        "predicted_pAffinity": 8.948572158813477,
+        "percentile_reference": "held-out JH2 test predictions from same model",
+        "reference_n": 68,
+        "top_percent": 32.35294117647059,
+        "fraction_strictly_above_percent": 32.35294117647059,
+        "rank_if_appended": 23,
+        "max_train_Morgan_Tanimoto": 0.5301204819277109,
+        "present_in_download": true,
+        "present_in_aggregated_JH2": false,
+        "included_in_training": false
+      },
+      {
+        "name": "TAK-279",
+        "model": "MLP_GPU",
+        "predicted_pAffinity": 8.10014533996582,
+        "percentile_reference": "held-out JH2 test predictions from same model",
+        "reference_n": 68,
+        "top_percent": 82.3529411764706,
+        "fraction_strictly_above_percent": 82.3529411764706,
+        "rank_if_appended": 57,
+        "max_train_Morgan_Tanimoto": 0.2653061224489796,
+        "present_in_download": false,
+        "present_in_aggregated_JH2": false,
+        "included_in_training": false
+      }
+    ],
+    "GPU": "NVIDIA GeForce RTX 4060",
+    "input_sha256": {
+      "bindingdb_P29597.tsv": "1a54e194cd8a7916eaffb74116b1d12b089dcb8ab6689a39dd70227cf403f257",
+      "molecule_medians.csv": "11766325b1de0f32c2555745f77b79521d50d97aca333c4b47539ae753a2e950",
+      "jh2_scaffold_split.csv": "d2a6a062ed32cb0f8ae28156a11bc4a838b2f48c01bce29571288fbc4314d8a9"
+    }
+  },
+  "original_active_only_ranking_status": "Retained; ranks within active-only test set do not measure active-vs-background screening discrimination",
+  "sampling": {
+    "created_utc": "2026-11-30T08:05:20.374549+00:00",
+    "source_file": "C:\\Users\\DS\\deep-learning\\기말 과제\\chembl_37_id_smiles.txt",
+    "source_sha256": "dac8af44afb68c7fa7e84c055a6ffd485004850866023d31e81c26ef259420a7",
+    "source_rows": 2897819,
+    "seed": 20261130,
+    "algorithm": "uniform unique row indices in random order; reject invalid/known/duplicate connectivity; no property matching",
+    "source_download_note": "Existing project ChEMBL 37 chemreps-derived TSV; not redownloaded",
+    "evaluation_background_n": 5000,
+    "classifier_background_n": 4500,
+    "pool_identity_overlap": 0,
+    "known_identity_exclusions": "All available BindingDB TYK2 molecules plus both benchmark drugs; stereo/isotope-free canonical connectivity",
+    "rejections": {
+      "known_TYK2_or_benchmark_identity": 10,
+      "duplicate_connectivity": 3
+    },
+    "dataset_counts": {
+      "jh2_mixed_classifier": {
+        "test": 743,
+        "train": 3462,
+        "validation": 742,
+        "positives": {
+          "test": 68,
+          "train": 312,
+          "validation": 67
+        }
+      },
+      "jh2_wt_classifier": {
+        "test": 698,
+        "train": 3390,
+        "validation": 709,
+        "positives": {
+          "test": 23,
+          "train": 240,
+          "validation": 34
+        }
+      },
+      "jh1_regression": {
+        "test": 45,
+        "train": 206,
+        "validation": 44
+      },
+      "jh2_wt_regression": {
+        "test": 23,
+        "train": 240,
+        "validation": 34,
+        "positives": {
+          "test": 23,
+          "train": 240,
+          "validation": 34
+        }
+      }
+    },
+    "positive_pAffinity_below_6": 39,
+    "WT_definition": "Exclude all explicit V731I measurements; remaining 297 are WT or no variant stated, not all experimentally verified WT",
+    "limitations": [
+      "Random background is not experimentally confirmed inactive",
+      "BindingDB positive group includes weak measured binders without potency threshold"
+    ]
+  },
+  "new_models": {
+    "jh1_regression": {
+      "task": "regression",
+      "n": 295,
+      "split_counts": {
+        "train": 206,
+        "validation": 44,
+        "test": 45
+      },
+      "scaffold_overlap": 0,
+      "limitations": [
+        "Only 295 molecules; single scaffold holdout, limited statistical precision; prior 300-molecule threshold explicitly waived by user"
+      ],
+      "models": {
+        "boosting": {
+          "train": {
+            "n": 206,
+            "MAE": 0.21890464893884568,
+            "R2": 0.7943079043607193,
+            "Spearman": 0.8165290409730875
+          },
+          "validation": {
+            "n": 44,
+            "MAE": 0.3786028991645612,
+            "R2": 0.38833031692774733,
+            "Spearman": 0.6943941420100503
+          },
+          "test": {
+            "n": 45,
+            "MAE": 0.636510053297575,
+            "R2": -0.3667886465805885,
+            "Spearman": 0.3280549324557264
+          }
+        },
+        "MLP": {
+          "train": {
+            "n": 206,
+            "MAE": 0.06780590793068482,
+            "R2": 0.9650513920598875,
+            "Spearman": 0.8961240822802183
+          },
+          "validation": {
+            "n": 44,
+            "MAE": 0.35966489083365827,
+            "R2": 0.30313975716133024,
+            "Spearman": 0.5637243177369989
+          },
+          "test": {
+            "n": 45,
+            "MAE": 0.5319347618951777,
+            "R2": 0.04608467933052507,
+            "Spearman": 0.4730477012702141
+          }
+        }
+      },
+      "selected_model_on_validation": "MLP"
+    },
+    "jh2_wt_regression": {
+      "task": "regression",
+      "n": 297,
+      "split_counts": {
+        "train": 240,
+        "validation": 34,
+        "test": 23
+      },
+      "scaffold_overlap": 0,
+      "limitations": [
+        "WT or mutation-unspecified records after removing explicit V731I; common test has only 23 positives"
+      ],
+      "models": {
+        "boosting": {
+          "train": {
+            "n": 240,
+            "MAE": 0.25831925070163814,
+            "R2": 0.952771052297725,
+            "Spearman": 0.9224432485011664
+          },
+          "validation": {
+            "n": 34,
+            "MAE": 0.6733769722937317,
+            "R2": -0.2598759210419255,
+            "Spearman": 0.5049658407995783
+          },
+          "test": {
+            "n": 23,
+            "MAE": 1.2293635184281047,
+            "R2": 0.19058659730469119,
+            "Spearman": 0.637884553342822
+          }
+        },
+        "MLP": {
+          "train": {
+            "n": 240,
+            "MAE": 0.22765939164931434,
+            "R2": 0.9681161415617917,
+            "Spearman": 0.9626995688828294
+          },
+          "validation": {
+            "n": 34,
+            "MAE": 0.4278738674151315,
+            "R2": 0.4594995191869148,
+            "Spearman": 0.5481630435404725
+          },
+          "test": {
+            "n": 23,
+            "MAE": 0.8414989339168185,
+            "R2": 0.4380099793888875,
+            "Spearman": 0.6668793057674958
+          }
+        }
+      },
+      "selected_model_on_validation": "MLP"
+    },
+    "jh2_mixed_classifier": {
+      "task": "classification",
+      "n": 4947,
+      "split_counts": {
+        "train": 3462,
+        "validation": 742,
+        "test": 743
+      },
+      "scaffold_overlap": 0,
+      "limitations": [
+        "Random ChEMBL negatives are assumptions; scores are not calibrated activity probabilities"
+      ],
+      "models": {
+        "boosting": {
+          "train": {
+            "n": 3462,
+            "positives": 312,
+            "assumed_negatives": 3150,
+            "ROC_AUC": 0.9999999999999999,
+            "average_precision": 0.9999999999999999,
+            "EF_1pct": {
+              "value": 11.096153846153845,
+              "selected_n": 35,
+              "expected_positive_hits": 35.0,
+              "recall": 0.11217948717948718,
+              "cutoff_score": 0.9979675544556084,
+              "tied_at_cutoff": 107,
+              "tie_policy": "uniform expected hits"
+            },
+            "EF_5pct": {
+              "value": 11.096153846153845,
+              "selected_n": 174,
+              "expected_positive_hits": 174.0,
+              "recall": 0.5576923076923077,
+              "cutoff_score": 0.9974666009175963,
+              "tied_at_cutoff": 9,
+              "tie_policy": "uniform expected hits"
+            }
+          },
+          "validation": {
+            "n": 742,
+            "positives": 67,
+            "assumed_negatives": 675,
+            "ROC_AUC": 0.9997346600331675,
+            "average_precision": 0.9971810955164301,
+            "EF_1pct": {
+              "value": 11.074626865671641,
+              "selected_n": 8,
+              "expected_positive_hits": 8.0,
+              "recall": 0.11940298507462686,
+              "cutoff_score": 0.9979675544556084,
+              "tied_at_cutoff": 16,
+              "tie_policy": "uniform expected hits"
+            },
+            "EF_5pct": {
+              "value": 11.074626865671641,
+              "selected_n": 38,
+              "expected_positive_hits": 38.0,
+              "recall": 0.5671641791044776,
+              "cutoff_score": 0.9964707192038749,
+              "tied_at_cutoff": 3,
+              "tie_policy": "uniform expected hits"
+            }
+          },
+          "test": {
+            "n": 743,
+            "positives": 68,
+            "assumed_negatives": 675,
+            "ROC_AUC": 0.9740305010893247,
+            "average_precision": 0.8855421286506631,
+            "EF_1pct": {
+              "value": 9.712418300653594,
+              "selected_n": 8,
+              "expected_positive_hits": 7.111111111111111,
+              "recall": 0.1045751633986928,
+              "cutoff_score": 0.9979675544556084,
+              "tied_at_cutoff": 9,
+              "tie_policy": "uniform expected hits"
+            },
+            "EF_5pct": {
+              "value": 10.638931888544892,
+              "selected_n": 38,
+              "expected_positive_hits": 37.0,
+              "recall": 0.5441176470588235,
+              "cutoff_score": 0.9898393583330288,
+              "tied_at_cutoff": 2,
+              "tie_policy": "uniform expected hits"
+            }
+          }
+        },
+        "MLP": {
+          "train": {
+            "n": 3462,
+            "positives": 312,
+            "assumed_negatives": 3150,
+            "ROC_AUC": 0.9996581196581197,
+            "average_precision": 0.9943520388261488,
+            "EF_1pct": {
+              "value": 11.096153846153845,
+              "selected_n": 35,
+              "expected_positive_hits": 35.0,
+              "recall": 0.11217948717948718,
+              "cutoff_score": 0.9996378421783447,
+              "tied_at_cutoff": 1,
+              "tie_policy": "uniform expected hits"
+            },
+            "EF_5pct": {
+              "value": 11.032382847038019,
+              "selected_n": 174,
+              "expected_positive_hits": 173.0,
+              "recall": 0.5544871794871795,
+              "cutoff_score": 0.9985784292221069,
+              "tied_at_cutoff": 1,
+              "tie_policy": "uniform expected hits"
+            }
+          },
+          "validation": {
+            "n": 742,
+            "positives": 67,
+            "assumed_negatives": 675,
+            "ROC_AUC": 0.9998009950248756,
+            "average_precision": 0.9978976933814315,
+            "EF_1pct": {
+              "value": 11.074626865671641,
+              "selected_n": 8,
+              "expected_positive_hits": 8.0,
+              "recall": 0.11940298507462686,
+              "cutoff_score": 0.9993820190429688,
+              "tied_at_cutoff": 1,
+              "tie_policy": "uniform expected hits"
+            },
+            "EF_5pct": {
+              "value": 11.074626865671641,
+              "selected_n": 38,
+              "expected_positive_hits": 38.0,
+              "recall": 0.5671641791044776,
+              "cutoff_score": 0.9971081614494324,
+              "tied_at_cutoff": 1,
+              "tie_policy": "uniform expected hits"
+            }
+          },
+          "test": {
+            "n": 743,
+            "positives": 68,
+            "assumed_negatives": 675,
+            "ROC_AUC": 0.985686274509804,
+            "average_precision": 0.9542893355114949,
+            "EF_1pct": {
+              "value": 10.926470588235295,
+              "selected_n": 8,
+              "expected_positive_hits": 8.0,
+              "recall": 0.11764705882352941,
+              "cutoff_score": 0.9990835189819336,
+              "tied_at_cutoff": 1,
+              "tie_policy": "uniform expected hits"
+            },
+            "EF_5pct": {
+              "value": 10.638931888544892,
+              "selected_n": 38,
+              "expected_positive_hits": 37.0,
+              "recall": 0.5441176470588235,
+              "cutoff_score": 0.9936742782592773,
+              "tied_at_cutoff": 1,
+              "tie_policy": "uniform expected hits"
+            }
+          }
+        }
+      },
+      "selected_model_on_validation": "MLP"
+    },
+    "jh2_wt_classifier": {
+      "task": "classification",
+      "n": 4797,
+      "split_counts": {
+        "train": 3390,
+        "validation": 709,
+        "test": 698
+      },
+      "scaffold_overlap": 0,
+      "limitations": [
+        "Random ChEMBL negatives are assumptions; scores are not calibrated activity probabilities",
+        "WT or mutation-unspecified records after removing explicit V731I; common test has only 23 positives"
+      ],
+      "models": {
+        "boosting": {
+          "train": {
+            "n": 3390,
+            "positives": 240,
+            "assumed_negatives": 3150,
+            "ROC_AUC": 1.0,
+            "average_precision": 1.0,
+            "EF_1pct": {
+              "value": 14.125,
+              "selected_n": 34,
+              "expected_positive_hits": 34.0,
+              "recall": 0.14166666666666666,
+              "cutoff_score": 0.9999047440527461,
+              "tied_at_cutoff": 83,
+              "tie_policy": "uniform expected hits"
+            },
+            "EF_5pct": {
+              "value": 14.125,
+              "selected_n": 170,
+              "expected_positive_hits": 170.0,
+              "recall": 0.7083333333333334,
+              "cutoff_score": 0.9998139031005169,
+              "tied_at_cutoff": 4,
+              "tie_policy": "uniform expected hits"
+            }
+          },
+          "validation": {
+            "n": 709,
+            "positives": 34,
+            "assumed_negatives": 675,
+            "ROC_AUC": 0.9986928104575163,
+            "average_precision": 0.9760450195318844,
+            "EF_1pct": {
+              "value": 20.852941176470587,
+              "selected_n": 8,
+              "expected_positive_hits": 8.0,
+              "recall": 0.23529411764705882,
+              "cutoff_score": 0.9998533050185023,
+              "tied_at_cutoff": 3,
+              "tie_policy": "uniform expected hits"
+            },
+            "EF_5pct": {
+              "value": 18.5359477124183,
+              "selected_n": 36,
+              "expected_positive_hits": 32.0,
+              "recall": 0.9411764705882353,
+              "cutoff_score": 0.00398874376132081,
+              "tied_at_cutoff": 2,
+              "tie_policy": "uniform expected hits"
+            }
+          },
+          "test": {
+            "n": 698,
+            "positives": 23,
+            "assumed_negatives": 675,
+            "ROC_AUC": 0.9829951690821256,
+            "average_precision": 0.7108295535569998,
+            "EF_1pct": {
+              "value": 26.012422360248447,
+              "selected_n": 7,
+              "expected_positive_hits": 6.0,
+              "recall": 0.2608695652173913,
+              "cutoff_score": 0.9349547062593082,
+              "tied_at_cutoff": 1,
+              "tie_policy": "uniform expected hits"
+            },
+            "EF_5pct": {
+              "value": 15.607453416149069,
+              "selected_n": 35,
+              "expected_positive_hits": 18.0,
+              "recall": 0.782608695652174,
+              "cutoff_score": 0.0011448726204772994,
+              "tied_at_cutoff": 1,
+              "tie_policy": "uniform expected hits"
+            }
+          }
+        },
+        "MLP": {
+          "train": {
+            "n": 3390,
+            "positives": 240,
+            "assumed_negatives": 3150,
+            "ROC_AUC": 0.9996084656084656,
+            "average_precision": 0.9778242622778227,
+            "EF_1pct": {
+              "value": 13.709558823529411,
+              "selected_n": 34,
+              "expected_positive_hits": 33.0,
+              "recall": 0.1375,
+              "cutoff_score": 0.9990183115005493,
+              "tied_at_cutoff": 1,
+              "tie_policy": "uniform expected hits"
+            },
+            "EF_5pct": {
+              "value": 14.041911764705883,
+              "selected_n": 170,
+              "expected_positive_hits": 169.0,
+              "recall": 0.7041666666666667,
+              "cutoff_score": 0.9942832589149475,
+              "tied_at_cutoff": 1,
+              "tie_policy": "uniform expected hits"
+            }
+          },
+          "validation": {
+            "n": 709,
+            "positives": 34,
+            "assumed_negatives": 675,
+            "ROC_AUC": 0.9997385620915032,
+            "average_precision": 0.994555069957947,
+            "EF_1pct": {
+              "value": 20.852941176470587,
+              "selected_n": 8,
+              "expected_positive_hits": 8.0,
+              "recall": 0.23529411764705882,
+              "cutoff_score": 0.997067391872406,
+              "tied_at_cutoff": 1,
+              "tie_policy": "uniform expected hits"
+            },
+            "EF_5pct": {
+              "value": 19.694444444444443,
+              "selected_n": 36,
+              "expected_positive_hits": 34.0,
+              "recall": 1.0,
+              "cutoff_score": 0.14450642466545105,
+              "tied_at_cutoff": 1,
+              "tie_policy": "uniform expected hits"
+            }
+          },
+          "test": {
+            "n": 698,
+            "positives": 23,
+            "assumed_negatives": 675,
+            "ROC_AUC": 0.9784219001610306,
+            "average_precision": 0.7812294968441676,
+            "EF_1pct": {
+              "value": 26.012422360248447,
+              "selected_n": 7,
+              "expected_positive_hits": 6.0,
+              "recall": 0.2608695652173913,
+              "cutoff_score": 0.9071180820465088,
+              "tied_at_cutoff": 1,
+              "tie_policy": "uniform expected hits"
+            },
+            "EF_5pct": {
+              "value": 17.341614906832298,
+              "selected_n": 35,
+              "expected_positive_hits": 20.0,
+              "recall": 0.8695652173913043,
+              "cutoff_score": 0.04638921469449997,
+              "tied_at_cutoff": 1,
+              "tie_policy": "uniform expected hits"
+            }
+          }
+        }
+      },
+      "selected_model_on_validation": "MLP"
+    }
+  },
+  "screening_validation": {
+    "original_models": {
+      "boosting": {
+        "requested_447_plus_5000_including_training_positives": {
+          "n": 5447,
+          "positives": 447,
+          "assumed_negatives": 5000,
+          "ROC_AUC": 0.8827601789709172,
+          "average_precision": 0.8203228797578923,
+          "EF_1pct": {
+            "value": 12.185682326621924,
+            "selected_n": 55,
+            "expected_positive_hits": 55.0,
+            "recall": 0.12304250559284116,
+            "cutoff_score": 9.333091184671485,
+            "tied_at_cutoff": 1,
+            "tie_policy": "uniform expected hits"
+          },
+          "EF_5pct": {
+            "value": 12.185682326621924,
+            "selected_n": 273,
+            "expected_positive_hits": 273.0,
+            "recall": 0.610738255033557,
+            "cutoff_score": 8.704403375795069,
+            "tied_at_cutoff": 1,
+            "tie_policy": "uniform expected hits"
+          }
+        },
+        "strict_test_actives_and_background": {
+          "n": 5068,
+          "positives": 68,
+          "assumed_negatives": 5000,
+          "ROC_AUC": 0.9269323529411764,
+          "average_precision": 0.7050171165079925,
+          "EF_1pct": {
+            "value": 62.838523644752016,
+            "selected_n": 51,
+            "expected_positive_hits": 43.0,
+            "recall": 0.6323529411764706,
+            "cutoff_score": 8.421839801708652,
+            "tied_at_cutoff": 1,
+            "tie_policy": "uniform expected hits"
+          },
+          "EF_5pct": {
+            "value": 14.08429828624363,
+            "selected_n": 254,
+            "expected_positive_hits": 48.0,
+            "recall": 0.7058823529411765,
+            "cutoff_score": 7.627332644928078,
+            "tied_at_cutoff": 1,
+            "tie_policy": "uniform expected hits"
+          }
+        }
+      },
+      "MLP": {
+        "requested_447_plus_5000_including_training_positives": {
+          "n": 5447,
+          "positives": 447,
+          "assumed_negatives": 5000,
+          "ROC_AUC": 0.8029319910514542,
+          "average_precision": 0.545527515091005,
+          "EF_1pct": {
+            "value": 6.868293675005083,
+            "selected_n": 55,
+            "expected_positive_hits": 31.0,
+            "recall": 0.06935123042505593,
+            "cutoff_score": 9.530462265014648,
+            "tied_at_cutoff": 1,
+            "tie_policy": "uniform expected hits"
+          },
+          "EF_5pct": {
+            "value": 9.507510386705018,
+            "selected_n": 273,
+            "expected_positive_hits": 213.0,
+            "recall": 0.47651006711409394,
+            "cutoff_score": 8.90305233001709,
+            "tied_at_cutoff": 1,
+            "tie_policy": "uniform expected hits"
+          }
+        },
+        "strict_test_actives_and_background": {
+          "n": 5068,
+          "positives": 68,
+          "assumed_negatives": 5000,
+          "ROC_AUC": 0.870885294117647,
+          "average_precision": 0.18760286241375407,
+          "EF_1pct": {
+            "value": 14.61361014994233,
+            "selected_n": 51,
+            "expected_positive_hits": 10.0,
+            "recall": 0.14705882352941177,
+            "cutoff_score": 9.315629959106445,
+            "tied_at_cutoff": 1,
+            "tie_policy": "uniform expected hits"
+          },
+          "EF_5pct": {
+            "value": 14.08429828624363,
+            "selected_n": 254,
+            "expected_positive_hits": 48.0,
+            "recall": 0.7058823529411765,
+            "cutoff_score": 8.405887603759766,
+            "tied_at_cutoff": 1,
+            "tie_policy": "uniform expected hits"
+          }
+        }
+      }
+    },
+    "new_classifiers": {
+      "jh2_mixed_classifier": {
+        "boosting": {
+          "n": 4521,
+          "positives": 68,
+          "assumed_negatives": 4453,
+          "ROC_AUC": 0.9763328753913422,
+          "average_precision": 0.873053349186741,
+          "EF_1pct": {
+            "value": 66.48529411764706,
+            "selected_n": 46,
+            "expected_positive_hits": 46.0,
+            "recall": 0.6764705882352942,
+            "cutoff_score": 0.8985123376511067,
+            "tied_at_cutoff": 1,
+            "tie_policy": "uniform expected hits"
+          },
+          "EF_5pct": {
+            "value": 17.573205493651205,
+            "selected_n": 227,
+            "expected_positive_hits": 60.0,
+            "recall": 0.8823529411764706,
+            "cutoff_score": 0.0060933970635053585,
+            "tied_at_cutoff": 8,
+            "tie_policy": "uniform expected hits"
+          }
+        },
+        "MLP": {
+          "n": 4521,
+          "positives": 68,
+          "assumed_negatives": 4453,
+          "ROC_AUC": 0.9866184066260684,
+          "average_precision": 0.9450365264367365,
+          "EF_1pct": {
+            "value": 66.48529411764706,
+            "selected_n": 46,
+            "expected_positive_hits": 46.0,
+            "recall": 0.6764705882352942,
+            "cutoff_score": 0.8865821361541748,
+            "tied_at_cutoff": 1,
+            "tie_policy": "uniform expected hits"
+          },
+          "EF_5pct": {
+            "value": 19.037639284788806,
+            "selected_n": 227,
+            "expected_positive_hits": 65.0,
+            "recall": 0.9558823529411765,
+            "cutoff_score": 0.02225523442029953,
+            "tied_at_cutoff": 1,
+            "tie_policy": "uniform expected hits"
+          }
+        }
+      },
+      "jh2_wt_classifier": {
+        "boosting": {
+          "n": 4476,
+          "positives": 23,
+          "assumed_negatives": 4453,
+          "ROC_AUC": 0.9827766332418789,
+          "average_precision": 0.5123957036205902,
+          "EF_1pct": {
+            "value": 56.22028985507246,
+            "selected_n": 45,
+            "expected_positive_hits": 13.0,
+            "recall": 0.5652173913043478,
+            "cutoff_score": 0.006709579332930552,
+            "tied_at_cutoff": 1,
+            "tie_policy": "uniform expected hits"
+          },
+          "EF_5pct": {
+            "value": 17.375776397515526,
+            "selected_n": 224,
+            "expected_positive_hits": 20.0,
+            "recall": 0.8695652173913043,
+            "cutoff_score": 0.00046236323502516933,
+            "tied_at_cutoff": 1,
+            "tie_policy": "uniform expected hits"
+          }
+        },
+        "MLP": {
+          "n": 4476,
+          "positives": 23,
+          "assumed_negatives": 4453,
+          "ROC_AUC": 0.9812632421718626,
+          "average_precision": 0.7081005487243001,
+          "EF_1pct": {
+            "value": 86.49275362318839,
+            "selected_n": 45,
+            "expected_positive_hits": 20.0,
+            "recall": 0.8695652173913043,
+            "cutoff_score": 0.1064910888671875,
+            "tied_at_cutoff": 1,
+            "tie_policy": "uniform expected hits"
+          },
+          "EF_5pct": {
+            "value": 17.375776397515526,
+            "selected_n": 224,
+            "expected_positive_hits": 20.0,
+            "recall": 0.8695652173913043,
+            "cutoff_score": 0.02466597408056259,
+            "tied_at_cutoff": 1,
+            "tie_policy": "uniform expected hits"
+          }
+        }
+      }
+    },
+    "WT_common_test_comparison": {
+      "jh2_mixed_classifier_boosting": {
+        "n": 4476,
+        "positives": 23,
+        "assumed_negatives": 4453,
+        "ROC_AUC": 0.9876829494527382,
+        "average_precision": 0.7567196954844724,
+        "EF_1pct": {
+          "value": 77.84347826086956,
+          "selected_n": 45,
+          "expected_positive_hits": 18.0,
+          "recall": 0.782608695652174,
+          "cutoff_score": 0.04437972293602839,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 17.375776397515526,
+          "selected_n": 224,
+          "expected_positive_hits": 20.0,
+          "recall": 0.8695652173913043,
+          "cutoff_score": 0.00537231496591007,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "jh2_mixed_classifier_MLP": {
+        "n": 4476,
+        "positives": 23,
+        "assumed_negatives": 4453,
+        "ROC_AUC": 0.9605151387926069,
+        "average_precision": 0.7775106659311585,
+        "EF_1pct": {
+          "value": 86.49275362318839,
+          "selected_n": 45,
+          "expected_positive_hits": 20.0,
+          "recall": 0.8695652173913043,
+          "cutoff_score": 0.07673067599534988,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 17.375776397515526,
+          "selected_n": 224,
+          "expected_positive_hits": 20.0,
+          "recall": 0.8695652173913043,
+          "cutoff_score": 0.018913576379418373,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "jh2_wt_classifier_boosting": {
+        "n": 4476,
+        "positives": 23,
+        "assumed_negatives": 4453,
+        "ROC_AUC": 0.9827766332418789,
+        "average_precision": 0.5123957036205902,
+        "EF_1pct": {
+          "value": 56.22028985507246,
+          "selected_n": 45,
+          "expected_positive_hits": 13.0,
+          "recall": 0.5652173913043478,
+          "cutoff_score": 0.006709579332930552,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 17.375776397515526,
+          "selected_n": 224,
+          "expected_positive_hits": 20.0,
+          "recall": 0.8695652173913043,
+          "cutoff_score": 0.00046236323502516933,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "jh2_wt_classifier_MLP": {
+        "n": 4476,
+        "positives": 23,
+        "assumed_negatives": 4453,
+        "ROC_AUC": 0.9812632421718626,
+        "average_precision": 0.7081005487243001,
+        "EF_1pct": {
+          "value": 86.49275362318839,
+          "selected_n": 45,
+          "expected_positive_hits": 20.0,
+          "recall": 0.8695652173913043,
+          "cutoff_score": 0.1064910888671875,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 17.375776397515526,
+          "selected_n": 224,
+          "expected_positive_hits": 20.0,
+          "recall": 0.8695652173913043,
+          "cutoff_score": 0.02466597408056259,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      }
+    },
+    "limitations": [
+      "447+5000 contains training positives: diagnostic, not independent validation",
+      "Background labels are assumed, not experimentally confirmed; random library bias can inflate ROC AUC and enrichment",
+      "All 447 BindingDB molecules are labeled positive as requested, including 39 with pAffinity<6",
+      "Tanimoto uses the same Morgan representation as the learned models; not statistically independent evidence",
+      "All-447 similarity on known positives includes self; only training-reference similarity is used for validation"
+    ],
+    "similarity_baseline_strict": {
+      "n": 5068,
+      "positives": 68,
+      "assumed_negatives": 5000,
+      "ROC_AUC": 0.9936588235294117,
+      "average_precision": 0.938914025199824,
+      "EF_1pct": {
+        "value": 74.52941176470588,
+        "selected_n": 51,
+        "expected_positive_hits": 51.0,
+        "recall": 0.75,
+        "cutoff_score": 0.46464646464646464,
+        "tied_at_cutoff": 1,
+        "tie_policy": "uniform expected hits"
+      },
+      "EF_5pct": {
+        "value": 18.779064381658173,
+        "selected_n": 254,
+        "expected_positive_hits": 64.0,
+        "recall": 0.9411764705882353,
+        "cutoff_score": 0.25806451612903225,
+        "tied_at_cutoff": 5,
+        "tie_policy": "uniform expected hits"
+      }
+    },
+    "WT_common_regression_comparison": {
+      "original_jh2_boosting": {
+        "n": 23,
+        "MAE": 1.144877484435763,
+        "R2": 0.32172547691108333,
+        "Spearman": 0.7358668201572366
+      },
+      "original_jh2_MLP": {
+        "n": 23,
+        "MAE": 0.8255429607486697,
+        "R2": 0.467004489444378,
+        "Spearman": 0.6793770438815793
+      },
+      "jh2_wt_regression_boosting": {
+        "n": 23,
+        "MAE": 1.2293635184281047,
+        "R2": 0.19058659730469119,
+        "Spearman": 0.637884553342822
+      },
+      "jh2_wt_regression_MLP": {
+        "n": 23,
+        "MAE": 0.8414989339168185,
+        "R2": 0.4380099793888875,
+        "Spearman": 0.6668793057674958
+      }
+    },
+    "WT_minus_mixed_AUC_paired_scaffold_bootstrap_95CI": {
+      "boosting": {
+        "replicates": 500,
+        "lower": -0.016145133821346764,
+        "upper": 0.006726045161177027
+      },
+      "MLP": {
+        "replicates": 500,
+        "lower": -0.00024328240938173426,
+        "upper": 0.06253883506726801
+      }
+    },
+    "strict_classifier_background_n": 4453,
+    "strict_regression_background_n": 5000
+  },
+  "descriptor_only_bias_control": {
+    "purpose": "Descriptor-only negative control; not selected or used as main model",
+    "heldout_test": {
+      "n": 743,
+      "positives": 68,
+      "assumed_negatives": 675,
+      "ROC_AUC": 0.9640522875816994,
+      "average_precision": 0.6049916164095931,
+      "EF_1pct": {
+        "value": 4.0974264705882355,
+        "selected_n": 8,
+        "expected_positive_hits": 3.0,
+        "recall": 0.04411764705882353,
+        "cutoff_score": 0.9960070252418518,
+        "tied_at_cutoff": 1,
+        "tie_policy": "uniform expected hits"
+      },
+      "EF_5pct": {
+        "value": 6.900928792569659,
+        "selected_n": 38,
+        "expected_positive_hits": 24.0,
+        "recall": 0.35294117647058826,
+        "cutoff_score": 0.9418635368347168,
+        "tied_at_cutoff": 1,
+        "tie_policy": "uniform expected hits"
+      }
+    },
+    "strict_external": {
+      "n": 4521,
+      "positives": 68,
+      "assumed_negatives": 4453,
+      "ROC_AUC": 0.9616979960634602,
+      "average_precision": 0.20787040269686172,
+      "EF_1pct": {
+        "value": 14.453324808184142,
+        "selected_n": 46,
+        "expected_positive_hits": 10.0,
+        "recall": 0.14705882352941177,
+        "cutoff_score": 0.9789616465568542,
+        "tied_at_cutoff": 1,
+        "tie_policy": "uniform expected hits"
+      },
+      "EF_5pct": {
+        "value": 13.472790878465924,
+        "selected_n": 227,
+        "expected_positive_hits": 46.0,
+        "recall": 0.6764705882352942,
+        "cutoff_score": 0.8399741649627686,
+        "tied_at_cutoff": 1,
+        "tie_policy": "uniform expected hits"
+      }
+    }
+  },
+  "screening_recommendation": {
+    "default": "production/jh2_mixed_classifier_MLP.pt",
+    "companion": "production/jh2_wt_classifier_MLP.pt",
+    "basis": "Algorithm chosen using development validation AUC. Mixed model retained as default; WT superiority not established by paired small-test comparison.",
+    "primary_use": "Exploratory ranking with similarity and WT sensitivity scores; not a calibrated probability or established selectivity predictor",
+    "WT_MLP_minus_mixed_MLP_AUC_CI": {
+      "replicates": 500,
+      "lower": -0.00024328240938173426,
+      "upper": 0.06253883506726801
+    },
+    "JH1_limit": "295 molecules; heldout MLP R2 near zero, so JH2-JH1 predicted differences are exploratory only",
+    "current_user_selected_primary": "jh2_mixed_classifier_score",
+    "current_user_selected_cross_check": "jh2_wt_classifier_score",
+    "current_basis": "Explicit user instruction; historical AUC-only recommendation does not override it"
+  },
+  "production_manifest": "enhancement/production/model_manifest.json",
+  "candidate_scores": "enhancement/candidate_442_production_scores.csv",
+  "verification": {
+    "original_artifact_hashes_unchanged": true,
+    "random_background_pool_connectivity_overlap": 0,
+    "classification_scaffold_leakage": 0,
+    "strict_external_training_scaffold_overlap": 0,
+    "mixed_WT_shared_fold_assignments_equal": true,
+    "ROC_AUC_and_tied_EF_sanity_checks": true,
+    "CUDA_streaming_vs_independent_CPU_reload_max_abs_difference": {
+      "jh2_mixed_classifier": 5.21540641784668e-08,
+      "jh2_wt_classifier": 8.940696716308594e-08
+    },
+    "scored_candidates": 442,
+    "candidate_errors": 0,
+    "complete_resume_verified": true,
+    "files_sha256": {
+      "sampling_audit.json": "a086e50d3cd66b3a3e8d6c4c846bf80d17f6280f8ce9a17f6ebdd8f4f661e535",
+      "new_model_metrics.json": "cbb286cadd47d1b5238e6d38c04b172beeecfd3f08610c25a733ba0ebf754d14",
+      "screening_validation_metrics.json": "3ae928b59bcc184d8f410685bf6acc8bfb5ae515e3b9d3e747cd3a82514272b2",
+      "candidate_442_production_scores.csv": "0ab1d7f086a8ec1dc168e4ae90653c1c9d17800f9c5fea6f57c12cacd757b323"
+    }
+  },
+  "full_Ro5_screening": {
+    "rows": 2501912,
+    "missing_scores": 0,
+    "main_reference_n": 447,
+    "combined_reference_n": 2053,
+    "parquet": "full_ro5_screen/ro5_activity_scores.parquet",
+    "completion_audit": "full_ro5_screen/completion_audit.json",
+    "histogram": "full_ro5_screen/score_distributions.png",
+    "distribution_summary": "full_ro5_screen/distribution_summary.json",
+    "interpretation": "Population score distribution, not an additional activity-validation dataset"
+  },
+  "model_state_review": {
+    "report": "model_review/README.md",
+    "inventory": "model_review/model_inventory.json",
+    "validation": "model_review/validation_metrics.json",
+    "saved_predictors": 15,
+    "requested_model_categories_all_trained": true,
+    "decision": {
+      "highest_requested_mixture_model": "JH2_mixed_classifier_production_MLP",
+      "highest_requested_mixture_AUC": 0.9999950782997763,
+      "requested_mixture_warning": "Contains training positives, especially all 447 for full mixed refits; not suitable alone for model selection",
+      "highest_common_independent_model": "JH2_WT_classifier_eval_MLP",
+      "highest_common_independent_AUC": 0.9926487100566703,
+      "common_cohort": {
+        "positives": 68,
+        "background": 4453,
+        "scaffold_overlap_with_JH2_training_and_validation": 0
+      },
+      "currently_used_primary": "JH2_mixed_classifier_production_MLP",
+      "currently_used_secondary": "JH2_WT_classifier_production_MLP",
+      "current_evaluation_counterpart": "JH2_mixed_classifier_eval_MLP",
+      "independent_winner_differs_from_current_family": true,
+      "best_minus_current_AUC_bootstrap95CI": {
+        "lower": -0.001181611387176995,
+        "upper": 0.018157395933301654,
+        "replicates": 500
+      },
+      "full_screen_checkpoint_hashes_verified": true,
+      "full_screen_parquet_hash_verified": true,
+      "full_screen_rows": 2501912,
+      "no_training_or_rescoring_performed": true,
+      "current_primary_score_column": "jh2_mixed_classifier_score",
+      "recommended_score_column_by_common_independent_AUC": "jh2_wt_classifier_score",
+      "recommendation_scope": "Retrospective numerical AUC leader; not statistically established superiority. Both score columns already exist for all Ro5 rows.",
+      "current_user_selected_primary_score_column": "jh2_mixed_classifier_score",
+      "current_user_selected_cross_check_score_column": "jh2_wt_classifier_score"
+    }
+  },
+  "screening_policy": {
+    "updated_utc": "2026-11-30T08:59:55.409242+00:00",
+    "primary_model": "JH2_mixed_classifier_production_MLP",
+    "primary_score_column": "jh2_mixed_classifier_score",
+    "cross_check_model": "JH2_WT_classifier_production_MLP",
+    "cross_check_score_column": "jh2_wt_classifier_score",
+    "basis": "Explicit user instruction: keep mixed MLP primary, use WT for cross-check",
+    "selected_primary_threshold": 0.1,
+    "selected_cross_check_threshold": null,
+    "thresholds_reported": [
+      0.1,
+      0.5,
+      0.9,
+      0.99
+    ],
+    "threshold_comparison": ">=",
+    "action_for_mixed_only": "Primary-score pass with WT disagreement; flag for review, do not silently discard",
+    "action_for_WT_only": "Does not pass primary cutoff; WT alone does not override primary ranking",
+    "ranking_score_remains": "jh2_mixed_classifier_score",
+    "source_parquet": "full_ro5_screen/ro5_activity_scores.parquet",
+    "source_sha256": "b8a8c8b79d584f469e72a3df1eadeeda9cc47c7109c5e8dd1e35bff3dd8965a2",
+    "no_model_retraining": true,
+    "no_full_screen_rescoring": true,
+    "cross_check_reporting_threshold": 0.1,
+    "primary_threshold_basis": "Explicit user confirmation: mixed MLP >=0.1, 14,466 primary candidates",
+    "candidate_chemistry_filter": "candidate_analysis/preparation_audit.json",
+    "both_pass_is_independent_validation": false,
+    "additional_threshold_diversity": [
+      0.1,
+      0.05,
+      0.01
+    ]
+  },
+  "score_agreement": {
+    "report": "score_agreement/README.md",
+    "correlations": {
+      "n": 2501912,
+      "Pearson_r": 0.8827423360655,
+      "Spearman_rho": 0.9430877871330159,
+      "log10_score_Pearson_r": 0.9495787933879798,
+      "log10_rows": 2501912,
+      "zero_or_nonpositive_pairs": 0,
+      "WT_score_greater_than_mixed_n": 2479248,
+      "WT_score_equal_to_mixed_n": 0,
+      "WT_score_less_than_mixed_n": 22664,
+      "mean_mixed": 0.00409559550719017,
+      "mean_WT": 0.009412446020304822,
+      "median_mixed": 0.0005249023379292339,
+      "median_WT": 0.0015909236390143633,
+      "population": "All 2,501,912 Ro5-pass scored molecules; no subsampling",
+      "interpretation": "Shared labels, structures and Morgan features; correlation does not establish independent biological confirmation"
+    },
+    "same_threshold_summary": [
+      {
+        "mixed_threshold": 0.1,
+        "WT_threshold": 0.1,
+        "comparison": ">=",
+        "both_pass": 13940,
+        "mixed_only": 526,
+        "WT_only": 25494,
+        "exactly_one_pass": 26020,
+        "neither_pass": 2461952,
+        "mixed_pass": 14466,
+        "WT_pass": 39434,
+        "union_pass": 39960,
+        "WT_confirmed_fraction_of_mixed_pass": 0.9636388773676207,
+        "Jaccard_of_pass_sets": 0.34884884884884887,
+        "total_rows": 2501912
+      },
+      {
+        "mixed_threshold": 0.5,
+        "WT_threshold": 0.5,
+        "comparison": ">=",
+        "both_pass": 2496,
+        "mixed_only": 99,
+        "WT_only": 2921,
+        "exactly_one_pass": 3020,
+        "neither_pass": 2496396,
+        "mixed_pass": 2595,
+        "WT_pass": 5417,
+        "union_pass": 5516,
+        "WT_confirmed_fraction_of_mixed_pass": 0.9618497109826589,
+        "Jaccard_of_pass_sets": 0.45250181290790426,
+        "total_rows": 2501912
+      },
+      {
+        "mixed_threshold": 0.9,
+        "WT_threshold": 0.9,
+        "comparison": ">=",
+        "both_pass": 1236,
+        "mixed_only": 77,
+        "WT_only": 255,
+        "exactly_one_pass": 332,
+        "neither_pass": 2500344,
+        "mixed_pass": 1313,
+        "WT_pass": 1491,
+        "union_pass": 1568,
+        "WT_confirmed_fraction_of_mixed_pass": 0.9413556740289414,
+        "Jaccard_of_pass_sets": 0.7882653061224489,
+        "total_rows": 2501912
+      },
+      {
+        "mixed_threshold": 0.99,
+        "WT_threshold": 0.99,
+        "comparison": ">=",
+        "both_pass": 980,
+        "mixed_only": 173,
+        "WT_only": 25,
+        "exactly_one_pass": 198,
+        "neither_pass": 2500734,
+        "mixed_pass": 1153,
+        "WT_pass": 1005,
+        "union_pass": 1178,
+        "WT_confirmed_fraction_of_mixed_pass": 0.849956634865568,
+        "Jaccard_of_pass_sets": 0.831918505942275,
+        "total_rows": 2501912
+      }
+    ]
+  },
+  "candidate_analysis": {
+    "primary_filter": "mixed MLP >= 0.1",
+    "primary_before": 14466,
+    "primary_excluded": 144,
+    "primary_retained": 14322,
+    "threshold_diversity": [
+      {
+        "threshold": 0.1,
+        "molecules_before_exclusion": 14466,
+        "excluded_molecules": 144,
+        "molecules_after_exclusion": 14322,
+        "unique_parent_structures_after_exclusion": 14169,
+        "scaffold_types_before_exclusion": 7700,
+        "scaffold_types_after_exclusion": 7689,
+        "acyclic_molecules_after_exclusion": 1,
+        "new_scaffold_types_vs_previous_threshold": null,
+        "singleton_scaffold_types": 5547,
+        "top_20_scaffold_molecules": 773,
+        "top_20_scaffold_fraction": 0.05397290881161849,
+        "largest_scaffold_molecules": 57
+      },
+      {
+        "threshold": 0.05,
+        "molecules_before_exclusion": 27973,
+        "excluded_molecules": 267,
+        "molecules_after_exclusion": 27706,
+        "unique_parent_structures_after_exclusion": 27268,
+        "scaffold_types_before_exclusion": 14448,
+        "scaffold_types_after_exclusion": 14433,
+        "acyclic_molecules_after_exclusion": 47,
+        "new_scaffold_types_vs_previous_threshold": 6744,
+        "singleton_scaffold_types": 10381,
+        "top_20_scaffold_molecules": 1070,
+        "top_20_scaffold_fraction": 0.03861979354652422,
+        "largest_scaffold_molecules": 86
+      },
+      {
+        "threshold": 0.01,
+        "molecules_before_exclusion": 128852,
+        "excluded_molecules": 932,
+        "molecules_after_exclusion": 127920,
+        "unique_parent_structures_after_exclusion": 124496,
+        "scaffold_types_before_exclusion": 56812,
+        "scaffold_types_after_exclusion": 56784,
+        "acyclic_molecules_after_exclusion": 1916,
+        "new_scaffold_types_vs_previous_threshold": 42351,
+        "singleton_scaffold_types": 40058,
+        "top_20_scaffold_molecules": 5490,
+        "top_20_scaffold_fraction": 0.042917448405253286,
+        "largest_scaffold_molecules": 1095
+      }
+    ],
+    "high_score_low_similarity": [
+      {
+        "population": "primary_before_exclusion",
+        "similarity_reference": "max_tanimoto_jh2_447",
+        "population_n": 14466,
+        "score_at_least": 0.5,
+        "similarity_below": 0.4,
+        "count": 1128,
+        "scaffold_types": 784
+      },
+      {
+        "population": "primary_before_exclusion",
+        "similarity_reference": "max_tanimoto_jh2_unknown_2053",
+        "population_n": 14466,
+        "score_at_least": 0.5,
+        "similarity_below": 0.4,
+        "count": 1108,
+        "scaffold_types": 769
+      },
+      {
+        "population": "primary_before_exclusion",
+        "similarity_reference": "max_tanimoto_two_benchmark_drugs",
+        "population_n": 14466,
+        "score_at_least": 0.5,
+        "similarity_below": 0.4,
+        "count": 2131,
+        "scaffold_types": 1079
+      },
+      {
+        "population": "primary_after_exclusion",
+        "similarity_reference": "max_tanimoto_jh2_447",
+        "population_n": 14322,
+        "score_at_least": 0.5,
+        "similarity_below": 0.4,
+        "count": 1122,
+        "scaffold_types": 780
+      },
+      {
+        "population": "primary_after_exclusion",
+        "similarity_reference": "max_tanimoto_jh2_unknown_2053",
+        "population_n": 14322,
+        "score_at_least": 0.5,
+        "similarity_below": 0.4,
+        "count": 1102,
+        "scaffold_types": 765
+      },
+      {
+        "population": "primary_after_exclusion",
+        "similarity_reference": "max_tanimoto_two_benchmark_drugs",
+        "population_n": 14322,
+        "score_at_least": 0.5,
+        "similarity_below": 0.4,
+        "count": 2125,
+        "scaffold_types": 1075
+      }
+    ],
+    "regression_rows": 14466,
+    "regression_models": 6,
+    "report": "candidate_analysis/README.md"
+  }
+}

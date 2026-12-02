@@ -1,0 +1,30 @@
+{
+  "confirmed_findings": [
+    "Both hydrogenated receptors generated a near-crystal pose at original CNN rank 2 (RMSD 0.7218 A), but CNNscore promoted a different pose to rank 1 (7.4511 A)",
+    "AMBER and standard-HIS results are numerically identical across all 9 poses; histidine naming is not supported as the cause of this failure",
+    "The near-crystal rank-2 pose has the best empirical affinity and best CNNaffinity among the already generated 9 hydrogenated poses",
+    "Successful no-H top pose and near-native hydrogenated pose demonstrate that the current box can access the crystal binding geometry"
+  ],
+  "interpretation": "Observed top-1 failure is primarily pose ranking in this run, not failure to sample any near-native pose. The exact contribution of protonation and atom typing requires a separate controlled follow-up; not established here.",
+  "AMBER_vs_standard_max_coordinate_difference_A": 0.0,
+  "crystal_box_margins_per_axis_A": [
+    5.2444999999999995,
+    5.4575,
+    7.941999999999997
+  ],
+  "changed_heavy_atoms": 12,
+  "changed_heavy_atoms_within_5A_of_crystal": 0,
+  "RMSD_method": "RDKit CalcRMS, heavy atoms, molecular symmetry, maxMatches=1e6; no rigid alignment",
+  "RMSD_self_checks": {
+    "atom_permutation_RMSD": 0.0,
+    "translation_10A_RMSD": 10.0
+  },
+  "stopped_on_gate": true,
+  "candidate_benchmark_dockings": 0,
+  "full_candidate_dockings": 0,
+  "benchmark_status": "Not run: user stop criterion triggered (top-1 RMSD >3 A for two receptors)",
+  "current_setting_validated_receptor": "8S9A_A_receptor.pdb",
+  "selection_scope": "Only receptor meeting the requested top-1 success criterion under this fixed seed/scoring setup; not proof of superior protonation chemistry",
+  "recommended_followup": "Review ranking on existing poses first; do not silently change the primary top-1 result or launch additional docking",
+  "input_outside_box_warning": "Fresh ligand is near the origin, deliberately not aligned to crystal. All three docking logs mention initial input outside box. This does not describe final-pose containment; final poses are checked separately."
+}

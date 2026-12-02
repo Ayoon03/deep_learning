@@ -1,0 +1,34 @@
+{
+  "created_utc": "2026-12-01T01:59:19.364827+00:00",
+  "reason": "Pandas maps an empty error dictionary to float/object but nonempty dictionaries to StringDtype. Explicit object dtype preserves a stable Arrow string error column when failure rows appear.",
+  "old_signature": {
+    "manifest_sha256": "2e6f7ebb11e17c9f68cfef4b32dc299473c8721466f581cb9cb1c5927de501a1",
+    "code_sha256": {
+      "common.py": "9cd57862089cab5e7de59e498f72d3dc3b55cf02bb3b5490b34d00b10cb3363b",
+      "run_full.py": "e94d0f12ca70a4248d3d51258b054267bf9d558c7527dcaa3f191ba61174d606"
+    }
+  },
+  "new_signature": {
+    "manifest_sha256": "2e6f7ebb11e17c9f68cfef4b32dc299473c8721466f581cb9cb1c5927de501a1",
+    "code_sha256": {
+      "common.py": "9cd57862089cab5e7de59e498f72d3dc3b55cf02bb3b5490b34d00b10cb3363b",
+      "run_full.py": "333014cc87bdfe5442060771405e0dcd5fe4e24537758402a165de84ca9da7f8"
+    }
+  },
+  "only_code_change": {
+    "before": "result['admet_error']=result.model_smiles.map(errors).fillna('')",
+    "after": "result['admet_error']=result.model_smiles.map(errors).astype('object').fillna('')"
+  },
+  "numerical_prediction_or_percentile_changes": false,
+  "reused_verified_rows": 50000,
+  "first_batch_bytes_and_SHA256_unchanged": true,
+  "first_batch_producer_signature": {
+    "manifest_sha256": "2e6f7ebb11e17c9f68cfef4b32dc299473c8721466f581cb9cb1c5927de501a1",
+    "code_sha256": {
+      "common.py": "9cd57862089cab5e7de59e498f72d3dc3b55cf02bb3b5490b34d00b10cb3363b",
+      "run_full.py": "e94d0f12ca70a4248d3d51258b054267bf9d558c7527dcaa3f191ba61174d606"
+    }
+  },
+  "benchmark_archive": "benchmark_code",
+  "failure_fixture": "verification/failure_schema_audit.json"
+}

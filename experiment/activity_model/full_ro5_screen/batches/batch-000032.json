@@ -1,0 +1,27 @@
+{
+  "batch": 32,
+  "file": "part-000032.parquet",
+  "rows": 50000,
+  "errors": 0,
+  "start_offset": 472136568,
+  "end_offset": 487304022,
+  "first_source_row": 1851586,
+  "last_source_row": 1909271,
+  "sha256": "a4428c9bb6643d132a10bb6a7b9a8589f74ef367dc0dac718a4bd9b959e6e43b",
+  "bytes": 3710898,
+  "wall_seconds": 15.665033100001892,
+  "input_seconds": 0.12217210000017076,
+  "feature_seconds": 14.676159499998903,
+  "GPU_seconds": 0.6514121000000159,
+  "parquet_seconds": 0.15433829999892623,
+  "worker_seconds": {
+    "normalization": 99.79923940056688,
+    "Morgan_once": 6.1407075001552585,
+    "properties": 46.69507069938845,
+    "Tanimoto_2053_once": 21.315800100008346
+  },
+  "candidate_Morgan_generation_calls": 50000,
+  "peak_process_tree_RSS_bytes": 3214655488,
+  "peak_cuda_allocated_bytes": 57286144,
+  "completed_utc": "2026-11-30T08:34:22.851323+00:00"
+}

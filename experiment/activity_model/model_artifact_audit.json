@@ -1,0 +1,12 @@
+{
+  "verified_utc": "2026-11-30T07:43:38.091990+00:00",
+  "gradient_boosting_reload_all_447_predictions_equal": true,
+  "MLP_CUDA_reload_all_447_predictions_equal": true,
+  "MLP_max_abs_difference": 0.0,
+  "sha256": {
+    "jh2_gradient_boosting.joblib": "c3d3f18f2664069704a2c69783acfb7b489e4897fe91bf9d745287a0f46f64ed",
+    "jh2_mlp.pt": "41a563f731d1d8cbd3c9956f67be7f73c33d752f980a1e54b8e93a0ce6cbc584",
+    "jh2_preprocessor.joblib": "594cf813af0297562decccc5bd7c183a0aa66c882a46d9896e90f8a1aa9507e3",
+    "feature_schema.json": "7fc651a17cf32237e3bec61d1f7f9ec51878907037c53c0c572caf2716df68b2"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "status": "failed",
+  "error_type": "ValueError",
+  "error": "\n[ChEMBL v37] could not ensure chembl_37_sqlite.tar.gz\n\n1. It wasn't already cached in the PyStow directory:\n   C:\\Users\\DS\\deep-learning\\\uae30\ub9d0 \uacfc\uc81c\\experiment\\activity_model\\downloads\\chembl\\37\n\n2. It couldn't be downloaded from any of the following URLs:\n   - https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_37/chembl_37_sqlite.tar.gz\n   - https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_37/archived/chembl_37_sqlite.tar.gz\n    ",
+  "elapsed_seconds": 17.10670566558838
+}

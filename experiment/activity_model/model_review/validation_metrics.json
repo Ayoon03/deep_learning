@@ -1,0 +1,982 @@
+{
+  "created_utc": "2026-11-30T08:46:10.869371+00:00",
+  "requested_cohort": {
+    "active": 447,
+    "random_ChEMBL": 5000,
+    "total": 5447,
+    "drug_added_only_for_rank": true,
+    "rank_denominator": 5448
+  },
+  "results": [
+    {
+      "model_id": "JH2_mixed_regression_boosting",
+      "requested_mixture": {
+        "n": 5447,
+        "positives": 447,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.8827601789709172,
+        "average_precision": 0.8203228797578923,
+        "EF_1pct": {
+          "value": 12.185682326621924,
+          "selected_n": 55,
+          "expected_positive_hits": 55.0,
+          "recall": 0.12304250559284116,
+          "cutoff_score": 9.333091184671485,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 12.185682326621924,
+          "selected_n": 273,
+          "expected_positive_hits": 273.0,
+          "recall": 0.610738255033557,
+          "cutoff_score": 8.704403375795069,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_rank": {
+        "score": 8.921589666753524,
+        "rank_min": 222,
+        "rank_max": 222,
+        "rank_mid": 222.0,
+        "denominator": 5448,
+        "comparison_molecules": 5447,
+        "strictly_higher": 221,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      },
+      "mixture_positive_exact_fit_overlap": 312,
+      "mixture_positive_fit_scaffold_overlap": 312,
+      "independent_for_JH2_model_selection": true,
+      "target_warning": null,
+      "common_independent_JH2_holdout": {
+        "n": 4521,
+        "positives": 68,
+        "assumed_negatives": 4453,
+        "ROC_AUC": 0.9275570996420126,
+        "average_precision": 0.7108047382036383,
+        "EF_1pct": {
+          "value": 62.14929667519182,
+          "selected_n": 46,
+          "expected_positive_hits": 43.0,
+          "recall": 0.6323529411764706,
+          "cutoff_score": 8.482463368266563,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 14.058564394920964,
+          "selected_n": 227,
+          "expected_positive_hits": 48.0,
+          "recall": 0.7058823529411765,
+          "cutoff_score": 7.639559969314722,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_common_holdout_rank": {
+        "score": 8.921589666753524,
+        "rank_min": 29,
+        "rank_max": 29,
+        "rank_mid": 29.0,
+        "denominator": 4522,
+        "comparison_molecules": 4521,
+        "strictly_higher": 28,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      }
+    },
+    {
+      "model_id": "JH2_mixed_regression_MLP",
+      "requested_mixture": {
+        "n": 5447,
+        "positives": 447,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.8029319910514542,
+        "average_precision": 0.545527515091005,
+        "EF_1pct": {
+          "value": 6.868293675005083,
+          "selected_n": 55,
+          "expected_positive_hits": 31.0,
+          "recall": 0.06935123042505593,
+          "cutoff_score": 9.530462265014648,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 9.507510386705018,
+          "selected_n": 273,
+          "expected_positive_hits": 213.0,
+          "recall": 0.47651006711409394,
+          "cutoff_score": 8.90305233001709,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_rank": {
+        "score": 8.948572158813477,
+        "rank_min": 263,
+        "rank_max": 263,
+        "rank_mid": 263.0,
+        "denominator": 5448,
+        "comparison_molecules": 5447,
+        "strictly_higher": 262,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      },
+      "mixture_positive_exact_fit_overlap": 312,
+      "mixture_positive_fit_scaffold_overlap": 312,
+      "independent_for_JH2_model_selection": true,
+      "target_warning": null,
+      "common_independent_JH2_holdout": {
+        "n": 4521,
+        "positives": 68,
+        "assumed_negatives": 4453,
+        "ROC_AUC": 0.8689647428699752,
+        "average_precision": 0.20003517373618795,
+        "EF_1pct": {
+          "value": 14.453324808184142,
+          "selected_n": 46,
+          "expected_positive_hits": 10.0,
+          "recall": 0.14705882352941177,
+          "cutoff_score": 9.31682014465332,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 13.765677636693443,
+          "selected_n": 227,
+          "expected_positive_hits": 47.0,
+          "recall": 0.6911764705882353,
+          "cutoff_score": 8.431732177734375,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_common_holdout_rank": {
+        "score": 8.948572158813477,
+        "rank_min": 76,
+        "rank_max": 76,
+        "rank_mid": 76.0,
+        "denominator": 4522,
+        "comparison_molecules": 4521,
+        "strictly_higher": 75,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      }
+    },
+    {
+      "model_id": "JH1_regression_boosting",
+      "requested_mixture": {
+        "n": 5447,
+        "positives": 447,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.8322187919463088,
+        "average_precision": 0.30608699965471625,
+        "EF_1pct": {
+          "value": 6.868293675005083,
+          "selected_n": 55,
+          "expected_positive_hits": 31.0,
+          "recall": 0.06935123042505593,
+          "cutoff_score": 7.861001048884825,
+          "tied_at_cutoff": 3,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 4.28507510386705,
+          "selected_n": 273,
+          "expected_positive_hits": 96.0,
+          "recall": 0.21476510067114093,
+          "cutoff_score": 7.6632265663062205,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_rank": {
+        "score": 7.415573364619648,
+        "rank_min": 1127,
+        "rank_max": 1127,
+        "rank_mid": 1127.0,
+        "denominator": 5448,
+        "comparison_molecules": 5447,
+        "strictly_higher": 1126,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      },
+      "mixture_positive_exact_fit_overlap": 0,
+      "mixture_positive_fit_scaffold_overlap": 0,
+      "independent_for_JH2_model_selection": false,
+      "target_warning": "JH1 potency on JH2 labels is diagnostic only, not a JH2/selectivity validation"
+    },
+    {
+      "model_id": "JH1_regression_MLP",
+      "requested_mixture": {
+        "n": 5447,
+        "positives": 447,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.7865060402684563,
+        "average_precision": 0.17070042172777813,
+        "EF_1pct": {
+          "value": 0.0,
+          "selected_n": 55,
+          "expected_positive_hits": 0.0,
+          "recall": 0.0,
+          "cutoff_score": 8.804389953613281,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 1.2051773729626079,
+          "selected_n": 273,
+          "expected_positive_hits": 27.0,
+          "recall": 0.06040268456375839,
+          "cutoff_score": 7.627565383911133,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_rank": {
+        "score": 7.15224027633667,
+        "rank_min": 1946,
+        "rank_max": 1946,
+        "rank_mid": 1946.0,
+        "denominator": 5448,
+        "comparison_molecules": 5447,
+        "strictly_higher": 1945,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      },
+      "mixture_positive_exact_fit_overlap": 0,
+      "mixture_positive_fit_scaffold_overlap": 0,
+      "independent_for_JH2_model_selection": false,
+      "target_warning": "JH1 potency on JH2 labels is diagnostic only, not a JH2/selectivity validation"
+    },
+    {
+      "model_id": "JH2_WT_regression_boosting",
+      "requested_mixture": {
+        "n": 5447,
+        "positives": 447,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.8589946308724832,
+        "average_precision": 0.7105965716581768,
+        "EF_1pct": {
+          "value": 12.185682326621924,
+          "selected_n": 55,
+          "expected_positive_hits": 55.0,
+          "recall": 0.12304250559284116,
+          "cutoff_score": 9.253342317876866,
+          "tied_at_cutoff": 2,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 9.909236177692554,
+          "selected_n": 273,
+          "expected_positive_hits": 222.0,
+          "recall": 0.4966442953020134,
+          "cutoff_score": 8.268480448529537,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_rank": {
+        "score": 8.325885246405385,
+        "rank_min": 259,
+        "rank_max": 259,
+        "rank_mid": 259.0,
+        "denominator": 5448,
+        "comparison_molecules": 5447,
+        "strictly_higher": 258,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      },
+      "mixture_positive_exact_fit_overlap": 240,
+      "mixture_positive_fit_scaffold_overlap": 240,
+      "independent_for_JH2_model_selection": true,
+      "target_warning": null,
+      "common_independent_JH2_holdout": {
+        "n": 4521,
+        "positives": 68,
+        "assumed_negatives": 4453,
+        "ROC_AUC": 0.8885615777862909,
+        "average_precision": 0.29475070599932085,
+        "EF_1pct": {
+          "value": 18.789322250639383,
+          "selected_n": 46,
+          "expected_positive_hits": 13.0,
+          "recall": 0.19117647058823528,
+          "cutoff_score": 8.358514085153558,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 12.887017362010884,
+          "selected_n": 227,
+          "expected_positive_hits": 44.0,
+          "recall": 0.6470588235294118,
+          "cutoff_score": 7.657911571274684,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_common_holdout_rank": {
+        "score": 8.325885246405385,
+        "rank_min": 55,
+        "rank_max": 55,
+        "rank_mid": 55.0,
+        "denominator": 4522,
+        "comparison_molecules": 4521,
+        "strictly_higher": 54,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      }
+    },
+    {
+      "model_id": "JH2_WT_regression_MLP",
+      "requested_mixture": {
+        "n": 5447,
+        "positives": 447,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.7804525727069351,
+        "average_precision": 0.4551401143899037,
+        "EF_1pct": {
+          "value": 7.089851535489119,
+          "selected_n": 55,
+          "expected_positive_hits": 32.0,
+          "recall": 0.07158836689038031,
+          "cutoff_score": 9.354087829589844,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 7.945243421753489,
+          "selected_n": 273,
+          "expected_positive_hits": 178.0,
+          "recall": 0.3982102908277405,
+          "cutoff_score": 8.59875202178955,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_rank": {
+        "score": 8.481021881103516,
+        "rank_min": 335,
+        "rank_max": 335,
+        "rank_mid": 335.0,
+        "denominator": 5448,
+        "comparison_molecules": 5447,
+        "strictly_higher": 334,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      },
+      "mixture_positive_exact_fit_overlap": 240,
+      "mixture_positive_fit_scaffold_overlap": 240,
+      "independent_for_JH2_model_selection": true,
+      "target_warning": null,
+      "common_independent_JH2_holdout": {
+        "n": 4521,
+        "positives": 68,
+        "assumed_negatives": 4453,
+        "ROC_AUC": 0.8159007146537035,
+        "average_precision": 0.0961464456992096,
+        "EF_1pct": {
+          "value": 7.226662404092071,
+          "selected_n": 46,
+          "expected_positive_hits": 5.0,
+          "recall": 0.07352941176470588,
+          "cutoff_score": 8.975703239440918,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 9.079489505053123,
+          "selected_n": 227,
+          "expected_positive_hits": 31.0,
+          "recall": 0.45588235294117646,
+          "cutoff_score": 8.379239082336426,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_common_holdout_rank": {
+        "score": 8.481021881103516,
+        "rank_min": 146,
+        "rank_max": 146,
+        "rank_mid": 146.0,
+        "denominator": 4522,
+        "comparison_molecules": 4521,
+        "strictly_higher": 145,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      }
+    },
+    {
+      "model_id": "JH2_mixed_classifier_eval_boosting",
+      "requested_mixture": {
+        "n": 5447,
+        "positives": 447,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.9965809843400447,
+        "average_precision": 0.9886791022914765,
+        "EF_1pct": {
+          "value": 12.185682326621924,
+          "selected_n": 55,
+          "expected_positive_hits": 55.0,
+          "recall": 0.12304250559284116,
+          "cutoff_score": 0.9979675544556084,
+          "tied_at_cutoff": 131,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 12.185682326621924,
+          "selected_n": 273,
+          "expected_positive_hits": 273.0,
+          "recall": 0.610738255033557,
+          "cutoff_score": 0.9968064053779536,
+          "tied_at_cutoff": 32,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_rank": {
+        "score": 0.9698359745461502,
+        "rank_min": 409,
+        "rank_max": 409,
+        "rank_mid": 409.0,
+        "denominator": 5448,
+        "comparison_molecules": 5447,
+        "strictly_higher": 408,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      },
+      "mixture_positive_exact_fit_overlap": 312,
+      "mixture_positive_fit_scaffold_overlap": 312,
+      "independent_for_JH2_model_selection": true,
+      "target_warning": null,
+      "common_independent_JH2_holdout": {
+        "n": 4521,
+        "positives": 68,
+        "assumed_negatives": 4453,
+        "ROC_AUC": 0.9763328753913422,
+        "average_precision": 0.873053349186741,
+        "EF_1pct": {
+          "value": 66.48529411764706,
+          "selected_n": 46,
+          "expected_positive_hits": 46.0,
+          "recall": 0.6764705882352942,
+          "cutoff_score": 0.8985123376511067,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 17.573205493651205,
+          "selected_n": 227,
+          "expected_positive_hits": 60.0,
+          "recall": 0.8823529411764706,
+          "cutoff_score": 0.0060933970635053585,
+          "tied_at_cutoff": 8,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_common_holdout_rank": {
+        "score": 0.9698359745461502,
+        "rank_min": 41,
+        "rank_max": 41,
+        "rank_mid": 41.0,
+        "denominator": 4522,
+        "comparison_molecules": 4521,
+        "strictly_higher": 40,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      }
+    },
+    {
+      "model_id": "JH2_mixed_classifier_eval_MLP",
+      "requested_mixture": {
+        "n": 5447,
+        "positives": 447,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.997840715883669,
+        "average_precision": 0.9947797580098622,
+        "EF_1pct": {
+          "value": 12.185682326621924,
+          "selected_n": 55,
+          "expected_positive_hits": 55.0,
+          "recall": 0.12304250559284116,
+          "cutoff_score": 0.9996041655540466,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 12.185682326621924,
+          "selected_n": 273,
+          "expected_positive_hits": 273.0,
+          "recall": 0.610738255033557,
+          "cutoff_score": 0.9978229999542236,
+          "tied_at_cutoff": 3,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_rank": {
+        "score": 0.9772865772247314,
+        "rank_min": 402,
+        "rank_max": 402,
+        "rank_mid": 402.0,
+        "denominator": 5448,
+        "comparison_molecules": 5447,
+        "strictly_higher": 401,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      },
+      "mixture_positive_exact_fit_overlap": 312,
+      "mixture_positive_fit_scaffold_overlap": 312,
+      "independent_for_JH2_model_selection": true,
+      "target_warning": null,
+      "common_independent_JH2_holdout": {
+        "n": 4521,
+        "positives": 68,
+        "assumed_negatives": 4453,
+        "ROC_AUC": 0.9866184066260684,
+        "average_precision": 0.9450365264367365,
+        "EF_1pct": {
+          "value": 66.48529411764706,
+          "selected_n": 46,
+          "expected_positive_hits": 46.0,
+          "recall": 0.6764705882352942,
+          "cutoff_score": 0.8865821361541748,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 19.037639284788806,
+          "selected_n": 227,
+          "expected_positive_hits": 65.0,
+          "recall": 0.9558823529411765,
+          "cutoff_score": 0.02225523442029953,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_common_holdout_rank": {
+        "score": 0.9772865772247314,
+        "rank_min": 38,
+        "rank_max": 38,
+        "rank_mid": 38.0,
+        "denominator": 4522,
+        "comparison_molecules": 4521,
+        "strictly_higher": 37,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      }
+    },
+    {
+      "model_id": "JH2_WT_classifier_eval_boosting",
+      "requested_mixture": {
+        "n": 5447,
+        "positives": 447,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.9918691275167786,
+        "average_precision": 0.940446904276207,
+        "EF_1pct": {
+          "value": 12.185682326621924,
+          "selected_n": 55,
+          "expected_positive_hits": 55.0,
+          "recall": 0.12304250559284116,
+          "cutoff_score": 0.9999047440527461,
+          "tied_at_cutoff": 91,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 12.185682326621924,
+          "selected_n": 273,
+          "expected_positive_hits": 273.0,
+          "recall": 0.610738255033557,
+          "cutoff_score": 0.933958350932594,
+          "tied_at_cutoff": 2,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_rank": {
+        "score": 0.06716580281847509,
+        "rank_min": 335,
+        "rank_max": 335,
+        "rank_mid": 335.0,
+        "denominator": 5448,
+        "comparison_molecules": 5447,
+        "strictly_higher": 334,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      },
+      "mixture_positive_exact_fit_overlap": 240,
+      "mixture_positive_fit_scaffold_overlap": 240,
+      "independent_for_JH2_model_selection": true,
+      "target_warning": null,
+      "common_independent_JH2_holdout": {
+        "n": 4521,
+        "positives": 68,
+        "assumed_negatives": 4453,
+        "ROC_AUC": 0.9836775604021083,
+        "average_precision": 0.6751922989417056,
+        "EF_1pct": {
+          "value": 47.69597186700767,
+          "selected_n": 46,
+          "expected_positive_hits": 33.0,
+          "recall": 0.4852941176470588,
+          "cutoff_score": 0.014837972644055961,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 17.573205493651205,
+          "selected_n": 227,
+          "expected_positive_hits": 60.0,
+          "recall": 0.8823529411764706,
+          "cutoff_score": 0.0006062074945511299,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_common_holdout_rank": {
+        "score": 0.06716580281847509,
+        "rank_min": 33,
+        "rank_max": 33,
+        "rank_mid": 33.0,
+        "denominator": 4522,
+        "comparison_molecules": 4521,
+        "strictly_higher": 32,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      }
+    },
+    {
+      "model_id": "JH2_WT_classifier_eval_MLP",
+      "requested_mixture": {
+        "n": 5447,
+        "positives": 447,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.9976407158836689,
+        "average_precision": 0.9842773207035836,
+        "EF_1pct": {
+          "value": 12.185682326621924,
+          "selected_n": 55,
+          "expected_positive_hits": 55.0,
+          "recall": 0.12304250559284116,
+          "cutoff_score": 0.9988908171653748,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 12.185682326621924,
+          "selected_n": 273,
+          "expected_positive_hits": 273.0,
+          "recall": 0.610738255033557,
+          "cutoff_score": 0.958876371383667,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_rank": {
+        "score": 0.9228721857070923,
+        "rank_min": 286,
+        "rank_max": 286,
+        "rank_mid": 286.0,
+        "denominator": 5448,
+        "comparison_molecules": 5447,
+        "strictly_higher": 285,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      },
+      "mixture_positive_exact_fit_overlap": 240,
+      "mixture_positive_fit_scaffold_overlap": 240,
+      "independent_for_JH2_model_selection": true,
+      "target_warning": null,
+      "common_independent_JH2_holdout": {
+        "n": 4521,
+        "positives": 68,
+        "assumed_negatives": 4453,
+        "ROC_AUC": 0.9926487100566703,
+        "average_precision": 0.8703421465466281,
+        "EF_1pct": {
+          "value": 60.7039641943734,
+          "selected_n": 46,
+          "expected_positive_hits": 42.0,
+          "recall": 0.6176470588235294,
+          "cutoff_score": 0.3911227285861969,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 19.037639284788806,
+          "selected_n": 227,
+          "expected_positive_hits": 65.0,
+          "recall": 0.9558823529411765,
+          "cutoff_score": 0.0291768666356802,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_common_holdout_rank": {
+        "score": 0.9228721857070923,
+        "rank_min": 11,
+        "rank_max": 11,
+        "rank_mid": 11.0,
+        "denominator": 4522,
+        "comparison_molecules": 4521,
+        "strictly_higher": 10,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      }
+    },
+    {
+      "model_id": "JH2_mixed_classifier_production_boosting",
+      "requested_mixture": {
+        "n": 5447,
+        "positives": 447,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.9999883668903803,
+        "average_precision": 0.9998670356659808,
+        "EF_1pct": {
+          "value": 12.185682326621924,
+          "selected_n": 55,
+          "expected_positive_hits": 55.0,
+          "recall": 0.12304250559284116,
+          "cutoff_score": 0.9974661473630148,
+          "tied_at_cutoff": 155,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 12.185682326621924,
+          "selected_n": 273,
+          "expected_positive_hits": 273.0,
+          "recall": 0.610738255033557,
+          "cutoff_score": 0.9969535269386003,
+          "tied_at_cutoff": 12,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_rank": {
+        "score": 0.9973124155714105,
+        "rank_min": 179,
+        "rank_max": 179,
+        "rank_mid": 179.0,
+        "denominator": 5448,
+        "comparison_molecules": 5447,
+        "strictly_higher": 178,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      },
+      "mixture_positive_exact_fit_overlap": 447,
+      "mixture_positive_fit_scaffold_overlap": 447,
+      "independent_for_JH2_model_selection": false,
+      "target_warning": null
+    },
+    {
+      "model_id": "JH2_mixed_classifier_production_MLP",
+      "requested_mixture": {
+        "n": 5447,
+        "positives": 447,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.9999950782997763,
+        "average_precision": 0.999944447505248,
+        "EF_1pct": {
+          "value": 12.185682326621924,
+          "selected_n": 55,
+          "expected_positive_hits": 55.0,
+          "recall": 0.12304250559284116,
+          "cutoff_score": 0.9999732971191406,
+          "tied_at_cutoff": 6,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 12.185682326621924,
+          "selected_n": 273,
+          "expected_positive_hits": 273.0,
+          "recall": 0.610738255033557,
+          "cutoff_score": 0.9998593330383301,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_rank": {
+        "score": 0.9999299049377441,
+        "rank_min": 195,
+        "rank_max": 195,
+        "rank_mid": 195.0,
+        "denominator": 5448,
+        "comparison_molecules": 5447,
+        "strictly_higher": 194,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      },
+      "mixture_positive_exact_fit_overlap": 447,
+      "mixture_positive_fit_scaffold_overlap": 447,
+      "independent_for_JH2_model_selection": false,
+      "target_warning": null
+    },
+    {
+      "model_id": "JH2_WT_classifier_production_boosting",
+      "requested_mixture": {
+        "n": 5447,
+        "positives": 447,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.9995901565995525,
+        "average_precision": 0.9966814093767636,
+        "EF_1pct": {
+          "value": 12.185682326621924,
+          "selected_n": 55,
+          "expected_positive_hits": 55.0,
+          "recall": 0.12304250559284116,
+          "cutoff_score": 0.9999250205220005,
+          "tied_at_cutoff": 46,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 12.185682326621924,
+          "selected_n": 273,
+          "expected_positive_hits": 273.0,
+          "recall": 0.610738255033557,
+          "cutoff_score": 0.9991788107135352,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_rank": {
+        "score": 0.9997718443862385,
+        "rank_min": 200,
+        "rank_max": 200,
+        "rank_mid": 200.0,
+        "denominator": 5448,
+        "comparison_molecules": 5447,
+        "strictly_higher": 199,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      },
+      "mixture_positive_exact_fit_overlap": 297,
+      "mixture_positive_fit_scaffold_overlap": 297,
+      "independent_for_JH2_model_selection": false,
+      "target_warning": null
+    },
+    {
+      "model_id": "JH2_WT_classifier_production_MLP",
+      "requested_mixture": {
+        "n": 5447,
+        "positives": 447,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.9997114093959731,
+        "average_precision": 0.9967982937469431,
+        "EF_1pct": {
+          "value": 12.185682326621924,
+          "selected_n": 55,
+          "expected_positive_hits": 55.0,
+          "recall": 0.12304250559284116,
+          "cutoff_score": 0.9999454021453857,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 12.185682326621924,
+          "selected_n": 273,
+          "expected_positive_hits": 273.0,
+          "recall": 0.610738255033557,
+          "cutoff_score": 0.9986791014671326,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_rank": {
+        "score": 0.9995319843292236,
+        "rank_min": 205,
+        "rank_max": 205,
+        "rank_mid": 205.0,
+        "denominator": 5448,
+        "comparison_molecules": 5447,
+        "strictly_higher": 204,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      },
+      "mixture_positive_exact_fit_overlap": 297,
+      "mixture_positive_fit_scaffold_overlap": 297,
+      "independent_for_JH2_model_selection": false,
+      "target_warning": null
+    },
+    {
+      "model_id": "descriptor_control",
+      "requested_mixture": {
+        "n": 5447,
+        "positives": 447,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.9582648769574944,
+        "average_precision": 0.5395872997991162,
+        "EF_1pct": {
+          "value": 5.538946512100874,
+          "selected_n": 55,
+          "expected_positive_hits": 25.0,
+          "recall": 0.05592841163310962,
+          "cutoff_score": 0.9830771088600159,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 7.320336635772877,
+          "selected_n": 273,
+          "expected_positive_hits": 164.0,
+          "recall": 0.3668903803131991,
+          "cutoff_score": 0.9071206450462341,
+          "tied_at_cutoff": 3,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "deucravacitinib_rank": {
+        "score": 0.8752123713493347,
+        "rank_min": 388,
+        "rank_max": 388,
+        "rank_mid": 388.0,
+        "denominator": 5448,
+        "comparison_molecules": 5447,
+        "strictly_higher": 387,
+        "tied_existing": 0,
+        "convention": "Append deucravacitinib to 5447 comparison molecules; high score first; tied rank range"
+      },
+      "mixture_positive_exact_fit_overlap": 312,
+      "mixture_positive_fit_scaffold_overlap": 312,
+      "independent_for_JH2_model_selection": false,
+      "target_warning": null
+    }
+  ],
+  "decision": {
+    "highest_requested_mixture_model": "JH2_mixed_classifier_production_MLP",
+    "highest_requested_mixture_AUC": 0.9999950782997763,
+    "requested_mixture_warning": "Contains training positives, especially all 447 for full mixed refits; not suitable alone for model selection",
+    "highest_common_independent_model": "JH2_WT_classifier_eval_MLP",
+    "highest_common_independent_AUC": 0.9926487100566703,
+    "common_cohort": {
+      "positives": 68,
+      "background": 4453,
+      "scaffold_overlap_with_JH2_training_and_validation": 0
+    },
+    "currently_used_primary": "JH2_mixed_classifier_production_MLP",
+    "currently_used_secondary": "JH2_WT_classifier_production_MLP",
+    "current_evaluation_counterpart": "JH2_mixed_classifier_eval_MLP",
+    "independent_winner_differs_from_current_family": true,
+    "best_minus_current_AUC_bootstrap95CI": {
+      "lower": -0.001181611387176995,
+      "upper": 0.018157395933301654,
+      "replicates": 500
+    },
+    "full_screen_checkpoint_hashes_verified": true,
+    "full_screen_parquet_hash_verified": true,
+    "full_screen_rows": 2501912,
+    "no_training_or_rescoring_performed": true,
+    "current_primary_score_column": "jh2_mixed_classifier_score",
+    "recommended_score_column_by_common_independent_AUC": "jh2_wt_classifier_score",
+    "recommendation_scope": "Retrospective numerical AUC leader; not statistically established superiority. Both score columns already exist for all Ro5 rows.",
+    "current_user_selected_primary_score_column": "jh2_mixed_classifier_score",
+    "current_user_selected_cross_check_score_column": "jh2_wt_classifier_score",
+    "current_selection_basis": "Explicit later user instruction; retain prior numerical AUC comparison as historical observation"
+  },
+  "limitations": [
+    "Random ChEMBL background assumed inactive, not experimentally verified",
+    "Training-positive overlap differs by checkpoint; full-mixture AUC is a diagnostic",
+    "JH1 score targets a different domain and cannot determine the best JH2 screening model",
+    "One common scaffold holdout; selecting by these test results is a retrospective comparison, not a new independent validation"
+  ]
+}

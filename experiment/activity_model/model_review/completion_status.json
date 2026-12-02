@@ -1,0 +1,16 @@
+{
+  "requested_model_categories_all_trained": true,
+  "missing": {
+    "classifier_447_plus_random_background": false,
+    "JH1_295": false,
+    "WT_297": false
+  },
+  "saved_primary_predictors": 14,
+  "descriptor_control_predictors": 1,
+  "inventory_predictors": 15,
+  "regression_full_refits_not_created": "Regression checkpoints retain scaffold holdouts; fitting on all 447/295/297 was not performed and is not claimed",
+  "full_Ro5_scoring_models": [
+    "JH2_mixed_classifier_production_MLP",
+    "JH2_WT_classifier_production_MLP"
+  ]
+}

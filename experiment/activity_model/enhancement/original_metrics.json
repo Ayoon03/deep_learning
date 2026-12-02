@@ -1,0 +1,207 @@
+{
+  "source": "BindingDB P29597 linked TSV snapshots + 202611 assay descriptions",
+  "created_utc": "2026-11-30T07:39:16.762017+00:00",
+  "target": "human TYK2 (UniProt P29597)",
+  "outcome": "median pAffinity = 9-log10(value_nM)",
+  "counts": {
+    "JH2": {
+      "raw_activity_rows": 688,
+      "exact_activity_rows": 448,
+      "eligible_measurement_rows": 448,
+      "unique_molecules": 447,
+      "explicit_mutant_measurement_rows": 150,
+      "wild_type_or_unspecified_unique_molecules": 297
+    },
+    "JH1": {
+      "raw_activity_rows": 414,
+      "exact_activity_rows": 309,
+      "eligible_measurement_rows": 307,
+      "unique_molecules": 295,
+      "explicit_mutant_measurement_rows": 0,
+      "wild_type_or_unspecified_unique_molecules": 295
+    },
+    "unknown": {
+      "raw_activity_rows": 3345,
+      "exact_activity_rows": 2902,
+      "eligible_measurement_rows": 2478,
+      "unique_molecules": 1606,
+      "explicit_mutant_measurement_rows": 210,
+      "wild_type_or_unspecified_unique_molecules": 1408
+    }
+  },
+  "split": {
+    "method": "Bemis-Murcko; largest groups first; deterministic hashed tie-breaking; benchmark scaffolds forced to test",
+    "seed": 20261130,
+    "intended_fractions": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "n_molecules": {
+      "train": 312,
+      "validation": 67,
+      "test": 68
+    },
+    "n_scaffolds": {
+      "train": 33,
+      "validation": 27,
+      "test": 65
+    },
+    "scaffold_overlap_between_splits": 0
+  },
+  "domains": {
+    "JH2": {
+      "models": {
+        "gradient_boosting": {
+          "train": {
+            "n": 312,
+            "MAE": 0.27731155822183684,
+            "R2": 0.9392307280906773,
+            "Spearman": 0.8989486323024026
+          },
+          "validation": {
+            "n": 67,
+            "MAE": 0.5418083682336018,
+            "R2": 0.2318874327212832,
+            "Spearman": 0.5109667368352898
+          },
+          "test": {
+            "n": 68,
+            "MAE": 0.7212502819136327,
+            "R2": 0.33406473639739986,
+            "Spearman": 0.6218621108778475
+          },
+          "test_subgroups": {
+            "WT_or_unspecified": {
+              "n": 23,
+              "MAE": 1.144877484435763,
+              "R2": 0.32172547691108333,
+              "Spearman": 0.7358668201572366
+            },
+            "explicit_mutant_included": {
+              "n": 45,
+              "MAE": 0.5047296816037913,
+              "R2": -0.5453059759071286,
+              "Spearman": 0.45668830724865944
+            }
+          }
+        },
+        "MLP_GPU": {
+          "train": {
+            "n": 312,
+            "MAE": 0.18132629990577698,
+            "R2": 0.9713754653930664,
+            "Spearman": 0.9497427488365882
+          },
+          "validation": {
+            "n": 67,
+            "MAE": 0.43100762367248535,
+            "R2": 0.4502658247947693,
+            "Spearman": 0.5136558568897454
+          },
+          "test": {
+            "n": 68,
+            "MAE": 0.6101900935173035,
+            "R2": 0.4647839069366455,
+            "Spearman": 0.5258632358157093
+          },
+          "test_subgroups": {
+            "WT_or_unspecified": {
+              "n": 23,
+              "MAE": 0.825542857088418,
+              "R2": 0.46700452135686277,
+              "Spearman": 0.6793770438815793
+            },
+            "explicit_mutant_included": {
+              "n": 45,
+              "MAE": 0.500121026588758,
+              "R2": -0.3060289052254208,
+              "Spearman": 0.29777482456345283
+            }
+          }
+        }
+      }
+    },
+    "JH1": {
+      "status": "skipped",
+      "unique_molecules": 295,
+      "reason": "fewer than 300 unique eligible molecules"
+    }
+  },
+  "limitations": [
+    "Partial pre-generated BindingDB snapshot, not all current database records",
+    "JH2 includes 150 explicitly annotated V731I mutant measurements; WT/unspecified-only unique count is 297",
+    "Assay endpoints/constructs differ; pAffinity is a pooled surrogate, not a direct clinical potency estimate",
+    "One scaffold holdout; no guarantee of successful prediction for new chemotypes"
+  ],
+  "median_train_baseline": {
+    "n": 68,
+    "MAE": 0.7775511741638184,
+    "R2": -0.11917304992675781,
+    "Spearman": null
+  },
+  "benchmarks": [
+    {
+      "name": "deucravacitinib",
+      "model": "gradient_boosting",
+      "predicted_pAffinity": 8.921589666753524,
+      "percentile_reference": "held-out JH2 test predictions from same model",
+      "reference_n": 68,
+      "top_percent": 41.1764705882353,
+      "fraction_strictly_above_percent": 41.1764705882353,
+      "rank_if_appended": 29,
+      "max_train_Morgan_Tanimoto": 0.5301204819277109,
+      "present_in_download": true,
+      "present_in_aggregated_JH2": false,
+      "included_in_training": false
+    },
+    {
+      "name": "TAK-279",
+      "model": "gradient_boosting",
+      "predicted_pAffinity": 8.031588734006847,
+      "percentile_reference": "held-out JH2 test predictions from same model",
+      "reference_n": 68,
+      "top_percent": 69.11764705882354,
+      "fraction_strictly_above_percent": 69.11764705882354,
+      "rank_if_appended": 48,
+      "max_train_Morgan_Tanimoto": 0.2653061224489796,
+      "present_in_download": false,
+      "present_in_aggregated_JH2": false,
+      "included_in_training": false
+    },
+    {
+      "name": "deucravacitinib",
+      "model": "MLP_GPU",
+      "predicted_pAffinity": 8.948572158813477,
+      "percentile_reference": "held-out JH2 test predictions from same model",
+      "reference_n": 68,
+      "top_percent": 32.35294117647059,
+      "fraction_strictly_above_percent": 32.35294117647059,
+      "rank_if_appended": 23,
+      "max_train_Morgan_Tanimoto": 0.5301204819277109,
+      "present_in_download": true,
+      "present_in_aggregated_JH2": false,
+      "included_in_training": false
+    },
+    {
+      "name": "TAK-279",
+      "model": "MLP_GPU",
+      "predicted_pAffinity": 8.10014533996582,
+      "percentile_reference": "held-out JH2 test predictions from same model",
+      "reference_n": 68,
+      "top_percent": 82.3529411764706,
+      "fraction_strictly_above_percent": 82.3529411764706,
+      "rank_if_appended": 57,
+      "max_train_Morgan_Tanimoto": 0.2653061224489796,
+      "present_in_download": false,
+      "present_in_aggregated_JH2": false,
+      "included_in_training": false
+    }
+  ],
+  "GPU": "NVIDIA GeForce RTX 4060",
+  "input_sha256": {
+    "bindingdb_P29597.tsv": "1a54e194cd8a7916eaffb74116b1d12b089dcb8ab6689a39dd70227cf403f257",
+    "molecule_medians.csv": "11766325b1de0f32c2555745f77b79521d50d97aca333c4b47539ae753a2e950",
+    "jh2_scaffold_split.csv": "d2a6a062ed32cb0f8ae28156a11bc4a838b2f48c01bce29571288fbc4314d8a9"
+  }
+}

@@ -1,0 +1,7 @@
+﻿chembl_id	source_row_number	model_smiles	heavy_atoms	rotatable_bonds	status	error	force_field	conformers	seed	random_coordinate_retry	converged_conformers	max_heavy_atom_length_A	min_heavy_atom_length_A	max_vdw_diameter_A	min_sampled_cube_edge_A	best_extent_x_A	best_extent_y_A	best_extent_z_A	any_sampled_conformer_fits_22A	all_sampled_conformers_fit_22A	length_over_22A	all_sampled_diameters_over_cube_diagonal	seconds	oriented_structure_file
+CHEMBL410784	2649	C[N+]1(CCOCCOCCN)CC23C4=c5c6c7c8c9c%10c%11c%12c%13c%14c%15c%16c%17c%18c%19c%20c%21c%22c(c2c%20c2c%20c%23c%24c(c5c7c5c9c7c%11c(c%12%16)c9c%17c(c%192)c%23c9c7c%245)C%203C1)C4C1C=6C2c3c1c-%22c(c-%14c3C%13C%10C82)C%211C[N+](C)(CCOCCOCCN)CC%15%181	86	16	failed	ValueError: Bad Conformer Id																	5.0560452000027	
+CHEMBL4471304	332652	Cn1cc(Nc2nccc(N3C[C@H]4CC[C@H](C3)N4C(=O)[C@H]3CC3(F)F)n2)cn1	28	4	failed	ValueError: Bad Conformer Id																	5.017137500002718	
+CHEMBL367553	373532	O=C(O)c1ccc(C(=O)O)c2c(C(=O)O)ccc(C(=O)O)c12	22	4	failed	ValueError: Bad Conformer Id																	14.240095200002543	
+CHEMBL6068559	1294754	CC1(C)[C@@H]2CC[C@]1(C)c1nnc(C3CC3)cc12	17	1	failed	ValueError: Bad Conformer Id																	5.004020599997602	
+CHEMBL1741786	2028256	O=C(O)[C@]12C[C@@]3(C(=O)O)C[C@](C(=O)O)(C[C@](C(=O)O)(C1)C3=O)C2=O	24	4	failed	ValueError: Bad Conformer Id																	14.671962000000349	
+CHEMBL4172551	2830782	COc1c(Nc2ccc(S(C)(=O)=O)cc2F)ncnc1OC1C[C@@H]2COC[C@@H](C1)N2C(=O)OC1(C)CC1	37	7	failed	ValueError: Bad Conformer Id																	5.003235899999709	

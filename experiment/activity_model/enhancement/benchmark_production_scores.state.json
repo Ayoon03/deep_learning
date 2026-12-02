@@ -1,0 +1,20 @@
+{
+  "last_input_row": 2,
+  "rows_written": 2,
+  "errors": 0,
+  "output_bytes": 585,
+  "signature": {
+    "input": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\benchmark_scores.csv",
+    "input_sha256": "f656f21f753fb071fad32a0747184e15ed96a3d85dc08bb59a8893c6042604e3",
+    "model_manifest_sha256": "126f15123c88ab2ad5ad042f21bdae7f00c230b9cb570eba92fe6f3ca5568d3f",
+    "filter_status": null,
+    "limit": null
+  },
+  "complete": true,
+  "GPU": {
+    "ready": true,
+    "GPU": "NVIDIA GeForce RTX 4060",
+    "torch_version": "2.12.0+cu126"
+  },
+  "output_sha256": "3417a303ae6a387c98f2a9a33e909b69c15b583804de7afc77a3273314d6bc7b"
+}

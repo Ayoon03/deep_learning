@@ -1,0 +1,21 @@
+{
+  "result": {
+    "name": "none_e8",
+    "cnn": "none",
+    "exhaustiveness": 8,
+    "gnina_seconds": 369.304011006,
+    "seconds_per_molecule": 3.69304011006,
+    "successful_ligands": 100,
+    "failed_or_missing_ligands": 0,
+    "output_poses": 900,
+    "exit_code": 0,
+    "timed_out": false,
+    "projected_total_seconds": 60118.999951666745,
+    "projected_total_days": 0.6958217586998466,
+    "within_3_days": true,
+    "input_sha256": "b06a6fc568fe5c827b8be17f84c325ad3777d2298444233c2c5d3d3d9345e37c",
+    "output_sha256": "2d74386d82ca3b112e28ce1d2c9ef6260efb4fbbebae8653d7f93061bd9ef29e"
+  },
+  "errors": [],
+  "missing_ids": []
+}

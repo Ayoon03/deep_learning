@@ -1,0 +1,136 @@
+{
+  "rows": 14466,
+  "retained_rows": 14322,
+  "regression_columns": [
+    "JH2_mixed_regression_boosting_pAffinity",
+    "JH2_mixed_regression_MLP_pAffinity",
+    "JH1_regression_boosting_pAffinity",
+    "JH1_regression_MLP_pAffinity",
+    "JH2_WT_regression_boosting_pAffinity",
+    "JH2_WT_regression_MLP_pAffinity"
+  ],
+  "models": [
+    {
+      "model_id": "JH2_mixed_regression_boosting",
+      "score_column": "JH2_mixed_regression_boosting_pAffinity",
+      "checkpoint": "jh2_gradient_boosting.joblib",
+      "sha256": "c3d3f18f2664069704a2c69783acfb7b489e4897fe91bf9d745287a0f46f64ed",
+      "fit_rows": 312,
+      "dataset_rows": 447,
+      "preprocessor": "jh2_preprocessor.joblib",
+      "preprocessor_sha256": "594cf813af0297562decccc5bd7c183a0aa66c882a46d9896e90f8a1aa9507e3"
+    },
+    {
+      "model_id": "JH2_mixed_regression_MLP",
+      "score_column": "JH2_mixed_regression_MLP_pAffinity",
+      "checkpoint": "jh2_mlp.pt",
+      "sha256": "41a563f731d1d8cbd3c9956f67be7f73c33d752f980a1e54b8e93a0ce6cbc584",
+      "fit_rows": 312,
+      "dataset_rows": 447,
+      "preprocessor": "jh2_preprocessor.joblib",
+      "preprocessor_sha256": "594cf813af0297562decccc5bd7c183a0aa66c882a46d9896e90f8a1aa9507e3"
+    },
+    {
+      "model_id": "JH1_regression_boosting",
+      "score_column": "JH1_regression_boosting_pAffinity",
+      "checkpoint": "enhancement\\jh1_regression_boosting.joblib",
+      "sha256": "de07c23e9f7f6698167b6d3864b978c6ca967077dad09f3397ac9c8bfbf46269",
+      "fit_rows": 206,
+      "dataset_rows": 295,
+      "preprocessor": "enhancement\\jh1_regression_preprocessor.joblib",
+      "preprocessor_sha256": "af9aba1d562311a0d1e6404aed342bdd6beb892da60d4230be5a30bdb4c7f54f"
+    },
+    {
+      "model_id": "JH1_regression_MLP",
+      "score_column": "JH1_regression_MLP_pAffinity",
+      "checkpoint": "enhancement\\jh1_regression_MLP.pt",
+      "sha256": "120ea8b14f417f4c36e2fa113332fa0b1850e173e8c275149644207fd527e617",
+      "fit_rows": 206,
+      "dataset_rows": 295,
+      "preprocessor": "enhancement\\jh1_regression_preprocessor.joblib",
+      "preprocessor_sha256": "af9aba1d562311a0d1e6404aed342bdd6beb892da60d4230be5a30bdb4c7f54f"
+    },
+    {
+      "model_id": "JH2_WT_regression_boosting",
+      "score_column": "JH2_WT_regression_boosting_pAffinity",
+      "checkpoint": "enhancement\\jh2_wt_regression_boosting.joblib",
+      "sha256": "de79dfafca0e0dbc88cd303e1a07d503f54bd46bf73f5a9537a39cd3856fe64c",
+      "fit_rows": 240,
+      "dataset_rows": 297,
+      "preprocessor": "enhancement\\jh2_wt_regression_preprocessor.joblib",
+      "preprocessor_sha256": "6b679dd833d17608362b5bf8cfcc01fe6325ee2ea734681f04c60a25bc2fd236"
+    },
+    {
+      "model_id": "JH2_WT_regression_MLP",
+      "score_column": "JH2_WT_regression_MLP_pAffinity",
+      "checkpoint": "enhancement\\jh2_wt_regression_MLP.pt",
+      "sha256": "ecebc8af6ba1fd659c533953f9f4a1a44deb6156f37494f93b14718e9aca742a",
+      "fit_rows": 240,
+      "dataset_rows": 297,
+      "preprocessor": "enhancement\\jh2_wt_regression_preprocessor.joblib",
+      "preprocessor_sha256": "6b679dd833d17608362b5bf8cfcc01fe6325ee2ea734681f04c60a25bc2fd236"
+    }
+  ],
+  "MLP_device": {
+    "torch": "2.12.0+cu126",
+    "GPU": "NVIDIA GeForce RTX 4060",
+    "CUDA": "12.6"
+  },
+  "retrained": false,
+  "scoring_scope": "Only the original 14,466 primary candidates, including flagged exclusions for full traceability",
+  "predicted_quantity": "pAffinity = 9-log10(affinity_nM); mixed Ki/Kd/IC50/EC50, not a pure IC50 prediction",
+  "primary_score_unchanged": "jh2_mixed_classifier_score",
+  "WT_is_crosscheck_only": true,
+  "feature_generation_rows": 14466,
+  "Morgan_calls": 14466,
+  "feature_matrix_bytes": 119431296,
+  "feature_order": "Morgan 2048 + 16 RDKit descriptors; original saved preprocessors used for MLP",
+  "existing_prediction_agreement": [
+    {
+      "model": "JH2_mixed_regression_boosting",
+      "overlap_rows": 328,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "model": "JH2_mixed_regression_MLP",
+      "overlap_rows": 328,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "model": "JH1_regression_boosting",
+      "overlap_rows": 328,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "model": "JH1_regression_MLP",
+      "overlap_rows": 328,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "model": "JH2_WT_regression_boosting",
+      "overlap_rows": 328,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "model": "JH2_WT_regression_MLP",
+      "overlap_rows": 328,
+      "max_absolute_difference": 0.0
+    }
+  ],
+  "benchmark_similarity": {
+    "names": [
+      "deucravacitinib",
+      "TAK-279"
+    ],
+    "normalized_smiles": [
+      "[2H]C([2H])([2H])NC(=O)c1nnc(NC(=O)C2CC2)cc1Nc1cccc(-c2ncn(C)n2)c1OC",
+      "CNc1cc(Nc2cccn(-c3ccccn3)c2=O)nc2c(C(=O)N[C@@H]3CC[C@H]3OC)cnn12"
+    ],
+    "Morgan_radius": 2,
+    "bits": 2048,
+    "includeChirality": true
+  },
+  "prepared_sha256": "f89e3a97e633f05bbb8ce978c1277e3e91dd91c9340fa1204c6eebe44bdb6946",
+  "output_sha256": "dd2a3830d9915f29b7f0f47c02ba970abe510c5fc9bb5d3c8ae66b1150913996",
+  "seconds": 12.820987800001603
+}

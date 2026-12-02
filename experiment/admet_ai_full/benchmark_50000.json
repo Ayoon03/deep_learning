@@ -1,0 +1,22 @@
+{
+  "batch": 0,
+  "file": "part-000000.parquet",
+  "rows": 50000,
+  "errors": 0,
+  "input_id_sha256": "c655baf276544e0a9b5db323a4bd79ae86fb2c587ddea410cf92744e135a38bc",
+  "sha256": "69451379e027f4d28befbd885c6a4416e6b0d3e2e0dbb365fe56588dbed57999",
+  "bytes": 29220839,
+  "prediction_seconds": 493.5790427999891,
+  "processing_seconds": 498.157098199983,
+  "batch_assembly_seconds": 0.8266322999988915,
+  "current_attempt_wall_seconds": 504.15780869999435,
+  "peak_process_tree_RSS_bytes": 1467674624,
+  "peak_cuda_allocated_bytes": 52446208,
+  "peak_cuda_reserved_bytes": 71303168,
+  "completed_utc": "2026-12-01T01:58:53.098642+00:00",
+  "model_initialization_seconds": 0.06074780000199098,
+  "projected_total_seconds": 24926.904437434314,
+  "projected_remaining_seconds": 24428.74733923433,
+  "estimated_total_hours": 6.924140121509532,
+  "notes": "Measured first 50000 in original source order, including all predictions and failed rows; hardware contention and molecule size can vary. First batch reused on resume."
+}

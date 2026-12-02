@@ -1,0 +1,24 @@
+[
+  {
+    "name": "jh2_mixed_classifier",
+    "mode": "refit",
+    "task": "classification",
+    "epochs": 1,
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\production\\jh2_mixed_classifier_scaled.npy",
+    "data": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\production\\jh2_mixed_classifier_training.npz",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\production\\jh2_mixed_classifier_MLP.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\production\\jh2_mixed_classifier_fit_predictions.npy",
+    "audit": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\production\\jh2_mixed_classifier_fit_audit.json"
+  },
+  {
+    "name": "jh2_wt_classifier",
+    "mode": "refit",
+    "task": "classification",
+    "epochs": 1,
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\production\\jh2_wt_classifier_scaled.npy",
+    "data": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\production\\jh2_wt_classifier_training.npz",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\production\\jh2_wt_classifier_MLP.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\production\\jh2_wt_classifier_fit_predictions.npy",
+    "audit": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\production\\jh2_wt_classifier_fit_audit.json"
+  }
+]

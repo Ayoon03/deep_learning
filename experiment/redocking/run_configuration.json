@@ -1,0 +1,136 @@
+{
+  "image_tag": "gnina/gnina:v1.3.3",
+  "image_id": "sha256:9da3dc61eef272cecb60798933a9a977d028c47024845fdf1f05a941ce5e25a2",
+  "repo_digests": [
+    "gnina/gnina@sha256:9da3dc61eef272cecb60798933a9a977d028c47024845fdf1f05a941ce5e25a2"
+  ],
+  "docker": {
+    "Client": {
+      "Version": "29.7.2",
+      "ApiVersion": "1.55",
+      "DefaultAPIVersion": "1.55",
+      "GitCommit": "a7dcaa6",
+      "GoVersion": "go1.26.5",
+      "Os": "windows",
+      "Arch": "amd64",
+      "BuildTime": "Wed Aug  5 18:31:33 2026",
+      "Context": "desktop-linux"
+    },
+    "Server": {
+      "Platform": {
+        "Name": "Docker Desktop 4.90.0 (238679)"
+      },
+      "Version": "29.7.2",
+      "ApiVersion": "1.55",
+      "MinAPIVersion": "1.40",
+      "Os": "linux",
+      "Arch": "amd64",
+      "Components": [
+        {
+          "Name": "Engine",
+          "Version": "29.7.2",
+          "Details": {
+            "ApiVersion": "1.55",
+            "Arch": "amd64",
+            "BuildTime": "Wed Aug  5 18:28:36 2026",
+            "Experimental": "false",
+            "GitCommit": "6a43e3d",
+            "GoVersion": "go1.26.5",
+            "KernelVersion": "6.18.33.2-microsoft-standard-WSL2",
+            "MinAPIVersion": "1.40",
+            "Module": "github.com/moby/moby/v2",
+            "ModuleVersion": "v2.0.0+unknown",
+            "Os": "linux"
+          }
+        },
+        {
+          "Name": "containerd",
+          "Version": "v2.3.3",
+          "Details": {
+            "GitCommit": "aad11006b869517fcd3009450b6f82da282e1a9b"
+          }
+        },
+        {
+          "Name": "runc",
+          "Version": "1.4.3",
+          "Details": {
+            "GitCommit": "v1.4.3-0-gbb14dabe"
+          }
+        },
+        {
+          "Name": "docker-init",
+          "Version": "0.19.0",
+          "Details": {
+            "GitCommit": "de40ad0"
+          }
+        }
+      ],
+      "GitCommit": "6a43e3d",
+      "GoVersion": "go1.26.5",
+      "KernelVersion": "6.18.33.2-microsoft-standard-WSL2",
+      "BuildTime": "2026-08-05T18:28:36.000000000+00:00"
+    }
+  },
+  "CPU_threads": 8,
+  "exhaustiveness": 8,
+  "num_modes": 9,
+  "seed": 20261130,
+  "empirical_scoring": "vina",
+  "CNN_mode": "rescore",
+  "pose_sort_order": "CNNscore",
+  "box": {
+    "pdb_id": "8S9A",
+    "auth_chain": "A",
+    "ligand_id": "ZSB",
+    "auth_residue_number": 901,
+    "units": "angstrom",
+    "heavy_atom_count": 34,
+    "method": "axis-aligned bounding-box midpoint unchanged; max(22 A, ligand extent plus 10 A rounded up to 0.1 A) per axis",
+    "min": [
+      3.604,
+      -41.833,
+      23.498
+    ],
+    "max": [
+      15.115,
+      -30.748,
+      29.614
+    ],
+    "centroid": [
+      8.679029411764704,
+      -37.13694117647059,
+      26.029823529411765
+    ],
+    "center": [
+      9.3595,
+      -36.2905,
+      26.556
+    ],
+    "ligand_extent": [
+      11.511,
+      11.084999999999997,
+      6.116
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "minimum_axis_size": 22.0,
+    "previous_size": [
+      21.6,
+      21.1,
+      16.2
+    ],
+    "change_reason": "User-requested minimum 22 A per axis: MW <=500 candidates may have 15-18 A long axes; avoid restricting pose/orientation search, especially with previous 16.2 A Z dimension."
+  },
+  "input_sha256": {
+    "8S9A_A_receptor.pdb": "046da53b75e996b11b29f772b04717d952d2bb19e5d6e3f0fa0dc02591a0341c",
+    "8S9A_A_receptor_h.pdb": "3994f6322c6fc94b0043bc26d07fe83e951bcfc4150bfd316325e1ce999f9461",
+    "8S9A_A_receptor_h_std.pdb": "bcc08390215cdb36191df4a9f6c89230b7f57958d9550fdf4e0c2b002ffb10f4",
+    "8S9A_ZSB_A901.sdf": "84fd5e8e37ee78b25cd42c6031bf2eefef5f6fe1988dfb16e4782e2f14fc5017",
+    "docking_box.json": "6abd7f961ef7f1cf1d14ddbfc41c3a1f1e4ec2ffcdf49cca1b6194734a180ce1"
+  },
+  "full_candidate_docking_authorized": false,
+  "maximum_redocking_ligands": 3
+}

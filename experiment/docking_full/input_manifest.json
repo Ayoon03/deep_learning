@@ -1,0 +1,78 @@
+{
+  "created_utc": "2026-12-01T12:50:40.428374+00:00",
+  "primary_IDs": 14322,
+  "control_IDs": 5000,
+  "ID_overlap": 2855,
+  "union_IDs": 16467,
+  "unique_docking_structures": 16279,
+  "duplicate_structure_alias_IDs": 188,
+  "primary_unique_structures": 14169,
+  "control_unique_structures": 4943,
+  "control_cutoff_tanimoto": 0.364705890417099,
+  "control_selection": "Top 5000 of the full 2501912 Ro5 universe by max_tanimoto_jh2_447 descending; source_row_number then chembl_id break ties. No activity or ADMET filtering.",
+  "deduplication": "Exact existing model_smiles, preserving defined stereochemistry and formal charge; no new tautomer/protonation enumeration",
+  "RDKit": "2026.09.2",
+  "seed": 20261130,
+  "CPU": 16,
+  "num_modes": 9,
+  "scoring": "vina",
+  "image": "gnina/gnina:v1.3.3",
+  "image_id": "sha256:9da3dc61eef272cecb60798933a9a977d028c47024845fdf1f05a941ce5e25a2",
+  "sources": {
+    "activity_model\\candidate_analysis\\organic_candidates_with_regression.parquet": "ac0bf2d8e0ade57ffefd35b80f6cc3b2497650713b2f74eeacd8a257cf4958e7",
+    "activity_model\\full_ro5_screen\\ro5_activity_scores.parquet": "b8a8c8b79d584f469e72a3df1eadeeda9cc47c7109c5e8dd1e35bff3dd8965a2",
+    "receptor\\8S9A_A_receptor.pdb": "046da53b75e996b11b29f772b04717d952d2bb19e5d6e3f0fa0dc02591a0341c",
+    "receptor\\docking_box.json": "6abd7f961ef7f1cf1d14ddbfc41c3a1f1e4ec2ffcdf49cca1b6194734a180ce1"
+  },
+  "membership_sha256": "1c45e58a7ae4b695c760aa5feb3487f4adfbe7317c4eb1f750146a492ec7f6ae",
+  "units_sha256": "82bd3127417320242c88029a6f1f5a9f5e4fc831f2d6ea614806047ac3ba6bc7",
+  "box": {
+    "pdb_id": "8S9A",
+    "auth_chain": "A",
+    "ligand_id": "ZSB",
+    "auth_residue_number": 901,
+    "units": "angstrom",
+    "heavy_atom_count": 34,
+    "method": "axis-aligned bounding-box midpoint unchanged; max(22 A, ligand extent plus 10 A rounded up to 0.1 A) per axis",
+    "min": [
+      3.604,
+      -41.833,
+      23.498
+    ],
+    "max": [
+      15.115,
+      -30.748,
+      29.614
+    ],
+    "centroid": [
+      8.679029411764704,
+      -37.13694117647059,
+      26.029823529411765
+    ],
+    "center": [
+      9.3595,
+      -36.2905,
+      26.556
+    ],
+    "ligand_extent": [
+      11.511,
+      11.084999999999997,
+      6.116
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "minimum_axis_size": 22.0,
+    "previous_size": [
+      21.6,
+      21.1,
+      16.2
+    ],
+    "change_reason": "User-requested minimum 22 A per axis: MW <=500 candidates may have 15-18 A long axes; avoid restricting pose/orientation search, especially with previous 16.2 A Z dimension."
+  },
+  "full_docking_authorized": true,
+  "selection_time_limit_seconds": 259200,
+  "benchmark_sample": "Fixed-seed uniform random order over unique input structures; first 100 successfully prepared structures. Preparation failures retained and replacements recorded."
+}

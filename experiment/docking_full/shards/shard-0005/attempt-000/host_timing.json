@@ -1,0 +1,13 @@
+{
+  "docker_exec_wall_seconds": 2693.7450094999804,
+  "gnina_seconds": 2693.779153380001,
+  "command": [
+    "docker",
+    "exec",
+    "tyk2-docking-full-20261201",
+    "python3",
+    "/work/docking_full/container_job.py",
+    "/work/docking_full/shards/shard-0005/attempt-000/job.json"
+  ],
+  "completed_utc": "2026-12-01T17:53:07.324678+00:00"
+}

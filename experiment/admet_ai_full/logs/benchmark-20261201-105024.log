@@ -1,0 +1,6 @@
+PROGRESS 0 1024 / 50000 RSS_GiB 1.3
+PROGRESS 0 11264 / 50000 RSS_GiB 1.34
+PROGRESS 0 21504 / 50000 RSS_GiB 1.35
+PROGRESS 0 31744 / 50000 RSS_GiB 1.35
+PROGRESS 0 41984 / 50000 RSS_GiB 1.35
+BATCH_DONE {"batch": 0, "file": "part-000000.parquet", "rows": 50000, "errors": 0, "input_id_sha256": "c655baf276544e0a9b5db323a4bd79ae86fb2c587ddea410cf92744e135a38bc", "sha256": "69451379e027f4d28befbd885c6a4416e6b0d3e2e0dbb365fe56588dbed57999", "bytes": 29220839, "prediction_seconds": 493.5790427999891, "processing_seconds": 498.157098199983, "batch_assembly_seconds": 0.8266322999988915, "current_attempt_wall_seconds": 504.15780869999435, "peak_process_tree_RSS_bytes": 1467674624, "peak_cuda_allocated_bytes": 52446208, "peak_cuda_reserved_bytes": 71303168, "completed_utc": "2026-12-01T01:58:53.098642+00:00"}

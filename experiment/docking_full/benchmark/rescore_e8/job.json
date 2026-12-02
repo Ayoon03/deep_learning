@@ -1,0 +1,12 @@
+{
+  "directory": "/work/docking_full/benchmark/rescore_e8",
+  "receptor": "/work/receptor/8S9A_A_receptor.pdb",
+  "ligand": "/work/docking_full/benchmark/input_100.sdf",
+  "box": "/work/docking_full/inputs/gnina_box.txt",
+  "seed": 20261130,
+  "cpu": 16,
+  "input_count": 100,
+  "cnn": "rescore",
+  "exhaustiveness": 8,
+  "timeout_seconds": 7200
+}

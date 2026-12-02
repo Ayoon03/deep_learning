@@ -1,0 +1,29 @@
+{
+  "complete": true,
+  "ID_accounting_verified": true,
+  "shard_boundaries_verified": true,
+  "benchmark_results": [
+    {
+      "mode": "none_e8",
+      "valid_ligands": 100,
+      "valid_poses": 900,
+      "rank_order_verified": true,
+      "alias_join_verified": true
+    },
+    {
+      "mode": "rescore_e8",
+      "valid_ligands": 100,
+      "valid_poses": 900,
+      "rank_order_verified": true,
+      "alias_join_verified": true
+    },
+    {
+      "mode": "rescore_e16",
+      "valid_ligands": 100,
+      "valid_poses": 900,
+      "rank_order_verified": true,
+      "alias_join_verified": true
+    }
+  ],
+  "updated_utc": "2026-12-01T13:16:13.638904+00:00"
+}

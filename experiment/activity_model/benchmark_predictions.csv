@@ -1,0 +1,5 @@
+﻿name,model,predicted_pAffinity,percentile_reference,reference_n,top_percent,fraction_strictly_above_percent,rank_if_appended,max_train_Morgan_Tanimoto,present_in_download,present_in_aggregated_JH2,included_in_training
+deucravacitinib,gradient_boosting,8.921589666753524,held-out JH2 test predictions from same model,68,41.1764705882353,41.1764705882353,29,0.5301204819277109,True,False,False
+TAK-279,gradient_boosting,8.031588734006847,held-out JH2 test predictions from same model,68,69.11764705882354,69.11764705882354,48,0.2653061224489796,False,False,False
+deucravacitinib,MLP_GPU,8.948572158813477,held-out JH2 test predictions from same model,68,32.35294117647059,32.35294117647059,23,0.5301204819277109,True,False,False
+TAK-279,MLP_GPU,8.10014533996582,held-out JH2 test predictions from same model,68,82.3529411764706,82.3529411764706,57,0.2653061224489796,False,False,False

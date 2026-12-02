@@ -1,0 +1,36 @@
+{
+  "morgan": {
+    "radius": 2,
+    "bits": 2048,
+    "includeChirality": true
+  },
+  "descriptors": [
+    "MolWt",
+    "MolLogP",
+    "TPSA",
+    "NumHDonors",
+    "NumHAcceptors",
+    "NumRotatableBonds",
+    "RingCount",
+    "NumAromaticRings",
+    "NumAliphaticRings",
+    "FractionCSP3",
+    "HeavyAtomCount",
+    "NHOHCount",
+    "NOCount",
+    "NumHeteroatoms",
+    "LabuteASA",
+    "BalabanJ"
+  ],
+  "total_features": 2064,
+  "normalization": "RDKit FragmentParent then Uncharger; preserve stereo/isotopes",
+  "preprocessing": "StandardScaler fitted on train descriptors only; fingerprint bits unchanged",
+  "transformed_order": "16 descriptors, then 2048 Morgan bits",
+  "seed": 20261130,
+  "versions": {
+    "python": "3.14.7",
+    "rdkit": "2026.03.6",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.3"
+  }
+}

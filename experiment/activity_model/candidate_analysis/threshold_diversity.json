@@ -1,0 +1,47 @@
+[
+  {
+    "threshold": 0.1,
+    "molecules_before_exclusion": 14466,
+    "excluded_molecules": 144,
+    "molecules_after_exclusion": 14322,
+    "unique_parent_structures_after_exclusion": 14169,
+    "scaffold_types_before_exclusion": 7700,
+    "scaffold_types_after_exclusion": 7689,
+    "acyclic_molecules_after_exclusion": 1,
+    "new_scaffold_types_vs_previous_threshold": null,
+    "singleton_scaffold_types": 5547,
+    "top_20_scaffold_molecules": 773,
+    "top_20_scaffold_fraction": 0.05397290881161849,
+    "largest_scaffold_molecules": 57
+  },
+  {
+    "threshold": 0.05,
+    "molecules_before_exclusion": 27973,
+    "excluded_molecules": 267,
+    "molecules_after_exclusion": 27706,
+    "unique_parent_structures_after_exclusion": 27268,
+    "scaffold_types_before_exclusion": 14448,
+    "scaffold_types_after_exclusion": 14433,
+    "acyclic_molecules_after_exclusion": 47,
+    "new_scaffold_types_vs_previous_threshold": 6744,
+    "singleton_scaffold_types": 10381,
+    "top_20_scaffold_molecules": 1070,
+    "top_20_scaffold_fraction": 0.03861979354652422,
+    "largest_scaffold_molecules": 86
+  },
+  {
+    "threshold": 0.01,
+    "molecules_before_exclusion": 128852,
+    "excluded_molecules": 932,
+    "molecules_after_exclusion": 127920,
+    "unique_parent_structures_after_exclusion": 124496,
+    "scaffold_types_before_exclusion": 56812,
+    "scaffold_types_after_exclusion": 56784,
+    "acyclic_molecules_after_exclusion": 1916,
+    "new_scaffold_types_vs_previous_threshold": 42351,
+    "singleton_scaffold_types": 40058,
+    "top_20_scaffold_molecules": 5490,
+    "top_20_scaffold_fraction": 0.042917448405253286,
+    "largest_scaffold_molecules": 1095
+  }
+]

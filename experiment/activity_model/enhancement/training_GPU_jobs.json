@@ -1,0 +1,42 @@
+[
+  {
+    "name": "jh1_regression",
+    "mode": "train",
+    "task": "regression",
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh1_regression_scaled.npy",
+    "data": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh1_regression_training.npz",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh1_regression_MLP.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh1_regression_MLP_predictions.npy",
+    "audit": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh1_regression_GPU_audit.json"
+  },
+  {
+    "name": "jh2_wt_regression",
+    "mode": "train",
+    "task": "regression",
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_regression_scaled.npy",
+    "data": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_regression_training.npz",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_regression_MLP.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_regression_MLP_predictions.npy",
+    "audit": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_regression_GPU_audit.json"
+  },
+  {
+    "name": "jh2_mixed_classifier",
+    "mode": "train",
+    "task": "classification",
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_mixed_classifier_scaled.npy",
+    "data": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_mixed_classifier_training.npz",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_mixed_classifier_MLP.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_mixed_classifier_MLP_predictions.npy",
+    "audit": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_mixed_classifier_GPU_audit.json"
+  },
+  {
+    "name": "jh2_wt_classifier",
+    "mode": "train",
+    "task": "classification",
+    "features": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_classifier_scaled.npy",
+    "data": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_classifier_training.npz",
+    "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_classifier_MLP.pt",
+    "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_classifier_MLP_predictions.npy",
+    "audit": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\activity_model\\enhancement\\jh2_wt_classifier_GPU_audit.json"
+  }
+]

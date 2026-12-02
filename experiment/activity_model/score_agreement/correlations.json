@@ -1,0 +1,17 @@
+{
+  "n": 2501912,
+  "Pearson_r": 0.8827423360655,
+  "Spearman_rho": 0.9430877871330159,
+  "log10_score_Pearson_r": 0.9495787933879798,
+  "log10_rows": 2501912,
+  "zero_or_nonpositive_pairs": 0,
+  "WT_score_greater_than_mixed_n": 2479248,
+  "WT_score_equal_to_mixed_n": 0,
+  "WT_score_less_than_mixed_n": 22664,
+  "mean_mixed": 0.00409559550719017,
+  "mean_WT": 0.009412446020304822,
+  "median_mixed": 0.0005249023379292339,
+  "median_WT": 0.0015909236390143633,
+  "population": "All 2,501,912 Ro5-pass scored molecules; no subsampling",
+  "interpretation": "Shared labels, structures and Morgan features; correlation does not establish independent biological confirmation"
+}

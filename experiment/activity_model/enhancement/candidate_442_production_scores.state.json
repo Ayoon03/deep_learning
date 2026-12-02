@@ -1,0 +1,20 @@
+{
+  "last_input_row": 512,
+  "rows_written": 442,
+  "errors": 0,
+  "output_bytes": 85317,
+  "signature": {
+    "input": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\audit.csv",
+    "input_sha256": "92bb12b73e473b11f06a8b1efbe360b2156d8b04d68348f8362a9043d623f732",
+    "model_manifest_sha256": "126f15123c88ab2ad5ad042f21bdae7f00c230b9cb570eba92fe6f3ca5568d3f",
+    "filter_status": "representative",
+    "limit": null
+  },
+  "complete": true,
+  "GPU": {
+    "ready": true,
+    "GPU": "NVIDIA GeForce RTX 4060",
+    "torch_version": "2.12.0+cu126"
+  },
+  "output_sha256": "0ab1d7f086a8ec1dc168e4ae90653c1c9d17800f9c5fea6f57c12cacd757b323"
+}

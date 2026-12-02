@@ -1,0 +1,21 @@
+{
+  "result": {
+    "name": "rescore_e16",
+    "cnn": "rescore",
+    "exhaustiveness": 16,
+    "gnina_seconds": 596.90754483,
+    "seconds_per_molecule": 5.9690754483,
+    "successful_ligands": 100,
+    "failed_or_missing_ligands": 0,
+    "output_poses": 900,
+    "exit_code": 0,
+    "timed_out": false,
+    "projected_total_seconds": 97170.5792228757,
+    "projected_total_days": 1.1246594817462465,
+    "within_3_days": true,
+    "input_sha256": "b06a6fc568fe5c827b8be17f84c325ad3777d2298444233c2c5d3d3d9345e37c",
+    "output_sha256": "bbc5661b1ab03d72bf74ab836e7e9bbd8cf3cff0c353b358d35ca0034c3ca3a2"
+  },
+  "errors": [],
+  "missing_ids": []
+}

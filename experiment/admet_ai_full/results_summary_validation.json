@@ -1,0 +1,55 @@
+{
+  "checked_utc": "2026-12-01T12:15:26.928774+00:00",
+  "complete": true,
+  "merged_sha256_verified": true,
+  "output_rows": 2501912,
+  "unique_chembl_ids": 2501912,
+  "failed_rows": 0,
+  "batches": 51,
+  "final_batch_rows": 1912,
+  "filter_policy_hash_verified": true,
+  "funnel_counts_independently_recomputed": true,
+  "final_candidate_ID_sets_verified": true,
+  "strict_subset_normal_subset_loose": true,
+  "summary": [
+    {
+      "level": "loose",
+      "ADMET_only_pass": 2275758,
+      "ADMET_only_percent": 90.96075321594044,
+      "active_ADMET": 11487,
+      "final_organic": 11355,
+      "original_candidate_retention_percent": 79.28361960620025,
+      "reference_actual_retention_percent": 90.26754556029469,
+      "low_preferred_max_percentile": 99.37960449786739,
+      "high_preferred_min_percentile": 0.6203955021326095,
+      "activity_first_estimated_minutes": 15.66278563672464,
+      "ADMET_first_estimated_hours": 7.6580596047872405
+    },
+    {
+      "level": "normal",
+      "ADMET_only_pass": 1730895,
+      "ADMET_only_percent": 69.18288892654898,
+      "active_ADMET": 7399,
+      "final_organic": 7278,
+      "original_candidate_retention_percent": 50.816925010473405,
+      "reference_actual_retention_percent": 75.22295463357891,
+      "low_preferred_max_percentile": 98.25513765025204,
+      "high_preferred_min_percentile": 1.7448623497479616,
+      "activity_first_estimated_minutes": 15.66278563672464,
+      "ADMET_first_estimated_hours": 7.610900058553684
+    },
+    {
+      "level": "strict",
+      "ADMET_only_pass": 889778,
+      "ADMET_only_percent": 35.563920713438364,
+      "active_ADMET": 3408,
+      "final_organic": 3304,
+      "original_candidate_retention_percent": 23.069403714565002,
+      "reference_actual_retention_percent": 50.05816207832493,
+      "low_preferred_max_percentile": 95.26948429623884,
+      "high_preferred_min_percentile": 4.7305157037611565,
+      "activity_first_estimated_minutes": 15.66278563672464,
+      "ADMET_first_estimated_hours": 7.5380988295303695
+    }
+  ]
+}

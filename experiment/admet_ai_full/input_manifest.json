@@ -1,0 +1,50 @@
+{
+  "source_sha256": "b8a8c8b79d584f469e72a3df1eadeeda9cc47c7109c5e8dd1e35bff3dd8965a2",
+  "source_rows": 2501912,
+  "versions": {
+    "admet-ai": "2.0.1",
+    "chemprop": "2.3.1",
+    "torch": "2.12.0+cu126",
+    "rdkit": "2026.9.2",
+    "numpy": "2.4.6",
+    "pandas": "3.1.0",
+    "pyarrow": "26.0.1",
+    "polars": "1.44.2",
+    "scipy": "1.17.1",
+    "psutil": "7.2.2"
+  },
+  "models": {
+    "admet_classification\\model_0.pt": "9a5fb298a6564e8ef739890c90b02e831521073f49eefd2310fb56cdb61a2378",
+    "admet_classification\\model_1.pt": "2bf047553eef397060af376e78dd4e990114df8428e05f734c4e4aca284280ca",
+    "admet_classification\\model_2.pt": "0e9d7eb3ff0b53bd2f20e43a75e0872c682b0ee27059dd50735c416d97a3fd24",
+    "admet_classification\\model_3.pt": "4b35cb5686f23c6e3e5a4c587a5c4dd79b7f1f46be26684260c0b78366145d58",
+    "admet_classification\\model_4.pt": "9fdac559e3058b5f7b03780f9c696223d27adb94c78f9eb9aba6154e2dbff492",
+    "admet_regression\\model_0.pt": "c709dc4526dc7f6cf39cea64190f63adbb2b95e280d34582c492fc53da64a1a4",
+    "admet_regression\\model_1.pt": "57e8011a180cddf8acf66f94f5b123023c3fed503e3870a2f3f6f5300a7f3c82",
+    "admet_regression\\model_2.pt": "05e8509fea4ddc4686c521d75ee2fe770113cb93f09a849a6378b0a0e3ce113e",
+    "admet_regression\\model_3.pt": "04b265ff444190247b159932ab2225afc844bae9552299bf1ddf99b336c28d71",
+    "admet_regression\\model_4.pt": "b58c76493744edfb022e50e531a8ad82453bdf543c2195d878ecfd248795c7c8"
+  },
+  "bundled_drugbank_sha256": "85ebf5960916a2410ca979e4c5a8c8c5d29d4d71bac5d70b9c336f9b847de40b",
+  "drugbank_sha256": "bfbc8c35e65b7e31436b968cb56b254d895d753113c23339461bc162c97c660d",
+  "drugbank_rows": 2579,
+  "reference_identity_source": {
+    "url": "https://raw.githubusercontent.com/swansonk14/admet_ai/v_1.3.1/admet_ai/resources/data/drugbank_approved.csv",
+    "retrieved_utc": "2026-12-01T01:48:23.950681+00:00",
+    "sha256": "0cf42db285b0657b024d9b7e30ca99ecca12f4283c271b5d7da6a27e334d94ee",
+    "rows": 2579,
+    "bytes": 2733700,
+    "github_tag": "v_1.3.1",
+    "id_overlap_with_2_0_1": 2552,
+    "exact_SMILES_overlap_with_2_0_1": 2528
+  },
+  "endpoint_directions_sha256": "dd7fbb8ed83520c4afeb2b5d29484e50532347a9f9d197e7fad47b4bf5450e3b",
+  "batch_rows": 50000,
+  "microbatch_rows": 1024,
+  "cpu_limit": 28,
+  "model_input": "Existing model_smiles; no new normalization, filtering or stereochemistry changes",
+  "percentile_method": "Ascending scipy percentileofscore(kind=rank), exact searchsorted implementation",
+  "raw_and_percentile_endpoints": 52,
+  "all_failures_retained": true,
+  "FP_precision": "Original full-precision model execution; float64 output storage"
+}

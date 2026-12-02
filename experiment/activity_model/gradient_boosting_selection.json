@@ -1,0 +1,29 @@
+{
+  "candidates": [
+    {
+      "max_depth": 2,
+      "n_estimators": 100,
+      "validation_MAE": 0.6179936741324354
+    },
+    {
+      "max_depth": 2,
+      "n_estimators": 300,
+      "validation_MAE": 0.5783227641928065
+    },
+    {
+      "max_depth": 3,
+      "n_estimators": 100,
+      "validation_MAE": 0.5730533832234014
+    },
+    {
+      "max_depth": 3,
+      "n_estimators": 300,
+      "validation_MAE": 0.5418083682336018
+    }
+  ],
+  "selected": {
+    "max_depth": 3,
+    "n_estimators": 300,
+    "validation_MAE": 0.5418083682336018
+  }
+}

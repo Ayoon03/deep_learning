@@ -1,0 +1,23 @@
+{
+  "SMILES": "CNc1cc(Nc2cccn(-c3ccccn3)c2=O)nc2c(C(=O)N[C@@H]3CC[C@H]3OC)cnn12",
+  "SMILES_source": "https://www.rcsb.org/ligand/ZSB",
+  "seed": 20261130,
+  "RDKit": "2026.03.6",
+  "method": "SMILES -> AddHs -> unconstrained ETKDGv3 up to 20 conformers -> MMFF94s -> lowest-energy converged conformer",
+  "generated_conformers": 20,
+  "converged_conformers": 20,
+  "selected_MMFF_energy_kcal_mol": 90.71026054502573,
+  "crystal_coordinates_used_for_generation": false,
+  "coordinate_constraints": false,
+  "receptor_or_crystal_based_alignment_applied": false,
+  "input_center": [
+    7.849659619625589e-13,
+    -1.3395108776970526e-12,
+    0.00907308174204894
+  ],
+  "initial_crystal_frame_RMSD": 46.421690804386245,
+  "initial_shape_aligned_RMSD_diagnostic_only": 1.7627239075089423,
+  "heavy_atoms": 34,
+  "InChIKey": "BWINBHTTZLVXGT-NVXWUHKLSA-N",
+  "output_sha256": "28196a315f8998a04a14307a6eae27e3edcfb1b16bcb27f24f4cfea1426660da"
+}

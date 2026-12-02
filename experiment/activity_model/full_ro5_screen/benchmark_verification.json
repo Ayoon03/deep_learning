@@ -1,0 +1,17 @@
+{
+  "benchmark_rows": 50000,
+  "errors": 0,
+  "independent_sample_rows": 20,
+  "model_prediction_max_difference": {
+    "jh2_mixed_classifier": 5.587935447692871e-09,
+    "jh2_wt_classifier": 7.450580596923828e-09
+  },
+  "primary_and_secondary_similarity_independently_verified": true,
+  "combined_similarity_ge_primary_all_rows": true,
+  "single_candidate_Morgan_generation_verified": true,
+  "reference_counts": {
+    "JH2": 447,
+    "unknown": 1606,
+    "combined_unique": 2053
+  }
+}

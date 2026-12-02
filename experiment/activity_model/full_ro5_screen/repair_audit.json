@@ -1,0 +1,56 @@
+{
+  "original_failed_rows": 5,
+  "repaired_rows": 5,
+  "unresolved_rows": 0,
+  "candidate_Morgan_calls": 5,
+  "repairs": [
+    {
+      "source_row_number": 163022,
+      "chembl_id": "CHEMBL3327018",
+      "original_error": "AtomValenceException: Explicit valence for atom # 1 P, 7, is greater than permitted",
+      "original_smiles": "F[P-](F)(F)(F)(F)F.[Na+]",
+      "scored_smiles": "F[P-](F)(F)(F)(F)F",
+      "preparation_method": "RDKit FragmentParent(skipStandardize=True); preserve valid input charges/aromaticity; skip cleanup normalization and Uncharger",
+      "interpretation": "Numerical score supplied for full coverage; charged inorganic chemistry is outside typical training chemistry"
+    },
+    {
+      "source_row_number": 855535,
+      "chembl_id": "CHEMBL4908809",
+      "original_error": "KekulizeException: Can't kekulize mol.  Unkekulized atoms: 25",
+      "original_smiles": "[O-]c1c(-c2ccccc2)sc2[n+]1ccc1sc(-c3ccccc3)c([O-])[n+]12",
+      "scored_smiles": "[O-]c1c(-c2ccccc2)sc2[n+]1ccc1sc(-c3ccccc3)c([O-])[n+]12",
+      "preparation_method": "RDKit FragmentParent(skipStandardize=True); preserve valid input charges/aromaticity; skip cleanup normalization and Uncharger",
+      "interpretation": "Numerical score supplied for full coverage; charged inorganic chemistry is outside typical training chemistry"
+    },
+    {
+      "source_row_number": 1347152,
+      "chembl_id": "CHEMBL5412544",
+      "original_error": "AtomValenceException: Explicit valence for atom # 1 As, 7, is greater than permitted",
+      "original_smiles": "F[As-](F)(F)(F)(F)F.[K+]",
+      "scored_smiles": "F[As-](F)(F)(F)(F)F",
+      "preparation_method": "RDKit FragmentParent(skipStandardize=True); preserve valid input charges/aromaticity; skip cleanup normalization and Uncharger",
+      "interpretation": "Numerical score supplied for full coverage; charged inorganic chemistry is outside typical training chemistry"
+    },
+    {
+      "source_row_number": 2118846,
+      "chembl_id": "CHEMBL1975971",
+      "original_error": "AtomValenceException: Explicit valence for atom # 10 Si, 6, is greater than permitted",
+      "original_smiles": "C[N+](C)(C)C.FC(F)(F)C1(C(F)(F)F)O[SiH-]2(OC(C(F)(F)F)(C(F)(F)F)c3ccccc32)c2ccccc21",
+      "scored_smiles": "FC(F)(F)C1(C(F)(F)F)O[SiH-]2(OC(C(F)(F)F)(C(F)(F)F)c3ccccc32)c2ccccc21",
+      "preparation_method": "RDKit FragmentParent(skipStandardize=True); preserve valid input charges/aromaticity; skip cleanup normalization and Uncharger",
+      "interpretation": "Numerical score supplied for full coverage; charged inorganic chemistry is outside typical training chemistry"
+    },
+    {
+      "source_row_number": 2767603,
+      "chembl_id": "CHEMBL3988898",
+      "original_error": "AtomValenceException: Explicit valence for atom # 1 As, 7, is greater than permitted",
+      "original_smiles": "F[As-](F)(F)(F)(F)F.[Na+]",
+      "scored_smiles": "F[As-](F)(F)(F)(F)F",
+      "preparation_method": "RDKit FragmentParent(skipStandardize=True); preserve valid input charges/aromaticity; skip cleanup normalization and Uncharger",
+      "interpretation": "Numerical score supplied for full coverage; charged inorganic chemistry is outside typical training chemistry"
+    }
+  ],
+  "original_batches_unchanged": true,
+  "application": "Overlay by source_row_number when assembling final Parquet; original failed row and error remain in batch evidence",
+  "repair_script_sha256": "44d28722437b559a1c85bd64dd590813bc9e86579b2a065a438cd6afb4eede61"
+}

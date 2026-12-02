@@ -1,0 +1,35 @@
+{
+  "policy": "phase1",
+  "verified_utc": "2026-12-02T04:27:36.597438+00:00",
+  "before_files": 36174,
+  "excluded_previous_staged_files": 35246,
+  "excluded_previous_staged_bytes": 656833562,
+  "all_excluded_local_files_still_present": true,
+  "required_previous_files_checked": 277,
+  "required_files_missing": [],
+  "ignored_files_still_staged": 0,
+  "index_sha256_checks_passed": 931,
+  "oversize_staged_files": 0,
+  "evidence_files_kept": {
+    "host_timing.json": 21,
+    "run.json": 21,
+    "attempts.json": 18,
+    "completion.json": 18
+  },
+  "figures_kept": {
+    ".pdf": 11,
+    ".png": 12,
+    ".svg": 1
+  },
+  "ignore_rule_cases_passed": 20,
+  "prior_md5_verified": "75052d5e93b2470e9c6684d369704f5f",
+  "no_local_data_deleted": true,
+  "no_docking_consolidation_performed": true,
+  "commit_created": false,
+  "push_performed": false,
+  "notes": [
+    "Checks use staged Git objects. Live files may change later.",
+    "Final size and file count including this verification file are in size_report.json.",
+    "Excluded-file SHA-256 values describe the previous staged snapshot; existing excluded_files.csv remains historical."
+  ]
+}

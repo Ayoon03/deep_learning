@@ -1,0 +1,42 @@
+[
+  {
+    "description": "TYK2 pseudokinase domain",
+    "expected": "JH2",
+    "actual": "JH2"
+  },
+  {
+    "description": "TYK2 pseudo-kinase domain",
+    "expected": "JH2",
+    "actual": "JH2"
+  },
+  {
+    "description": "TYK2 JH2 kinase domain",
+    "expected": "JH2",
+    "actual": "JH2"
+  },
+  {
+    "description": "TYK2 kinase domain",
+    "expected": "JH1",
+    "actual": "JH1"
+  },
+  {
+    "description": "TYK2 JH1",
+    "expected": "JH1",
+    "actual": "JH1"
+  },
+  {
+    "description": "TYK2 catalytic domain",
+    "expected": "JH1",
+    "actual": "JH1"
+  },
+  {
+    "description": "TYK2 JH1 and JH2",
+    "expected": "unknown",
+    "actual": "unknown"
+  },
+  {
+    "description": "Inhibition of TYK2",
+    "expected": "unknown",
+    "actual": "unknown"
+  }
+]

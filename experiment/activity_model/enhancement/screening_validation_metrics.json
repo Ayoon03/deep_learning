@@ -1,0 +1,388 @@
+{
+  "original_models": {
+    "boosting": {
+      "requested_447_plus_5000_including_training_positives": {
+        "n": 5447,
+        "positives": 447,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.8827601789709172,
+        "average_precision": 0.8203228797578923,
+        "EF_1pct": {
+          "value": 12.185682326621924,
+          "selected_n": 55,
+          "expected_positive_hits": 55.0,
+          "recall": 0.12304250559284116,
+          "cutoff_score": 9.333091184671485,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 12.185682326621924,
+          "selected_n": 273,
+          "expected_positive_hits": 273.0,
+          "recall": 0.610738255033557,
+          "cutoff_score": 8.704403375795069,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "strict_test_actives_and_background": {
+        "n": 5068,
+        "positives": 68,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.9269323529411764,
+        "average_precision": 0.7050171165079925,
+        "EF_1pct": {
+          "value": 62.838523644752016,
+          "selected_n": 51,
+          "expected_positive_hits": 43.0,
+          "recall": 0.6323529411764706,
+          "cutoff_score": 8.421839801708652,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 14.08429828624363,
+          "selected_n": 254,
+          "expected_positive_hits": 48.0,
+          "recall": 0.7058823529411765,
+          "cutoff_score": 7.627332644928078,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      }
+    },
+    "MLP": {
+      "requested_447_plus_5000_including_training_positives": {
+        "n": 5447,
+        "positives": 447,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.8029319910514542,
+        "average_precision": 0.545527515091005,
+        "EF_1pct": {
+          "value": 6.868293675005083,
+          "selected_n": 55,
+          "expected_positive_hits": 31.0,
+          "recall": 0.06935123042505593,
+          "cutoff_score": 9.530462265014648,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 9.507510386705018,
+          "selected_n": 273,
+          "expected_positive_hits": 213.0,
+          "recall": 0.47651006711409394,
+          "cutoff_score": 8.90305233001709,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "strict_test_actives_and_background": {
+        "n": 5068,
+        "positives": 68,
+        "assumed_negatives": 5000,
+        "ROC_AUC": 0.870885294117647,
+        "average_precision": 0.18760286241375407,
+        "EF_1pct": {
+          "value": 14.61361014994233,
+          "selected_n": 51,
+          "expected_positive_hits": 10.0,
+          "recall": 0.14705882352941177,
+          "cutoff_score": 9.315629959106445,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 14.08429828624363,
+          "selected_n": 254,
+          "expected_positive_hits": 48.0,
+          "recall": 0.7058823529411765,
+          "cutoff_score": 8.405887603759766,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      }
+    }
+  },
+  "new_classifiers": {
+    "jh2_mixed_classifier": {
+      "boosting": {
+        "n": 4521,
+        "positives": 68,
+        "assumed_negatives": 4453,
+        "ROC_AUC": 0.9763328753913422,
+        "average_precision": 0.873053349186741,
+        "EF_1pct": {
+          "value": 66.48529411764706,
+          "selected_n": 46,
+          "expected_positive_hits": 46.0,
+          "recall": 0.6764705882352942,
+          "cutoff_score": 0.8985123376511067,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 17.573205493651205,
+          "selected_n": 227,
+          "expected_positive_hits": 60.0,
+          "recall": 0.8823529411764706,
+          "cutoff_score": 0.0060933970635053585,
+          "tied_at_cutoff": 8,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "MLP": {
+        "n": 4521,
+        "positives": 68,
+        "assumed_negatives": 4453,
+        "ROC_AUC": 0.9866184066260684,
+        "average_precision": 0.9450365264367365,
+        "EF_1pct": {
+          "value": 66.48529411764706,
+          "selected_n": 46,
+          "expected_positive_hits": 46.0,
+          "recall": 0.6764705882352942,
+          "cutoff_score": 0.8865821361541748,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 19.037639284788806,
+          "selected_n": 227,
+          "expected_positive_hits": 65.0,
+          "recall": 0.9558823529411765,
+          "cutoff_score": 0.02225523442029953,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      }
+    },
+    "jh2_wt_classifier": {
+      "boosting": {
+        "n": 4476,
+        "positives": 23,
+        "assumed_negatives": 4453,
+        "ROC_AUC": 0.9827766332418789,
+        "average_precision": 0.5123957036205902,
+        "EF_1pct": {
+          "value": 56.22028985507246,
+          "selected_n": 45,
+          "expected_positive_hits": 13.0,
+          "recall": 0.5652173913043478,
+          "cutoff_score": 0.006709579332930552,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 17.375776397515526,
+          "selected_n": 224,
+          "expected_positive_hits": 20.0,
+          "recall": 0.8695652173913043,
+          "cutoff_score": 0.00046236323502516933,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      },
+      "MLP": {
+        "n": 4476,
+        "positives": 23,
+        "assumed_negatives": 4453,
+        "ROC_AUC": 0.9812632421718626,
+        "average_precision": 0.7081005487243001,
+        "EF_1pct": {
+          "value": 86.49275362318839,
+          "selected_n": 45,
+          "expected_positive_hits": 20.0,
+          "recall": 0.8695652173913043,
+          "cutoff_score": 0.1064910888671875,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        },
+        "EF_5pct": {
+          "value": 17.375776397515526,
+          "selected_n": 224,
+          "expected_positive_hits": 20.0,
+          "recall": 0.8695652173913043,
+          "cutoff_score": 0.02466597408056259,
+          "tied_at_cutoff": 1,
+          "tie_policy": "uniform expected hits"
+        }
+      }
+    }
+  },
+  "WT_common_test_comparison": {
+    "jh2_mixed_classifier_boosting": {
+      "n": 4476,
+      "positives": 23,
+      "assumed_negatives": 4453,
+      "ROC_AUC": 0.9876829494527382,
+      "average_precision": 0.7567196954844724,
+      "EF_1pct": {
+        "value": 77.84347826086956,
+        "selected_n": 45,
+        "expected_positive_hits": 18.0,
+        "recall": 0.782608695652174,
+        "cutoff_score": 0.04437972293602839,
+        "tied_at_cutoff": 1,
+        "tie_policy": "uniform expected hits"
+      },
+      "EF_5pct": {
+        "value": 17.375776397515526,
+        "selected_n": 224,
+        "expected_positive_hits": 20.0,
+        "recall": 0.8695652173913043,
+        "cutoff_score": 0.00537231496591007,
+        "tied_at_cutoff": 1,
+        "tie_policy": "uniform expected hits"
+      }
+    },
+    "jh2_mixed_classifier_MLP": {
+      "n": 4476,
+      "positives": 23,
+      "assumed_negatives": 4453,
+      "ROC_AUC": 0.9605151387926069,
+      "average_precision": 0.7775106659311585,
+      "EF_1pct": {
+        "value": 86.49275362318839,
+        "selected_n": 45,
+        "expected_positive_hits": 20.0,
+        "recall": 0.8695652173913043,
+        "cutoff_score": 0.07673067599534988,
+        "tied_at_cutoff": 1,
+        "tie_policy": "uniform expected hits"
+      },
+      "EF_5pct": {
+        "value": 17.375776397515526,
+        "selected_n": 224,
+        "expected_positive_hits": 20.0,
+        "recall": 0.8695652173913043,
+        "cutoff_score": 0.018913576379418373,
+        "tied_at_cutoff": 1,
+        "tie_policy": "uniform expected hits"
+      }
+    },
+    "jh2_wt_classifier_boosting": {
+      "n": 4476,
+      "positives": 23,
+      "assumed_negatives": 4453,
+      "ROC_AUC": 0.9827766332418789,
+      "average_precision": 0.5123957036205902,
+      "EF_1pct": {
+        "value": 56.22028985507246,
+        "selected_n": 45,
+        "expected_positive_hits": 13.0,
+        "recall": 0.5652173913043478,
+        "cutoff_score": 0.006709579332930552,
+        "tied_at_cutoff": 1,
+        "tie_policy": "uniform expected hits"
+      },
+      "EF_5pct": {
+        "value": 17.375776397515526,
+        "selected_n": 224,
+        "expected_positive_hits": 20.0,
+        "recall": 0.8695652173913043,
+        "cutoff_score": 0.00046236323502516933,
+        "tied_at_cutoff": 1,
+        "tie_policy": "uniform expected hits"
+      }
+    },
+    "jh2_wt_classifier_MLP": {
+      "n": 4476,
+      "positives": 23,
+      "assumed_negatives": 4453,
+      "ROC_AUC": 0.9812632421718626,
+      "average_precision": 0.7081005487243001,
+      "EF_1pct": {
+        "value": 86.49275362318839,
+        "selected_n": 45,
+        "expected_positive_hits": 20.0,
+        "recall": 0.8695652173913043,
+        "cutoff_score": 0.1064910888671875,
+        "tied_at_cutoff": 1,
+        "tie_policy": "uniform expected hits"
+      },
+      "EF_5pct": {
+        "value": 17.375776397515526,
+        "selected_n": 224,
+        "expected_positive_hits": 20.0,
+        "recall": 0.8695652173913043,
+        "cutoff_score": 0.02466597408056259,
+        "tied_at_cutoff": 1,
+        "tie_policy": "uniform expected hits"
+      }
+    }
+  },
+  "limitations": [
+    "447+5000 contains training positives: diagnostic, not independent validation",
+    "Background labels are assumed, not experimentally confirmed; random library bias can inflate ROC AUC and enrichment",
+    "All 447 BindingDB molecules are labeled positive as requested, including 39 with pAffinity<6",
+    "Tanimoto uses the same Morgan representation as the learned models; not statistically independent evidence",
+    "All-447 similarity on known positives includes self; only training-reference similarity is used for validation"
+  ],
+  "similarity_baseline_strict": {
+    "n": 5068,
+    "positives": 68,
+    "assumed_negatives": 5000,
+    "ROC_AUC": 0.9936588235294117,
+    "average_precision": 0.938914025199824,
+    "EF_1pct": {
+      "value": 74.52941176470588,
+      "selected_n": 51,
+      "expected_positive_hits": 51.0,
+      "recall": 0.75,
+      "cutoff_score": 0.46464646464646464,
+      "tied_at_cutoff": 1,
+      "tie_policy": "uniform expected hits"
+    },
+    "EF_5pct": {
+      "value": 18.779064381658173,
+      "selected_n": 254,
+      "expected_positive_hits": 64.0,
+      "recall": 0.9411764705882353,
+      "cutoff_score": 0.25806451612903225,
+      "tied_at_cutoff": 5,
+      "tie_policy": "uniform expected hits"
+    }
+  },
+  "WT_common_regression_comparison": {
+    "original_jh2_boosting": {
+      "n": 23,
+      "MAE": 1.144877484435763,
+      "R2": 0.32172547691108333,
+      "Spearman": 0.7358668201572366
+    },
+    "original_jh2_MLP": {
+      "n": 23,
+      "MAE": 0.8255429607486697,
+      "R2": 0.467004489444378,
+      "Spearman": 0.6793770438815793
+    },
+    "jh2_wt_regression_boosting": {
+      "n": 23,
+      "MAE": 1.2293635184281047,
+      "R2": 0.19058659730469119,
+      "Spearman": 0.637884553342822
+    },
+    "jh2_wt_regression_MLP": {
+      "n": 23,
+      "MAE": 0.8414989339168185,
+      "R2": 0.4380099793888875,
+      "Spearman": 0.6668793057674958
+    }
+  },
+  "WT_minus_mixed_AUC_paired_scaffold_bootstrap_95CI": {
+    "boosting": {
+      "replicates": 500,
+      "lower": -0.016145133821346764,
+      "upper": 0.006726045161177027
+    },
+    "MLP": {
+      "replicates": 500,
+      "lower": -0.00024328240938173426,
+      "upper": 0.06253883506726801
+    }
+  },
+  "strict_classifier_background_n": 4453,
+  "strict_regression_background_n": 5000
+}

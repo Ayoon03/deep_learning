@@ -1,0 +1,4 @@
+﻿label,file,naming,pH,atom_count,hydrogen_count,sha256
+수소 없음,8S9A_A_receptor.pdb,PDB,,2093,0,046da53b75e996b11b29f772b04717d952d2bb19e5d6e3f0fa0dc02591a0341c
+AMBER 명명 수소,8S9A_A_receptor_h.pdb,AMBER,7.4,4186,2092,3994f6322c6fc94b0043bc26d07fe83e951bcfc4150bfd316325e1ce999f9461
+표준 명명 수소,8S9A_A_receptor_h_std.pdb,HIS residue names; atom names preserved,7.4,4186,2092,bcc08390215cdb36191df4a9f6c89230b7f57958d9550fdf4e0c2b002ffb10f4

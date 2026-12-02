@@ -1,0 +1,8 @@
+{
+  "total": 16279,
+  "success": 16276,
+  "failed": 3,
+  "elapsed_seconds": 429.2090662999981,
+  "unconverged_or_no_forcefield": 6,
+  "completed_utc": "2026-12-01T13:23:31.986998+00:00"
+}

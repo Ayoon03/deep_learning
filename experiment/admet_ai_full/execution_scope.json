@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-12-01T01:49:55.338678+00:00",
+  "ADMET_full_authorized": true,
+  "docking_required": false,
+  "docking_authorized": false,
+  "user_instruction": "Do not dock; run only ADMET-AI across all 2501912 Ro5 molecules; CPU/GPU fully available; 4 GiB batch RAM cap; report 50000 benchmark before full run.",
+  "reference_identity_count": 2579,
+  "reference_model": "ADMET-AI 2.0.1 same as candidates",
+  "reference_retention": [
+    0.9,
+    0.75,
+    0.5
+  ]
+}

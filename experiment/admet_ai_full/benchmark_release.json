@@ -1,0 +1,8 @@
+{
+  "estimate_reported_to_user_utc": "2026-12-01T01:59:19.437095+00:00",
+  "benchmark_rows": 50000,
+  "measured_seconds": 498.157098199983,
+  "estimated_total_hours": 6.924140121509532,
+  "estimated_remaining_hours": 6.785763149787314,
+  "full_run_authorized_by_user": true
+}

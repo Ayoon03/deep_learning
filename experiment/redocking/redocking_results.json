@@ -1,0 +1,41 @@
+[
+  {
+    "rank": 1,
+    "RMSD_A": 0.771166284807323,
+    "affinity_kcal_mol": -9.581,
+    "CNNscore": 0.803361237,
+    "CNNaffinity": 7.6317715645,
+    "InChIKey": "BWINBHTTZLVXGT-NVXWUHKLSA-N",
+    "receptor": "8S9A_A_receptor.pdb",
+    "label": "no_hydrogens",
+    "wall_seconds": 8.42967089999729,
+    "modes_returned": 9,
+    "interpretation": "success"
+  },
+  {
+    "rank": 1,
+    "RMSD_A": 7.451138393758445,
+    "affinity_kcal_mol": -8.64687,
+    "CNNscore": 0.8408734202,
+    "CNNaffinity": 7.3424830437,
+    "InChIKey": "BWINBHTTZLVXGT-NVXWUHKLSA-N",
+    "receptor": "8S9A_A_receptor_h.pdb",
+    "label": "AMBER",
+    "wall_seconds": 7.655880999998772,
+    "modes_returned": 9,
+    "interpretation": "failure"
+  },
+  {
+    "rank": 1,
+    "RMSD_A": 7.451138393758445,
+    "affinity_kcal_mol": -8.64687,
+    "CNNscore": 0.8408734202,
+    "CNNaffinity": 7.3424830437,
+    "InChIKey": "BWINBHTTZLVXGT-NVXWUHKLSA-N",
+    "receptor": "8S9A_A_receptor_h_std.pdb",
+    "label": "standard_HIS",
+    "wall_seconds": 7.468702600002871,
+    "modes_returned": 9,
+    "interpretation": "failure"
+  }
+]

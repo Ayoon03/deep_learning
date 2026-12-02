@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "input_rows": 2501912,
+  "output_rows": 2501912,
+  "failed_rows": 0,
+  "all_batch_ID_hashes_match_input": true,
+  "source_unchanged": true,
+  "merged_sha256": "739a59951122a463ee3d6f91c7b7c17b1de5f0a5634a326271247f7079ec13f4",
+  "prediction_seconds": 26650.45890309986,
+  "processing_seconds": 26859.85077159964,
+  "peak_process_tree_RSS_bytes": 1705615360,
+  "final_merge_seconds": 25.96937920000346,
+  "completed_utc": "2026-12-01T09:24:13.155143+00:00"
+}

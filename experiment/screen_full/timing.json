@@ -1,0 +1,12 @@
+{
+  "session_rows": 2897819,
+  "workers": 28,
+  "chunk_size": 250,
+  "preparation_seconds": 4.172943900000973,
+  "processing_seconds": 1149.371307299998,
+  "wall_seconds": 1153.5442504999992,
+  "cumulative_processing_seconds": 1149.3585423000004,
+  "rows_per_second": 2521.2209332137422,
+  "projected_full_seconds": 1153.544251199999,
+  "estimate_note": "Linear estimate from this session; input complexity and disk costs can vary."
+}

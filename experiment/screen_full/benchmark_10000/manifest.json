@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "input": "C:\\Users\\DS\\deep-learning\\\uae30\ub9d0 \uacfc\uc81c\\chembl_37_id_smiles.zip",
+  "input_sha256": "016b2b7acbad67d1afab43d1e836d13761811b0db7f627338687b439c2dc1df7",
+  "script_sha256": "29adf174a78999689ac58ceef156b079ea1865314bc6c8655f9a5a52ecac99ab",
+  "rdkit": "2026.03.6",
+  "total_rows": 2897819,
+  "target_rows": 10000,
+  "limit": 10000,
+  "ro5_max_violations": 1,
+  "pains_filter": false,
+  "deduplication": "canonical isomeric SMILES, first in input order",
+  "scaffold": "Bemis-Murcko, no chirality; (acyclic) for empty scaffold",
+  "TPSA": "RDKit N/O only (includeSandP=False)",
+  "rotatable_bonds": "Strict"
+}
