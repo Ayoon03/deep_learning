@@ -1,0 +1,4 @@
+﻿chembl_id,dock_id,failure_stage,error
+CHEMBL4471304,LIG_7a90e23e076a4d3a180f,preparation,ValueError: 3D generation failed after bounded retries; specified stereochemistry unchanged
+CHEMBL6068559,LIG_cc0e2fb7bdfaaaa822d0,preparation,ValueError: 3D generation failed after bounded retries; specified stereochemistry unchanged
+CHEMBL1741786,LIG_d935969f79edbd85f6e8,preparation,ValueError: 3D generation failed after bounded retries; specified stereochemistry unchanged

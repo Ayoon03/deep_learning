@@ -1,0 +1,1 @@
+{"directory": "/work/docking_full/repairs/20261202_io_recovery/observer_test_20261202T115319926206", "receptor": "fake-receptor.pdb", "ligand": "fake-input.sdf", "box": "fake-box.txt", "seed": 20261130, "cpu": 16, "input_count": 2, "cnn": "rescore", "exhaustiveness": 16, "timeout_seconds": 100}

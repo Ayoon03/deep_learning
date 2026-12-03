@@ -1,0 +1,35 @@
+{
+  "phase": 2,
+  "verified_utc": "2026-12-03T06:26:30.269188+00:00",
+  "staged_SHA256_files_verified": 1210,
+  "required_files_present": true,
+  "ignored_files_staged": 0,
+  "per_file_100MB_limit_passed": true,
+  "tree_1GB_limit_passed": true,
+  "largest_file": {
+    "path": "experiment/docking_full/backup_phase2/prepared_inputs.sdf",
+    "bytes": 77357023
+  },
+  "input_IDs": 16467,
+  "successful_IDs": 16464,
+  "failed_IDs": 3,
+  "ID_sets_disjoint_and_complete": true,
+  "failure_IDs": [
+    "CHEMBL1741786",
+    "CHEMBL4471304",
+    "CHEMBL6068559"
+  ],
+  "preparation_JSON_roundtrips_verified": 16279,
+  "figures_kept": {
+    ".pdf": 17,
+    ".png": 18,
+    ".svg": 1
+  },
+  "docking_analysis_hashes_verified": 14,
+  "raw_docking_payloads_staged": 0,
+  "notes": [
+    "Final file count/bytes including this report are in size_report.json.",
+    "Compression, original-source pose matching and all 146484 RDKit reads are recorded in backup_phase2 package audits.",
+    "Original local files are preserved; no docking calculation was rerun."
+  ]
+}

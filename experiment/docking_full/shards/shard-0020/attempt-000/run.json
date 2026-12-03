@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "exit_code": -999,
+  "exit_code_known": false,
+  "timed_out": false,
+  "observer_failed": true,
+  "all_inputs_have_validated_complete_results": true,
+  "input_count": 493,
+  "output_ligand_names_seen": 493,
+  "complete_SDF_records": 4437,
+  "gnina_seconds": 3369.908994,
+  "timing_is_estimate": true,
+  "last_measured_gnina_seconds": 358.09587800899953,
+  "timing_method": "Output last-write timestamp minus recorded GNINA start; observer failed before process exit, so elapsed time is estimated, not directly measured",
+  "started_utc": "2026-12-02T10:10:38.814548+00:00",
+  "output_last_write_utc": "2026-12-02T11:06:48.723542+00:00",
+  "recovered_utc": "2026-12-02T11:54:58.925462+00:00",
+  "reason": "Observer crashed on OSError errno 61 while reading progress. GNINA continued and all 493 inputs have 9 valid poses. No rerun of these molecules.",
+  "output_sha256": "2a4b37a7c6dc281b1bb6a5ecd37757252df8f8d69453d53b18bc6a2eff580e22"
+}

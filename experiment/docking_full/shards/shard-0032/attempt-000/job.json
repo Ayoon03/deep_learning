@@ -1,0 +1,13 @@
+{
+  "directory": "/work/docking_full/shards/shard-0032/attempt-000",
+  "receptor": "/work/receptor/8S9A_A_receptor.pdb",
+  "ligand": "/work/docking_full/shards/shard-0032/attempt-000/input.sdf",
+  "box": "/work/docking_full/inputs/gnina_box.txt",
+  "seed": 20261130,
+  "cpu": 16,
+  "input_count": 278,
+  "cnn": "rescore",
+  "exhaustiveness": 16,
+  "timeout_seconds": 10256.4178477644,
+  "input_sha256": "60b48a3b61805b802d41a332dbf2ad60524b907f0c4a84d15898a9183a04f40c"
+}

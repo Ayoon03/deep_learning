@@ -1,0 +1,29 @@
+{
+  "all_four_lists_n": 200,
+  "stacked_rows": 800,
+  "distinct_structures": 376,
+  "ADMET_source": "admet_ai_full/admet_ai_ro5_all.parquet",
+  "ADMET_model_version": "2.0.1",
+  "drugbank_reference_n": 2579,
+  "ADMET_new_inference_performed": false,
+  "ADMET_missing_rows": 0,
+  "solubility_reused_n": 355,
+  "solubility_new_inference_n": 21,
+  "solubility_model_retrained": false,
+  "solubility_feature_source": "Original feat function AST only; training statements not executed",
+  "solubility_model_sha256": "ad8ce316e1fe29991db8a44f11762eafb62e4b1086d4871f1342108a24c468e2",
+  "solubility_feature_script_sha256": "28fdd41e26d8a3b273ccddebf9c4d7702c408a198597bc53d24c27f524eeb1bc",
+  "existing_prediction_compatibility_check_n": 100,
+  "compatibility_max_abs_logS_difference": 8.881784197001252e-16,
+  "compatibility_mean_abs_logS_difference": 1.3322676295501878e-17,
+  "current_RDKit": "2026.09.2",
+  "original_RDKit": "2026.3.6",
+  "solubility_units": "log10(mol/L); higher / less negative is more soluble",
+  "filtering": "Only CNNscore applied to poses. No solubility or ADMET filtering; no final candidates selected",
+  "source_sha256": {
+    "admet_ai_full\\admet_ai_ro5_all.parquet": "739a59951122a463ee3d6f91c7b7c17b1de5f0a5634a326271247f7079ec13f4",
+    "solubility\\solubility_predictions.parquet": "15be3be7e343e37102bfb951548429aae81033b484c40153f640226de12c9396",
+    "admet_ai\\endpoint_directions.parquet": "b15f01200c9dcf466ccdd651779e66bc16b42803e9416065b34c1d9f923d3c16"
+  },
+  "created_utc": "2026-12-03T06:13:32.602215+00:00"
+}

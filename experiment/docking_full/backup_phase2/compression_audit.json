@@ -1,0 +1,344 @@
+{
+  "algorithm": "gzip",
+  "level": 6,
+  "mtime": 0,
+  "shards": 33,
+  "original_bytes": 463303783,
+  "gzip_bytes": 69826393,
+  "compression_ratio": 6.635081136154348,
+  "poses": 146484,
+  "all_gzip_roundtrip_sha256_match": true,
+  "all_gzip_records_read_by_RDKit": true,
+  "files": [
+    {
+      "source": "shards\\shard-0000\\poses.sdf",
+      "archive": "shards\\shard-0000\\poses.sdf.gz",
+      "original_bytes": 13325064,
+      "gzip_bytes": 2001676,
+      "original_sha256": "03ea888e4e2552205e4c463a5c2d760919dde4e52454696026d3d564a3a61c22",
+      "gzip_sha256": "f503dd3d4371b534ff021d80a12b7c62f519d3097f88574222ccb5d4de56fd1e",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0001\\poses.sdf",
+      "archive": "shards\\shard-0001\\poses.sdf.gz",
+      "original_bytes": 13482147,
+      "gzip_bytes": 2032147,
+      "original_sha256": "dd00ebbbcc5fa97878b531fe71d5dc9e9b483f71ff54f30feaeee363d8150b0e",
+      "gzip_sha256": "61228a34aabb786b2440fc2f64d800c55d022155adee56dccdfff4fa20eabc03",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4491
+    },
+    {
+      "source": "shards\\shard-0002\\poses.sdf",
+      "archive": "shards\\shard-0002\\poses.sdf.gz",
+      "original_bytes": 13754973,
+      "gzip_bytes": 2075482,
+      "original_sha256": "0015e9d9475e470aa02262b9fe7e8a772f5c2edaea2574c13dd9edcc45a5e728",
+      "gzip_sha256": "860dd79f73abfc87b316f004bb725e0b712c8d9e42c48ba8e02a5c8d2646a0ec",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0003\\poses.sdf",
+      "archive": "shards\\shard-0003\\poses.sdf.gz",
+      "original_bytes": 13843998,
+      "gzip_bytes": 2089169,
+      "original_sha256": "8f404397fd3083057d9d5da14148945ee464292ef5d0823ba85e3f644fec4e56",
+      "gzip_sha256": "c2a5a630795d21340aa2581b4d497bcd76eaf0093ee2b20872d579ccc70d43bf",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0004\\poses.sdf",
+      "archive": "shards\\shard-0004\\poses.sdf.gz",
+      "original_bytes": 14026033,
+      "gzip_bytes": 2112806,
+      "original_sha256": "9d9a70c9d9f540fb58cc80beff3a9276d5517765af2902b6cdbb61253399066b",
+      "gzip_sha256": "13a1ce2cea5f53265a4292d752fc5dfb1b5531feb335eb8cc5d4db43ccb962dc",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0005\\poses.sdf",
+      "archive": "shards\\shard-0005\\poses.sdf.gz",
+      "original_bytes": 13609878,
+      "gzip_bytes": 2052921,
+      "original_sha256": "e33b391dccb3c8920edf7e84e65054a44aafde9fdcfb4f3227c9d058298aef8e",
+      "gzip_sha256": "14d506a4931998f73a954bb8dd7a763edbe5eca52a769f92c507cbbbd159beb3",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0006\\poses.sdf",
+      "archive": "shards\\shard-0006\\poses.sdf.gz",
+      "original_bytes": 11975273,
+      "gzip_bytes": 1796998,
+      "original_sha256": "30508942bf1bb0d9105da0289d3f910c188e2b35216fe88196dda9e9e9049178",
+      "gzip_sha256": "62a55517f997b40ca570d2724bf5658812d6505c75564594c4bcb6e5ecae40f1",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0007\\poses.sdf",
+      "archive": "shards\\shard-0007\\poses.sdf.gz",
+      "original_bytes": 13216065,
+      "gzip_bytes": 1991579,
+      "original_sha256": "5c29505665f5abafffc331246c8583435b1b80c28c37a87fb1226d5788a0b18f",
+      "gzip_sha256": "1939f177de6332d77893d5052b775e5219f9d63d4aea27ab2397beeb6398c03a",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0008\\poses.sdf",
+      "archive": "shards\\shard-0008\\poses.sdf.gz",
+      "original_bytes": 13539323,
+      "gzip_bytes": 2039358,
+      "original_sha256": "f5c14866d99b0df212b072ac6a778da552182aca2b511b45964ff1060c667d43",
+      "gzip_sha256": "7441d86995a2f0e5ae670f652af029ea64357c52dfb4876ae5fc9881825d60b1",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4491
+    },
+    {
+      "source": "shards\\shard-0009\\poses.sdf",
+      "archive": "shards\\shard-0009\\poses.sdf.gz",
+      "original_bytes": 14655090,
+      "gzip_bytes": 2215979,
+      "original_sha256": "c454958efd3910cbb913507d385b878d53d7c21ed37e3e0aedaafc3512bc87b4",
+      "gzip_sha256": "10d64edf9435809936b314e31cb33ddeea2e831ecd4dc3e300beb1eff79a58d5",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0010\\poses.sdf",
+      "archive": "shards\\shard-0010\\poses.sdf.gz",
+      "original_bytes": 14378054,
+      "gzip_bytes": 2168693,
+      "original_sha256": "ed737dde0bef83a157b6d229686599587961ac01d9f69f58213907dbab342b4b",
+      "gzip_sha256": "08c28ddd5a12ae817dfbcb80fd6117db654c3a3a3415703ce4fe121f5e3b72b5",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0011\\poses.sdf",
+      "archive": "shards\\shard-0011\\poses.sdf.gz",
+      "original_bytes": 14760121,
+      "gzip_bytes": 2227953,
+      "original_sha256": "5fffd6402312b939d49ef021718a9d3ee1957a2299323d463dd0566134e94399",
+      "gzip_sha256": "7a0cd39b4d9e6971958f30c2c5905d78b77d1200709b91cf2406191e8aff004f",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0012\\poses.sdf",
+      "archive": "shards\\shard-0012\\poses.sdf.gz",
+      "original_bytes": 14967473,
+      "gzip_bytes": 2260508,
+      "original_sha256": "fd934eb831658fa40c685efaeb497feb311ea77f443fdc871491d9db3c126608",
+      "gzip_sha256": "f8c1e705e097fcb2cf820721b9d358884a02af9e62de3e6fa48a47cd0d49d0b4",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0013\\poses.sdf",
+      "archive": "shards\\shard-0013\\poses.sdf.gz",
+      "original_bytes": 15063890,
+      "gzip_bytes": 2276852,
+      "original_sha256": "800bfb48966fb99a9449a4ef565b3965014c7bd2851ef85c0f51a2e7f794d191",
+      "gzip_sha256": "3f49563b18ddc13d6d0010db92621541759dd8aa15dfd0515416c66e971156e9",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0014\\poses.sdf",
+      "archive": "shards\\shard-0014\\poses.sdf.gz",
+      "original_bytes": 15278303,
+      "gzip_bytes": 2309484,
+      "original_sha256": "8571801b27902a0ad0242d3fc9b420a73aa5e8babcdc1a0685a6bdf871116e3d",
+      "gzip_sha256": "628d6ff2ea403471829aedc8e87f934997c2861949c1df98e25f9d7c879b4490",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0015\\poses.sdf",
+      "archive": "shards\\shard-0015\\poses.sdf.gz",
+      "original_bytes": 15202736,
+      "gzip_bytes": 2298038,
+      "original_sha256": "c98aee15c599f399a2839ac54360fc6a914ad905b250d03a26fd2ef99d3d7a4e",
+      "gzip_sha256": "7ac5a833648dcc78f5c9554f74fe2af98e90e0c379a4471b3c4ab005910110cc",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0016\\poses.sdf",
+      "archive": "shards\\shard-0016\\poses.sdf.gz",
+      "original_bytes": 15122707,
+      "gzip_bytes": 2286666,
+      "original_sha256": "7196efea7b9f756a332bc35dc58548dd02b43771520bedd29e1ca82924bd083c",
+      "gzip_sha256": "0bd5153d2e573e5c80d6ae788517544199723538770d7017899a31883a9a287a",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0017\\poses.sdf",
+      "archive": "shards\\shard-0017\\poses.sdf.gz",
+      "original_bytes": 15046519,
+      "gzip_bytes": 2273485,
+      "original_sha256": "9199a3ab4e04705f037973fcceb878e2a658f0a5021b063fa9322961bdd2fc7d",
+      "gzip_sha256": "5a26936bca808b34b6479f93639df21a9b0d30d932a0bee069f1483e1aa49d47",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0018\\poses.sdf",
+      "archive": "shards\\shard-0018\\poses.sdf.gz",
+      "original_bytes": 15185295,
+      "gzip_bytes": 2295311,
+      "original_sha256": "8bd12ff83dd0f337171d20a10e16bafed9db2054f07e4c77ad263ee123976e2f",
+      "gzip_sha256": "db4f10a585821ffa9858ad687e75245a7ecedb0843cccf129bfd227d697be7e5",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0019\\poses.sdf",
+      "archive": "shards\\shard-0019\\poses.sdf.gz",
+      "original_bytes": 15079556,
+      "gzip_bytes": 2279082,
+      "original_sha256": "f6b628cc7717db24ad9a29b7263ecd2a86c57884c61befaaa080254ff0e4a530",
+      "gzip_sha256": "08fad7d2a1ad10b2dc3d15ecfae515c049517e8ce082781298ed2b2d724b4bb6",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0020\\poses.sdf",
+      "archive": "shards\\shard-0020\\poses.sdf.gz",
+      "original_bytes": 15319452,
+      "gzip_bytes": 2317456,
+      "original_sha256": "c05d3d9725d7f075263c629b23807f9235a79fb96a7cf0b8bd556ddda047c8de",
+      "gzip_sha256": "ff2f8d7bf7cb5f4349ff04744ce68ed229e9575e143bb9df9605aa038a9ae913",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0021\\poses.sdf",
+      "archive": "shards\\shard-0021\\poses.sdf.gz",
+      "original_bytes": 15039358,
+      "gzip_bytes": 2272048,
+      "original_sha256": "f208ef97ee94475cafa167d6970ed6d323ca0152b76747fb8f6a24655ace63a0",
+      "gzip_sha256": "6c5c5f3964e267e94aeeae69466a4cdd15d44fc59bb5d1aadfef3b4f091a3fa2",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0022\\poses.sdf",
+      "archive": "shards\\shard-0022\\poses.sdf.gz",
+      "original_bytes": 14590724,
+      "gzip_bytes": 2208005,
+      "original_sha256": "ee5886c75d47a8b61922389bd1055d881716977920a69bf5ad468e4980b7e5c9",
+      "gzip_sha256": "571e1e702ff2877a96af37219bcf94515cf3a88b0f9478fcf83e41de762b713f",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0023\\poses.sdf",
+      "archive": "shards\\shard-0023\\poses.sdf.gz",
+      "original_bytes": 12927133,
+      "gzip_bytes": 1939327,
+      "original_sha256": "37ba1d6760f6f7fd85e98ef4e9af10300c231e3e4de022d87a859991eb069b35",
+      "gzip_sha256": "65bcac7d80a03916044e57e0922a21386b88b8db983d84e33a7bc65132d4583f",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4491
+    },
+    {
+      "source": "shards\\shard-0024\\poses.sdf",
+      "archive": "shards\\shard-0024\\poses.sdf.gz",
+      "original_bytes": 13479998,
+      "gzip_bytes": 2022111,
+      "original_sha256": "b6b970cf80c9c7b2942257182b8d04aae8358b21e8ba2f98033f18c32f7ba0b6",
+      "gzip_sha256": "a24831fd16f46462101561403f1662f12c1247803ff8e59317018a38602c4f3f",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0025\\poses.sdf",
+      "archive": "shards\\shard-0025\\poses.sdf.gz",
+      "original_bytes": 13564664,
+      "gzip_bytes": 2031059,
+      "original_sha256": "20e21a89675dc75aea47e4b3620b075968610be18a1507d7ce1919b536f9fb86",
+      "gzip_sha256": "851bffd89743a2e0d6d00842ca61bbfa8163d75cc96be0e40d9e602e011e2a7b",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0026\\poses.sdf",
+      "archive": "shards\\shard-0026\\poses.sdf.gz",
+      "original_bytes": 11799727,
+      "gzip_bytes": 1759970,
+      "original_sha256": "e18b3f048734c4d7682e21c58c8c7fa485e0359d3b623c4563363261aefdc699",
+      "gzip_sha256": "52edf11236100c17a6dc98dad69556638273fe5dccec84c4964f4cc01f2a0f54",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0027\\poses.sdf",
+      "archive": "shards\\shard-0027\\poses.sdf.gz",
+      "original_bytes": 13814091,
+      "gzip_bytes": 2065462,
+      "original_sha256": "b2b7c0a1a9211b87e64764a59f1cb0ea83da4faa9f71b2ba9f8c2e7c0d8d0149",
+      "gzip_sha256": "eb69074132e63fe359d43777e79a9abd96fbe4341bce7c09c57f8f41fcf8c4a6",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0028\\poses.sdf",
+      "archive": "shards\\shard-0028\\poses.sdf.gz",
+      "original_bytes": 14660715,
+      "gzip_bytes": 2193365,
+      "original_sha256": "e4805aea82033be30c65463a1099a83835970d1de7994e721f3a6ac5fd73207c",
+      "gzip_sha256": "f26a7635cde08cd3dc8e663b7ff5954d2dc1c4e0a8aaefd28c501d8bde774f17",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0029\\poses.sdf",
+      "archive": "shards\\shard-0029\\poses.sdf.gz",
+      "original_bytes": 14292490,
+      "gzip_bytes": 2146396,
+      "original_sha256": "06fda4523f786c9d4ce4959b8d978c0e8a9f36527f29de939a2b466d7f899c8f",
+      "gzip_sha256": "6c814eb5ca041b7250012de33ab821a52f05b3507aab5b19e5fb33daaacc342a",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0030\\poses.sdf",
+      "archive": "shards\\shard-0030\\poses.sdf.gz",
+      "original_bytes": 15455185,
+      "gzip_bytes": 2337915,
+      "original_sha256": "0158507b284090bb317a3c49d0bddf09b8965d754b17924abb719cb264b2b822",
+      "gzip_sha256": "890709c74a289cbb51d8a4151a27f065fa5cf92f1a64dc9bbf8c5969f95b47be",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0031\\poses.sdf",
+      "archive": "shards\\shard-0031\\poses.sdf.gz",
+      "original_bytes": 14743202,
+      "gzip_bytes": 2227243,
+      "original_sha256": "ca61ddc020f7a0d6130efacdf94148a994caeef42fde5668b0d94a3b87448c03",
+      "gzip_sha256": "62313d05a8d1a1fc777b042652f124bcc8f9023eed8819ab20328ea6756ba5cf",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 4500
+    },
+    {
+      "source": "shards\\shard-0032\\poses.sdf",
+      "archive": "shards\\shard-0032\\poses.sdf.gz",
+      "original_bytes": 8104546,
+      "gzip_bytes": 1221849,
+      "original_sha256": "a6ee143f04d8c14a3b37df951cf021d873e323a901ef03ebb0bbb794429b3a45",
+      "gzip_sha256": "d75700e76fb2d625ba6e1af83d5163e3b4d7f2125d10ce24f37f504ca7e7dfef",
+      "decompressed_sha256_verified": true,
+      "RDKit_records_verified": 2511
+    }
+  ]
+}

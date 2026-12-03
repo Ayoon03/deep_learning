@@ -1,0 +1,8 @@
+{
+  "status": "stopped",
+  "pid": 23936,
+  "mode": "rescore_e16",
+  "started_utc": "2026-12-02T08:58:54.125307+00:00",
+  "reason": "Command '['C:\\\\Users\\\\DS\\\\deep-learning\\\\기말 과제\\\\experiment\\\\admet_ai\\\\.venv\\\\Scripts\\\\python.exe', 'C:\\\\Users\\\\DS\\\\deep-learning\\\\기말 과제\\\\experiment\\\\docking_full\\\\run_with_progress.py']' returned non-zero exit status 1.",
+  "updated_utc": "2026-12-02T10:16:38.034656+00:00"
+}

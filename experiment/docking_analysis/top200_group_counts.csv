@@ -1,0 +1,5 @@
+﻿cutoff,unique_structures,original_ID_aliases,n_activity_only,n_both,n_similarity_only,affinity_at_rank200,affinity_best
+0.5,200,203,167,23,10,-11.02426,-14.49064
+0.7,200,201,152,35,13,-10.7223,-13.96476
+0.8,200,200,142,40,18,-10.50599,-13.96476
+0.8034,200,200,142,40,18,-10.49254,-13.96476

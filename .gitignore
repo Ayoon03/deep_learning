@@ -98,3 +98,10 @@
 /experiment/admet_ai_full/supervisor_heartbeat.json
 /experiment/admet_ai_full/notification_status.json
 /experiment/admet_ai_full/pipeline_status.json
+
+# Phase 2: retain completed shard archives and final result tables.
+# The uncompressed combined output is exactly reproducible by concatenation.
+/experiment/docking_full/all_poses.sdf
+!/experiment/docking_full/shards/shard-*/poses.sdf.gz
+!/experiment/docking_full/shards/shard-*/results.parquet
+/experiment/docking_full/pause_checkpoint.json

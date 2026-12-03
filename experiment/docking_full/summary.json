@@ -1,0 +1,188 @@
+{
+  "complete": true,
+  "statistical_unit": "One top-1 pose per unique prepared structure; aliases and other poses not treated as independent",
+  "top1_order": "CNNscore",
+  "groups": {
+    "all_unique": {
+      "input_structures": 16279,
+      "successful_structures": 16276,
+      "failed_structures": 3,
+      "scores": {
+        "affinity": {
+          "n": 16276,
+          "min": -13.96476,
+          "p01": -10.8313325,
+          "p05": -10.022807499999999,
+          "p25": -9.00426,
+          "median": -8.284635000000002,
+          "p75": -7.52075,
+          "p95": -6.3171,
+          "p99": -5.0946175,
+          "max": 6.41021,
+          "mean": -8.232915356352914,
+          "std": 1.1608024198039262
+        },
+        "CNNscore": {
+          "n": 16276,
+          "min": 0.0049685081,
+          "p01": 0.188575275225,
+          "p05": 0.282194189725,
+          "p25": 0.5648486018,
+          "median": 0.79215434195,
+          "p75": 0.9166042805,
+          "p95": 0.976025298225,
+          "p99": 0.987829178575,
+          "max": 0.9978529215,
+          "mean": 0.7243843078522056,
+          "std": 0.22451217594301687
+        },
+        "CNNaffinity": {
+          "n": 16276,
+          "min": 2.2771987915,
+          "p01": 4.36018764975,
+          "p05": 5.285448193575,
+          "p25": 6.383331894875,
+          "median": 6.9967403412,
+          "p75": 7.456746101375,
+          "p95": 7.922434449175,
+          "p99": 8.206872463225,
+          "max": 8.7785701752,
+          "mean": 6.846593484110507,
+          "std": 0.838174205049752
+        }
+      },
+      "spearman": {
+        "n": 16276,
+        "affinity_vs_CNNscore": -0.14657478408338812,
+        "negative_affinity_vs_CNNscore": 0.14657478408338812
+      },
+      "poses_per_successful_structure": {
+        "9": 16276
+      }
+    },
+    "primary": {
+      "input_structures": 14169,
+      "successful_structures": 14166,
+      "failed_structures": 3,
+      "scores": {
+        "affinity": {
+          "n": 14166,
+          "min": -13.96476,
+          "p01": -10.874637,
+          "p05": -10.0536125,
+          "p25": -9.035055,
+          "median": -8.31531,
+          "p75": -7.5582375,
+          "p95": -6.3190574999999995,
+          "p99": -5.0279099999999985,
+          "max": -0.53415,
+          "mean": -8.263078804884936,
+          "std": 1.1670393375689418
+        },
+        "CNNscore": {
+          "n": 14166,
+          "min": 0.0049685081,
+          "p01": 0.18730850292,
+          "p05": 0.28329779955,
+          "p25": 0.5730225444,
+          "median": 0.80155724285,
+          "p75": 0.921015903325,
+          "p95": 0.97663396595,
+          "p99": 0.988100308195,
+          "max": 0.9978529215,
+          "mean": 0.7306129797088169,
+          "std": 0.22414824140243764
+        },
+        "CNNaffinity": {
+          "n": 14166,
+          "min": 2.2771987915,
+          "p01": 4.3432653903950005,
+          "p05": 5.308940172225,
+          "p25": 6.430602669725,
+          "median": 7.02593803405,
+          "p75": 7.466840624825,
+          "p95": 7.933020830175,
+          "p99": 8.226043415085,
+          "max": 8.7785701752,
+          "mean": 6.872975559317415,
+          "std": 0.834797643363234
+        }
+      },
+      "spearman": {
+        "n": 14166,
+        "affinity_vs_CNNscore": -0.13045305119373443,
+        "negative_affinity_vs_CNNscore": 0.13045305119373443
+      },
+      "poses_per_successful_structure": {
+        "9": 14166
+      }
+    },
+    "similarity_control": {
+      "input_structures": 4943,
+      "successful_structures": 4943,
+      "failed_structures": 0,
+      "scores": {
+        "affinity": {
+          "n": 4943,
+          "min": -11.72345,
+          "p01": -10.5472762,
+          "p05": -9.855971,
+          "p25": -9.01127,
+          "median": -8.40046,
+          "p75": -7.68333,
+          "p95": -6.576682000000004,
+          "p99": -5.7885384,
+          "max": 6.41021,
+          "mean": -8.320021472789804,
+          "std": 1.0208027448827681
+        },
+        "CNNscore": {
+          "n": 4943,
+          "min": 0.1137967706,
+          "p01": 0.22685204866,
+          "p05": 0.31652200821,
+          "p25": 0.61137768625,
+          "median": 0.8341374993,
+          "p75": 0.9401731789,
+          "p95": 0.98267767433,
+          "p99": 0.9901706290319999,
+          "max": 0.9978529215,
+          "mean": 0.7564977505489178,
+          "std": 0.2176847020030052
+        },
+        "CNNaffinity": {
+          "n": 4943,
+          "min": 3.4746952057,
+          "p01": 4.7752431678719995,
+          "p05": 5.48056507115,
+          "p25": 6.5330467224,
+          "median": 7.2271122932,
+          "p75": 7.70922970775,
+          "p95": 8.09570035931,
+          "p99": 8.34309366229,
+          "max": 8.7484006882,
+          "mean": 7.058701576551367,
+          "std": 0.8317053312685057
+        }
+      },
+      "spearman": {
+        "n": 4943,
+        "affinity_vs_CNNscore": -0.2786507832491149,
+        "negative_affinity_vs_CNNscore": 0.2786507832491149
+      },
+      "poses_per_successful_structure": {
+        "9": 4943
+      }
+    }
+  },
+  "groups_overlap": true,
+  "cohort_comparison_note": "Shared structures are included in each named cohort; cohorts are not independent samples",
+  "score_directions": {
+    "affinity": "lower is preferred; kcal/mol",
+    "CNNscore": "higher is preferred",
+    "CNNaffinity": "higher is preferred; predicted pK"
+  },
+  "final_ID_set_verified": true,
+  "merged_SDF_and_pose_table_verified": true,
+  "updated_utc": "2026-12-02T21:17:07.722751+00:00"
+}

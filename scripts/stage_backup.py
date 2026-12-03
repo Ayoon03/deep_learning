@@ -10,11 +10,12 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 
 def main():
-    phase1 = '# Phase 1:' in (ROOT/'.gitignore').read_text(encoding='utf-8')
-    if not phase1:
+    policy = (ROOT/'.gitignore').read_text(encoding='utf-8')
+    phase = 2 if '# Phase 2:' in policy else 1 if '# Phase 1:' in policy else 0
+    if not phase:
         subprocess.run([sys.executable, str(ROOT/'scripts/prepare_git_audit.py')], cwd=ROOT, check=True)
-    # Phase 1 never reopens excluded live docking data or re-adds progress.json.
-    # Historical excluded hashes stay intact; new hashes come from Git blobs.
+    # Keep historical excluded hashes; phase-specific package audits validate
+    # the data. Never reopen ignored runtime files or re-add progress.json.
     subprocess.run(['git', 'add', '.'], cwd=ROOT, check=True)
     ignored_staged = subprocess.check_output(['git','ls-files','-ci','--exclude-standard','-z'],cwd=ROOT)
     if ignored_staged:
@@ -53,7 +54,7 @@ def main():
         manifest_source='Git index blobs captured by stage_backup.py; live working files may already differ',
         staged_manifest_entries=len(rows),
         staged_measured_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
-        phase1=phase1,
+        phase1=(phase==1),phase=phase,
         local_size_note='local_bytes_excluding_git and measured_utc describe the earlier disk inventory; staged counts and bytes are current')
     report_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     subprocess.run(['git','add','--','backup_audit'],cwd=ROOT,check=True)

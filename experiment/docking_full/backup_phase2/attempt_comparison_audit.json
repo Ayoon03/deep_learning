@@ -1,0 +1,706 @@
+{
+  "all_final_poses_match_original_source": true,
+  "selected_source_records": 146484,
+  "source_mapping": [
+    {
+      "shard": "shard-0000",
+      "original_file": "shards/shard-0000/attempt-000/poses.sdf",
+      "selected_records_verified": 4491
+    },
+    {
+      "shard": "shard-0000",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 9
+    },
+    {
+      "shard": "shard-0001",
+      "original_file": "shards/shard-0001/attempt-000/poses.sdf",
+      "selected_records_verified": 4455
+    },
+    {
+      "shard": "shard-0001",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 36
+    },
+    {
+      "shard": "shard-0002",
+      "original_file": "shards/shard-0002/attempt-000/poses.sdf",
+      "selected_records_verified": 4464
+    },
+    {
+      "shard": "shard-0002",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 36
+    },
+    {
+      "shard": "shard-0003",
+      "original_file": "shards/shard-0003/attempt-000/poses.sdf",
+      "selected_records_verified": 4464
+    },
+    {
+      "shard": "shard-0003",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 36
+    },
+    {
+      "shard": "shard-0004",
+      "original_file": "shards/shard-0004/attempt-000/poses.sdf",
+      "selected_records_verified": 4491
+    },
+    {
+      "shard": "shard-0004",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 9
+    },
+    {
+      "shard": "shard-0005",
+      "original_file": "shards/shard-0005/attempt-000/poses.sdf",
+      "selected_records_verified": 4464
+    },
+    {
+      "shard": "shard-0005",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 36
+    },
+    {
+      "shard": "shard-0006",
+      "original_file": "shards/shard-0006/attempt-000/poses.sdf",
+      "selected_records_verified": 4455
+    },
+    {
+      "shard": "shard-0006",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 45
+    },
+    {
+      "shard": "shard-0007",
+      "original_file": "shards/shard-0007/attempt-000/poses.sdf",
+      "selected_records_verified": 4482
+    },
+    {
+      "shard": "shard-0007",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 18
+    },
+    {
+      "shard": "shard-0008",
+      "original_file": "shards/shard-0008/attempt-000/poses.sdf",
+      "selected_records_verified": 4455
+    },
+    {
+      "shard": "shard-0008",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 36
+    },
+    {
+      "shard": "shard-0009",
+      "original_file": "shards/shard-0009/attempt-000/poses.sdf",
+      "selected_records_verified": 4491
+    },
+    {
+      "shard": "shard-0009",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 9
+    },
+    {
+      "shard": "shard-0010",
+      "original_file": "shards/shard-0010/attempt-000/poses.sdf",
+      "selected_records_verified": 4500
+    },
+    {
+      "shard": "shard-0011",
+      "original_file": "shards/shard-0011/attempt-000/poses.sdf",
+      "selected_records_verified": 4482
+    },
+    {
+      "shard": "shard-0011",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 18
+    },
+    {
+      "shard": "shard-0012",
+      "original_file": "shards/shard-0012/attempt-000/poses.sdf",
+      "selected_records_verified": 4473
+    },
+    {
+      "shard": "shard-0012",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 27
+    },
+    {
+      "shard": "shard-0013",
+      "original_file": "shards/shard-0013/attempt-000/poses.sdf",
+      "selected_records_verified": 4482
+    },
+    {
+      "shard": "shard-0013",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 18
+    },
+    {
+      "shard": "shard-0014",
+      "original_file": "shards/shard-0014/attempt-000/poses.sdf",
+      "selected_records_verified": 4446
+    },
+    {
+      "shard": "shard-0014",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 54
+    },
+    {
+      "shard": "shard-0015",
+      "original_file": "shards/shard-0015/attempt-000/poses.sdf",
+      "selected_records_verified": 4446
+    },
+    {
+      "shard": "shard-0015",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 54
+    },
+    {
+      "shard": "shard-0016",
+      "original_file": "shards/shard-0016/attempt-000/poses.sdf",
+      "selected_records_verified": 4491
+    },
+    {
+      "shard": "shard-0016",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 9
+    },
+    {
+      "shard": "shard-0017",
+      "original_file": "shards/shard-0017/attempt-000/poses.sdf",
+      "selected_records_verified": 4482
+    },
+    {
+      "shard": "shard-0017",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 18
+    },
+    {
+      "shard": "shard-0018",
+      "original_file": "shards/shard-0018/attempt-000/poses.sdf",
+      "selected_records_verified": 3123
+    },
+    {
+      "shard": "shard-0018",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 18
+    },
+    {
+      "shard": "shard-0018",
+      "original_file": "shards/shard-0018/attempt-000_a/poses.sdf",
+      "selected_records_verified": 675
+    },
+    {
+      "shard": "shard-0018",
+      "original_file": "shards/shard-0018/attempt-000_b/poses.sdf",
+      "selected_records_verified": 684
+    },
+    {
+      "shard": "shard-0019",
+      "original_file": "shards/shard-0019/attempt-000/poses.sdf",
+      "selected_records_verified": 4482
+    },
+    {
+      "shard": "shard-0019",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 18
+    },
+    {
+      "shard": "shard-0020",
+      "original_file": "shards/shard-0020/attempt-000/poses.sdf",
+      "selected_records_verified": 4437
+    },
+    {
+      "shard": "shard-0020",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 63
+    },
+    {
+      "shard": "shard-0021",
+      "original_file": "shards/shard-0021/attempt-000/poses.sdf",
+      "selected_records_verified": 4473
+    },
+    {
+      "shard": "shard-0021",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 27
+    },
+    {
+      "shard": "shard-0022",
+      "original_file": "shards/shard-0022/attempt-000/poses.sdf",
+      "selected_records_verified": 4491
+    },
+    {
+      "shard": "shard-0022",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 9
+    },
+    {
+      "shard": "shard-0023",
+      "original_file": "shards/shard-0023/attempt-000/poses.sdf",
+      "selected_records_verified": 4482
+    },
+    {
+      "shard": "shard-0023",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 9
+    },
+    {
+      "shard": "shard-0024",
+      "original_file": "shards/shard-0024/attempt-000/poses.sdf",
+      "selected_records_verified": 4482
+    },
+    {
+      "shard": "shard-0024",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 18
+    },
+    {
+      "shard": "shard-0025",
+      "original_file": "shards/shard-0025/attempt-000/poses.sdf",
+      "selected_records_verified": 4437
+    },
+    {
+      "shard": "shard-0025",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 63
+    },
+    {
+      "shard": "shard-0026",
+      "original_file": "shards/shard-0026/attempt-000/poses.sdf",
+      "selected_records_verified": 4491
+    },
+    {
+      "shard": "shard-0026",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 9
+    },
+    {
+      "shard": "shard-0027",
+      "original_file": "shards/shard-0027/attempt-000/poses.sdf",
+      "selected_records_verified": 4473
+    },
+    {
+      "shard": "shard-0027",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 27
+    },
+    {
+      "shard": "shard-0028",
+      "original_file": "shards/shard-0028/attempt-000/poses.sdf",
+      "selected_records_verified": 4428
+    },
+    {
+      "shard": "shard-0028",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 72
+    },
+    {
+      "shard": "shard-0029",
+      "original_file": "shards/shard-0029/attempt-000/poses.sdf",
+      "selected_records_verified": 4464
+    },
+    {
+      "shard": "shard-0029",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 36
+    },
+    {
+      "shard": "shard-0030",
+      "original_file": "shards/shard-0030/attempt-000/poses.sdf",
+      "selected_records_verified": 4473
+    },
+    {
+      "shard": "shard-0030",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 27
+    },
+    {
+      "shard": "shard-0031",
+      "original_file": "shards/shard-0031/attempt-000/poses.sdf",
+      "selected_records_verified": 4473
+    },
+    {
+      "shard": "shard-0031",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 27
+    },
+    {
+      "shard": "shard-0032",
+      "original_file": "shards/shard-0032/attempt-000/poses.sdf",
+      "selected_records_verified": 2502
+    },
+    {
+      "shard": "shard-0032",
+      "original_file": "benchmark/rescore_e16/poses.sdf",
+      "selected_records_verified": 9
+    }
+  ],
+  "attempts": [
+    {
+      "source": "shards\\shard-0000\\attempt-000\\poses.sdf",
+      "sha256": "6d70ad2fbbe625f1f7f3f823d191cfd18069fcd6f3a5bd69c38946b7ac1dd874",
+      "bytes": 12877771,
+      "matched_final_records": 4491,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0001\\attempt-000\\poses.sdf",
+      "sha256": "3ce393d1f41c9a952c090deb8ac0777abfa5e15e61f37e637d3ff4a8da4fb1a2",
+      "bytes": 12964303,
+      "matched_final_records": 4455,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0002\\attempt-000\\poses.sdf",
+      "sha256": "4c8695db682dedd5f6870213bc8e2afbb22d3a0580040d801b5236a636a24cf2",
+      "bytes": 13236492,
+      "matched_final_records": 4464,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0003\\attempt-000\\poses.sdf",
+      "sha256": "67cddf8c350fabfbad52194b9a7284a4c59bdc8593bf7951d0c9e9364271215b",
+      "bytes": 13305599,
+      "matched_final_records": 4464,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0004\\attempt-000\\poses.sdf",
+      "sha256": "c36576497759f8a732d1bea37aaa7a34eb4959630e9589e76cb7a74e4bd13a80",
+      "bytes": 13575862,
+      "matched_final_records": 4491,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0005\\attempt-000\\poses.sdf",
+      "sha256": "41c924a201632590dc61afd41dcc201569eaee1937fbfb812bcbfaa465d27cb3",
+      "bytes": 13062830,
+      "matched_final_records": 4464,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0006\\attempt-000\\poses.sdf",
+      "sha256": "de220653f54271a3818c9be9c34c9b65e6312474e68fa75ce5f9c164e7153f12",
+      "bytes": 11464118,
+      "matched_final_records": 4455,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0007\\attempt-000\\poses.sdf",
+      "sha256": "f798f56103195948719ef2382a9b23eded94f8837ff99464f368da0a0c5ef954",
+      "bytes": 12746022,
+      "matched_final_records": 4482,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0008\\attempt-000\\poses.sdf",
+      "sha256": "2dd035e76f14bfa443c3b9f1c3f29e4f97314bda9a6b3670a6cb6621b21639d5",
+      "bytes": 13036232,
+      "matched_final_records": 4455,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0009\\attempt-000\\poses.sdf",
+      "sha256": "d2d80315c5e9087054bd5105c7057e0a94757a0b1cca6900756e096b06b07b86",
+      "bytes": 14182788,
+      "matched_final_records": 4491,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0010\\attempt-000\\poses.sdf",
+      "sha256": "362518c977014e972ee045beed69a7e28de604e5e55cb95c1f778b9ad1dc3dd0",
+      "bytes": 13939124,
+      "matched_final_records": 4500,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0011\\attempt-000\\poses.sdf",
+      "sha256": "a6be739cfc73dc2f4398347d739ed9225c7b0c45472f23b78ed15ee2d6e87cdb",
+      "bytes": 14247965,
+      "matched_final_records": 4482,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0012\\attempt-000\\poses.sdf",
+      "sha256": "07d89c6036f222d63062d683a0a29432904e3c45484fe26473be98b636f55e53",
+      "bytes": 14441610,
+      "matched_final_records": 4473,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0013\\attempt-000\\poses.sdf",
+      "sha256": "3353c56dd280985b9f9670ca746fe6896ea69a3729e1b9490f00add6dea476cf",
+      "bytes": 14547893,
+      "matched_final_records": 4482,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0014\\attempt-000\\poses.sdf",
+      "sha256": "4872090ad76ab6bedddacf75dfd4db7afb62d32bce3b2cda4d93e410ea608301",
+      "bytes": 14660766,
+      "matched_final_records": 4446,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0015\\attempt-000\\poses.sdf",
+      "sha256": "b97cfb8027b49f60a774ee7311112cb884ae50cb396727ec5bf882434a919b68",
+      "bytes": 14580186,
+      "matched_final_records": 4446,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0016\\attempt-000\\poses.sdf",
+      "sha256": "4731ec6a8299115f7c2403347bb4232ec08ecf652fa97a424691db2b75d111fa",
+      "bytes": 14641441,
+      "matched_final_records": 4491,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0017\\attempt-000\\poses.sdf",
+      "sha256": "3b42362f42e5b25c48fa015b60974a426664efac7f1c65aea9fa9f72d8ca0001",
+      "bytes": 14537973,
+      "matched_final_records": 4482,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0018\\attempt-000\\poses.sdf",
+      "sha256": "d88e3e97b620e830b032d0ee4d5d65a15b8a879fa8d254168c4f13182baf111c",
+      "bytes": 10264576,
+      "matched_final_records": 3130,
+      "unmatched_complete_records": 1,
+      "trailing_fragment_bytes": 641,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": false,
+      "preserved_exception": {
+        "source": "shards\\shard-0018\\attempt-000\\poses.sdf",
+        "archive": "backup_phase2\\attempt_exceptions\\shard-0018__attempt-000.sdf.gz",
+        "original_bytes": 10264576,
+        "gzip_bytes": 1593276,
+        "original_sha256": "d88e3e97b620e830b032d0ee4d5d65a15b8a879fa8d254168c4f13182baf111c",
+        "gzip_sha256": "8d37c2e3bc05a7f72d75961adbcb2120005010d83769795923d900af0441247c",
+        "decompressed_sha256_verified": true
+      }
+    },
+    {
+      "source": "shards\\shard-0018\\attempt-000_a\\poses.sdf",
+      "sha256": "d2fe6335e930a616ca92c11dfafef672586453619ec27573f7fad93b65766d4e",
+      "bytes": 2199606,
+      "matched_final_records": 675,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0018\\attempt-000_b\\poses.sdf",
+      "sha256": "b2fe77787894b3bccf85c90dae7a6220900ac381e9b6acdf9e39a7ed421eedf9",
+      "bytes": 2224514,
+      "matched_final_records": 684,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0019\\attempt-000\\poses.sdf",
+      "sha256": "6f4bc281014d080c08565a3ea9d235af5f8fbee11f4bce2fb24a63491bf17138",
+      "bytes": 14562884,
+      "matched_final_records": 4482,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0020\\attempt-000\\poses.sdf",
+      "sha256": "2a4b37a7c6dc281b1bb6a5ecd37757252df8f8d69453d53b18bc6a2eff580e22",
+      "bytes": 14646068,
+      "matched_final_records": 4437,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0021\\attempt-000\\poses.sdf",
+      "sha256": "7f9fc49d1c6aaabbc5d666e2fd5b17868bd56b92b13b75966e5dce0db0298e01",
+      "bytes": 14498233,
+      "matched_final_records": 4473,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0022\\attempt-000\\poses.sdf",
+      "sha256": "2a9ffd27501884f19d9cda06c8ee7308696079b3b0c54089ee2229668989e158",
+      "bytes": 14122373,
+      "matched_final_records": 4491,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0023\\attempt-000\\poses.sdf",
+      "sha256": "9dba1469d9e3b1f563efcb90b7b2227e2cd559852c950d6e1058aec6768bd581",
+      "bytes": 12502522,
+      "matched_final_records": 4482,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0024\\attempt-000\\poses.sdf",
+      "sha256": "07cef39888ae2fceae4bb7897c54d307a0a557d1aab79fbb3154254a3078bb14",
+      "bytes": 13009541,
+      "matched_final_records": 4482,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0025\\attempt-000\\poses.sdf",
+      "sha256": "b3f6e4060238c9d2f9e3ff54a3f860fde7794c3d5bfa1db125b5cf7029ec3479",
+      "bytes": 12947867,
+      "matched_final_records": 4437,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0026\\attempt-000\\poses.sdf",
+      "sha256": "b0b03852f029e0ab1e7b0e4471426a297b5b2ada4ec5e058d5c80ef66f5f3972",
+      "bytes": 11404591,
+      "matched_final_records": 4491,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0027\\attempt-000\\poses.sdf",
+      "sha256": "3a474f07a65022e595911ffe5a5bae13e9666c0445e05ab5e39413bf7d42fda7",
+      "bytes": 13318545,
+      "matched_final_records": 4473,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0028\\attempt-000\\poses.sdf",
+      "sha256": "51c0542636edabb1e528d5726613ab7ffeaa619100a8e7c812fee111e2a3406e",
+      "bytes": 13968911,
+      "matched_final_records": 4428,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0029\\attempt-000\\poses.sdf",
+      "sha256": "552724c27e5cddd87f3a8c37594e4e17874e303b69adfbe64784f37541640bef",
+      "bytes": 13754433,
+      "matched_final_records": 4464,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0030\\attempt-000\\poses.sdf",
+      "sha256": "dd009aa42529cd1b31c5ae400ce39b36560f3702ff16bcb740a4392a97ec0ba8",
+      "bytes": 14891056,
+      "matched_final_records": 4473,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0031\\attempt-000\\poses.sdf",
+      "sha256": "1eb80df5401a671a843d24f5a85a3a6f2bd4464708ad22aee9011542db3cd808",
+      "bytes": 14221436,
+      "matched_final_records": 4473,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    },
+    {
+      "source": "shards\\shard-0032\\attempt-000\\poses.sdf",
+      "sha256": "ebe8acccf242f656dc0d6e7d8954a34f0f8bf1f1ecbb6ec42723d17657ab33d1",
+      "bytes": 7843240,
+      "matched_final_records": 2502,
+      "unmatched_complete_records": 0,
+      "trailing_fragment_bytes": 0,
+      "comparison": "Exact SDF record bytes after CRLF-to-LF normalization; multiplicity respected",
+      "duplicate_content_only": true
+    }
+  ],
+  "nonidentical_attempts_preserved": 1,
+  "all_poses_sdf_is_exact_shard_concatenation": true,
+  "all_poses_sha256": "5d5c3c96e0700cd1ae05ce922cd333ea18842b7b6c46d854457dca9e24e7223e",
+  "originals_deleted": false
+}

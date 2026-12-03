@@ -1,0 +1,22 @@
+{
+  "repaired_utc": "2026-12-02T11:54:58.933765+00:00",
+  "cause": "Transient Docker/Windows bind-mount OSError errno 61 in progress output reader",
+  "fix": "Non-fatal progress reads/writes; retry transient write errors; persistent final-receipt failures remain visible",
+  "original_checkpoint_sha256": "70494f5a787479e49a651123cb00bb4eb5e92a3440c1187e5f110d5112fcc1a3",
+  "migrated_checkpoint_sha256": "7489931c961823c978b72e0e7304d18a2952ad6f950cc65ba74faaed8eda4b06",
+  "changed_core_file": "container_job.py",
+  "old_code_sha256": "6c71a7377da7cf5324dfc8d77b914d803c457ce76c016ca74297aa3ac400bf39",
+  "new_code_sha256": "4c13bdc576e04f94c215137e7d0336d01b236cfe4ce8812e7f4839735862f00e",
+  "gnina_command_AST_unchanged": true,
+  "all_other_core_code_unchanged": true,
+  "source_inputs_unchanged": true,
+  "committed_shard_hashes_verified": 20,
+  "recovered_structures": 493,
+  "recovered_poses": 4437,
+  "recovered_output_sha256": "2a4b37a7c6dc281b1bb6a5ecd37757252df8f8d69453d53b18bc6a2eff580e22",
+  "original_gnina_exit_status_known": false,
+  "one_job_timing_is_estimated": true,
+  "estimated_job_seconds": 3369.908994,
+  "observer_error_injection_tests_passed": true,
+  "test_script_sha256": "16358619ed71b24a7e303fbf90ec01458dc2da646b744b01bb1b84976de8e672"
+}

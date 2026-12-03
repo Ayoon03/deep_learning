@@ -47,7 +47,7 @@ def main():
     stop=threading.Event();thread=threading.Thread(target=watch,args=(stop,),daemon=True);thread.start()
     failed=None
     try:
-        subprocess.run([sys.executable,str(BASE/'run_full.py')],check=True,cwd=PROJECT)
+        subprocess.run([sys.executable,str(BASE/'run_with_progress.py')],check=True,cwd=PROJECT)
         state.update(status='summarizing',updated_utc=utc());write(BASE/'pipeline_status.json',state)
         subprocess.run([sys.executable,str(BASE/'summarize_docking.py')],check=True,cwd=PROJECT)
         audit=read(BASE/'completion_audit.json');validation=read(BASE/'summary_validation.json')

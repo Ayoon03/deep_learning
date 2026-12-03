@@ -1,0 +1,25 @@
+{
+  "complete": true,
+  "created_utc": "2026-12-03T06:22:40.611710+00:00",
+  "input_records": 16276,
+  "preparation_records": 16279,
+  "attempts_history_lossless": true,
+  "all_original_files_preserved": true,
+  "input_multi_sdf_sha256": "fd80cc26afa30f82b8c3d4a4a5b32b14f4a4e1d431fdb73c0f4cebace389e3c2",
+  "original_preparation_fields_preserved_in": "source_json_utf8",
+  "output_sha256": {
+    "backup_phase2\\attempt_comparison_audit.json": "f9036d1fd8847243039a711007f64745678559544ac3977885d96cdf77fa8f83",
+    "backup_phase2\\compression_audit.json": "fea63108ddbd2bc6fec8de1e7958e726e2c06faea8367f4e511deadc64e26520",
+    "backup_phase2\\failed_IDs_and_reasons.csv": "4939d3f42958ccc77606fa03bcc8b654c33dc6cb5dbf0f9c7d7191425c5ad3a0",
+    "backup_phase2\\input_ID_reconciliation.json": "21ca428b6fd8d8819bb5127057e110d5e398b360ca20e9a9a1be5db2be227c0c",
+    "backup_phase2\\input_ID_reconciliation.parquet": "e47f43628ceb6a5d9aaecd9cda2adf16d04316bd226c34eb36460e93d50cad16",
+    "backup_phase2\\preparation_with_attempts.parquet": "eba65f889f4aa53223f409cccc5ebfbead7cf4af289da70e86760945582d3b7a",
+    "backup_phase2\\prepared_inputs.sdf": "fd80cc26afa30f82b8c3d4a4a5b32b14f4a4e1d431fdb73c0f4cebace389e3c2",
+    "backup_phase2\\prepared_inputs_index.parquet": "f040157dda4f166535de1faa39dd85d4a39f7a4d29b84b24462545690fc5f3d1",
+    "backup_phase2\\attempt_exceptions\\shard-0018__attempt-000.sdf.gz": "8d37c2e3bc05a7f72d75961adbcb2120005010d83769795923d900af0441247c"
+  },
+  "immutable_source_audits": {
+    "completion_audit.json": "42d7445f3f7466ae69c84c464e7826c3fb9a123364364b48d4cd00c6f337bc38",
+    "summary_validation.json": "934664e57a5429180283cbe2b4a60092f89c8bda1d4387df0549d8fe9c0b6af1"
+  }
+}

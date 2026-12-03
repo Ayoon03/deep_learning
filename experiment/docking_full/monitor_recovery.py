@@ -5,10 +5,22 @@ Docker-written heartbeat. Reads/writes here retry sharing violations. This helpe
 never changes a docking input, result, checkpoint, or running GNINA process.
 """
 from pathlib import Path
-import argparse,datetime,json,msvcrt,os,time,traceback
+import argparse,collections,datetime,json,msvcrt,os,time,traceback
 
 BASE=Path(__file__).resolve().parent
+_pose_cache={}
 def utc():return datetime.datetime.now(datetime.timezone.utc)
+
+def complete_pose_groups(path,exit_code):
+    """Progress only: interrupted groups require all nine complete SDF records."""
+    info=path.stat();key=(info.st_mtime_ns,info.st_size,exit_code)
+    cached=_pose_cache.get(str(path))
+    if cached and cached[0]==key:return cached[1]
+    text=path.read_text(encoding='utf-8',errors='replace')
+    counts=collections.Counter(b.strip().splitlines()[0] for b in text.split('$$$$')[:-1] if b.strip())
+    result={name for name,count in counts.items() if count>=9 or exit_code==0}
+    _pose_cache[str(path)]=(key,result)
+    return result
 
 def read_retry(path):
     last=None
@@ -39,7 +51,17 @@ def snapshot():
     now=utc();shards=state['shards'];seen=hb.get('output_ligand_names_seen',0)
     # A shard already committed during the read sequence must not be counted twice.
     if active.get('shard',-1)<len(shards):seen=0
-    estimated=min(state['total_units'],state['completed_units']+seen)
+    retained=set()
+    if active.get('folder') and active.get('shard',-1)>=len(shards):
+        active_folder=BASE/active['folder']
+        for output in active_folder.parent.glob('attempt-*/poses.sdf'):
+            if output.parent==active_folder:continue
+            receipt=output.parent/'run.json'
+            if receipt.exists():
+                try:retained.update(complete_pose_groups(output,read_retry(receipt).get('exit_code',-999)))
+                except (OSError,ValueError):pass
+    # Resumed subjobs contain only unresolved IDs, so prior valid groups are disjoint.
+    estimated=min(state['total_units'],state['completed_units']+len(retained)+seen)
     age=(now-datetime.datetime.fromisoformat(hb['updated_utc'])).total_seconds() if hb.get('updated_utc') else None
     recent=shards[-5:]
     count=sum(r['success']-r.get('reused_benchmark_units',0) for r in recent)
@@ -55,10 +77,11 @@ def snapshot():
         completed_shards=len(shards),total_shards=state['total_shards'],active_job=active.get('folder'),
         current_job_output_names_seen=seen,current_job_expected_inputs=hb.get('expected_inputs'),
         current_job_seconds=hb.get('elapsed_seconds'),heartbeat_age_seconds=age,
+        retained_current_shard_from_previous_attempts=len(retained),
         approx_processed_or_in_progress_units=estimated,approx_progress_percent=100*estimated/state['total_units'],
         recent_seconds_per_molecule=seconds_per,estimated_remaining_seconds=eta,
         estimated_completion_utc=(now+datetime.timedelta(seconds=eta)).isoformat() if eta else None,
-        ETA_basis='Last 5 committed shards, excluding reused benchmark units; current output names are provisional; preparation failures/retries and molecular complexity affect estimate',
+        ETA_basis='Last 5 committed shards, excluding reused benchmark units; prior complete groups in resumed shard included; current output names are provisional; preparation failures/retries and molecular complexity affect estimate',
         selected_mode=state['mode']['name'],updated_utc=now.isoformat(),monitor='recovered_retrying_file_access')
 
 def main():

@@ -1,0 +1,26 @@
+{
+  "resume_authorized_utc": "2026-12-02T08:58:53.735547+00:00",
+  "user_requested_resume": true,
+  "original_checkpoint_sha256": "6f44e86300dff9910e946c3fd813016c0f6b68b0bc49c77096c18e65c8a09a9a",
+  "completed_shards": 18,
+  "retained_partial_structures": 347,
+  "original_docking_code_and_sources_unchanged": true,
+  "mode": {
+    "name": "rescore_e16",
+    "cnn": "rescore",
+    "exhaustiveness": 16
+  },
+  "RDKit": "2026.09.2",
+  "docker_server_version": "29.7.2",
+  "observer_only_adapter_sha256": {
+    "run_with_progress.py": "89b96b6af57cd6ee4410395cc6cd57a6291f2bb2cc7d1484a46e350e919e56c5",
+    "monitor_recovery.py": "571e7385ac7f054ed9673a73d240d9dc605d7e6ecd0c77a1832d875556c16259",
+    "run_pipeline.py": "6436081e9d30c47ded4bcd9b8c4fcf822e2e39893815524439a7aef88650cfcd"
+  },
+  "note": "Resilient observer replaces progress callback only; original docking worker source/signature unchanged; no separate monitoring process needed",
+  "resumed_job": "shards\\shard-0018\\attempt-000_a",
+  "resumed_job_inputs": 75,
+  "retained_inputs_not_redocked": true,
+  "retained_output_unchanged": true,
+  "verified_utc": "2026-12-02T08:59:26.776701+00:00"
+}

@@ -1,0 +1,39 @@
+{
+  "input_IDs": 16467,
+  "successful_IDs": 16464,
+  "failed_IDs": 3,
+  "equation": "16467 = 16464 + 3",
+  "input_equals_success_union_failure": true,
+  "success_failure_disjoint": true,
+  "unique_structures": 16279,
+  "successful_structures": 16276,
+  "failed_structures": 3,
+  "poses": 146484,
+  "failures": [
+    {
+      "chembl_id": "CHEMBL4471304",
+      "dock_id": "LIG_7a90e23e076a4d3a180f",
+      "failure_stage": "preparation",
+      "error": "ValueError: 3D generation failed after bounded retries; specified stereochemistry unchanged"
+    },
+    {
+      "chembl_id": "CHEMBL6068559",
+      "dock_id": "LIG_cc0e2fb7bdfaaaa822d0",
+      "failure_stage": "preparation",
+      "error": "ValueError: 3D generation failed after bounded retries; specified stereochemistry unchanged"
+    },
+    {
+      "chembl_id": "CHEMBL1741786",
+      "dock_id": "LIG_d935969f79edbd85f6e8",
+      "failure_stage": "preparation",
+      "error": "ValueError: 3D generation failed after bounded retries; specified stereochemistry unchanged"
+    }
+  ],
+  "source_sha256": {
+    "input_membership.parquet": "1c45e58a7ae4b695c760aa5feb3487f4adfbe7317c4eb1f750146a492ec7f6ae",
+    "record_results.parquet": "e380f3c302b89b14901da66acbd66fa082cc4848f1b9f14ef8e4a18da71ba99b",
+    "unit_results.parquet": "8d1ecf45668a1360fef22916951461e86925a50a001e9e299ec02aa828a630da",
+    "failed_molecules.parquet": "876ebf75f72f486e087984182f83afe8464c55f5997a6e66a1a70ee5e67dfdcb",
+    "all_pose_metrics.parquet": "747cbe20246cf62e53007321f700a390d74e20e9f87f4f1f34c278bb734cb2e8"
+  }
+}

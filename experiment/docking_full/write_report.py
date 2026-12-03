@@ -69,6 +69,12 @@ def main():
             c=item.get('spearman',{})
             lines += [f"- {name}: n={item['successful_structures']:,}; affinity 대 CNNscore ρ={c.get('affinity_vs_CNNscore')}; -affinity 대 CNNscore ρ={c.get('negative_affinity_vs_CNNscore')}."]
     else:lines+=['전체 결과가 아직 완료되지 않았으므로 분포·상관관계는 최종 결과로 제시하지 않는다.']
+    repair=optional('repair_audit.json',{})
+    if repair:
+        lines+=['','## 진행률 관찰 오류 복구','',
+            '2026-12-02 Docker/Windows 공유 파일을 읽는 관찰자에서 일시적인 OSError(61)가 발생했다. GNINA는 계속 실행했고 해당 작업의 493개 입력, 4,437개 포즈를 모두 검증하여 재사용했다.',
+            '진행률 읽기·쓰기 오류가 도킹을 중단하지 않도록 재시도를 추가했다. GNINA 명령 구성은 AST 비교로 동일함을 확인했고, 입력과 이미 완료된 샤드의 해시도 검증했다. 코드 해시 변경과 체크포인트 이전 기록은 repair_audit.json 및 repairs/20261202_io_recovery/에 보존한다.',
+            '관찰자가 종료된 한 작업의 소요 시간은 출력 파일의 마지막 작성 시각에서 GNINA 시작 시각을 뺀 추정값이다. 해당 작업의 실제 프로세스 종료 코드는 확인할 수 없으므로 성공 종료 코드로 대체하지 않았다. 포즈 검증 결과에 따라 계산 결과를 재사용했다. 총 GNINA 시간에는 이 추정값이 포함된다.']
     lines+=['','## 출처','',
         '- GNINA official documentation/source: https://github.com/gnina/gnina (v1.3.3).',
         '- RDKit: https://www.rdkit.org/docs/ .',

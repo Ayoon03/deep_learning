@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/work/docking_full/container_job.py", line 47, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/work/docking_full/container_job.py", line 35, in main
+    n,poses=count_output(folder/'poses.sdf')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/docking_full/container_job.py", line 12, in count_output
+    text=path.read_text(errors='replace')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1030, in read_text
+    return f.read()
+           ^^^^^^^^
+OSError: [Errno 61] No data available

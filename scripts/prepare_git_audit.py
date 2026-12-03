@@ -66,7 +66,7 @@ def sha(path):
 
 def main():
     if '# Phase 1:' in (ROOT/'.gitignore').read_text(encoding='utf-8'):
-        raise SystemExit('Phase 1: use python scripts/stage_backup.py. Excluded live docking files must not be rehashed or consolidated now; historical excluded-file hashes are retained.')
+        raise SystemExit('Phased backup: use python scripts/stage_backup.py. Historical excluded-file hashes are retained; phase-2 data verification is in scripts/package_docking_backup.py.')
     AUDIT.mkdir(exist_ok=True)
     paths = files()
     excluded = ignored(paths)

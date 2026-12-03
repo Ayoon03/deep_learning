@@ -1,0 +1,50 @@
+{
+  "complete": true,
+  "validated_utc": "2026-12-03T06:17:12.249319+00:00",
+  "cutoff_checks": [
+    {
+      "cutoff": 0.5,
+      "list_n": 200,
+      "same_pose_scores_verified": true,
+      "correct_best_eligible_pose_verified": true
+    },
+    {
+      "cutoff": 0.7,
+      "list_n": 200,
+      "same_pose_scores_verified": true,
+      "correct_best_eligible_pose_verified": true
+    },
+    {
+      "cutoff": 0.8,
+      "list_n": 200,
+      "same_pose_scores_verified": true,
+      "correct_best_eligible_pose_verified": true
+    },
+    {
+      "cutoff": 0.8034,
+      "list_n": 200,
+      "same_pose_scores_verified": true,
+      "correct_best_eligible_pose_verified": true
+    }
+  ],
+  "source_hashes_unchanged": true,
+  "missing_required_annotations": 0,
+  "final_candidates_selected": false,
+  "additional_docking_performed": false,
+  "outputs_sha256": {
+    "README.md": "6ea506dbb7992d18f3f179ea60be52955a8479de640881b9a02250fcb00686c2",
+    "analysis_summary.json": "1280d0a156936cb1ca74e90784a72920880c5dcf4d6610442e0fcfddaaeaf2a4",
+    "score_correlations.csv": "96b30e458bd24a7aeb2a6ef07df398e3e52222320e1412cb0d51598ca8fd6efe",
+    "CNNscore_cutoff_counts.csv": "f35d4721fed03b1d45baaaae141e57cf636d66a033b00fdc993a3ba18757c720",
+    "top200_overlap_pairs.csv": "d03a97ef938e5b5994e85985e8667946bae175658913df50d4ed2bd1dc86c1b0",
+    "top200\\top200_CNNscore_ge_0p5.csv": "9adf27fbaf073a7693ce811ca6e38af593a2c55b598eaca1d0db99cbf902c708",
+    "top200\\top200_CNNscore_ge_0p7.csv": "dab74ed137d530c71bb7dc0061ef8dfd7acc516db24840ba627ccfc01f174220",
+    "top200\\top200_CNNscore_ge_0p8.csv": "a205254fa99e226f4a29d3756edba2ef8236f6d71022eb011f1119925282620d",
+    "top200\\top200_CNNscore_ge_0p8034.csv": "744b5cb19e025ac90366e28f1986ef0b514944c412868b1a04d2c6350742febc",
+    "figures\\affinity_CNNaffinity_correlations.png": "01171e56776c4516cb365910fd4b63cc906e4521f33665758b6b62fb17f1ec14",
+    "figures\\cohort_distributions_four_cutoffs.png": "2943f8d68bacbb1f20355bbb9c324a3c4f30fa2d8da09c1b79cbdd25b69e4674",
+    "figures\\cohort_distributions_unfiltered.png": "51557e1d6db603e591432de3c0822bef4db94016e2081bdbcae2ad6cbc9c9482",
+    "figures\\cohort_three_groups_reference_cutoff.png": "1ff9636fc2cc7f69f1c6cb1e8fa2379342ad41acb459eb303e5bfdf2e349aee6",
+    "figures\\cutoff_retention_and_top200_overlap.png": "7e86755a9f61c31fc4a23bcac18ec7199efc77f5e4b4ccd83b1d14b9b8d49796"
+  }
+}

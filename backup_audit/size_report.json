@@ -1,8 +1,8 @@
 {
   "measured_utc": "2026-12-02T04:02:56.459156+00:00",
   "local_bytes_excluding_git": 8261120493,
-  "selected_files": 936,
-  "selected_bytes_excluding_this_report": 212178006,
+  "selected_files": 1216,
+  "selected_bytes_excluding_this_report": 406958081,
   "limit_bytes": 100000000,
   "oversize_selected": [],
   "protected_ignored": [],
@@ -13,8 +13,9 @@
     "Live pipeline may change files after this measurement. Refresh this script before staging."
   ],
   "manifest_source": "Git index blobs captured by stage_backup.py; live working files may already differ",
-  "staged_manifest_entries": 931,
-  "staged_measured_utc": "2026-12-02T04:27:44.736451+00:00",
-  "phase1": true,
-  "local_size_note": "local_bytes_excluding_git and measured_utc describe the earlier disk inventory; staged counts and bytes are current"
+  "staged_manifest_entries": 1210,
+  "staged_measured_utc": "2026-12-03T06:26:39.853217+00:00",
+  "phase1": false,
+  "local_size_note": "local_bytes_excluding_git and measured_utc describe the earlier disk inventory; staged counts and bytes are current",
+  "phase": 2
 }

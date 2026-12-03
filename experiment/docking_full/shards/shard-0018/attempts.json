@@ -1,0 +1,29 @@
+[
+  {
+    "folder": "shards\\shard-0018\\attempt-000",
+    "inputs": 498,
+    "success": 347,
+    "exit_code": -999,
+    "seconds": 2430.3466425470033,
+    "timed_out": false,
+    "output_sha256": "d88e3e97b620e830b032d0ee4d5d65a15b8a879fa8d254168c4f13182baf111c"
+  },
+  {
+    "folder": "shards\\shard-0018\\attempt-000_a",
+    "inputs": 75,
+    "success": 75,
+    "exit_code": 0,
+    "seconds": 488.65287924899997,
+    "timed_out": false,
+    "output_sha256": "d2fe6335e930a616ca92c11dfafef672586453619ec27573f7fad93b65766d4e"
+  },
+  {
+    "folder": "shards\\shard-0018\\attempt-000_b",
+    "inputs": 76,
+    "success": 76,
+    "exit_code": 0,
+    "seconds": 520.7932035929999,
+    "timed_out": false,
+    "output_sha256": "b2fe77787894b3bccf85c90dae7a6220900ac381e9b6acdf9e39a7ed421eedf9"
+  }
+]

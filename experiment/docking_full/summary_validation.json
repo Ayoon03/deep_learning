@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "input_IDs": 16467,
+  "unique_structures": 16279,
+  "poses": 146484,
+  "outputs_sha256": {
+    "summary.json": "3b9eeec80bbfa02ca10cb315526e396ce5d3eae7f6a3ec9b0f39d6f1575fde24",
+    "figures\\score_distributions.png": "b2b86905ae875ae76ec70952993daf4da77ff3ddb99b2431c8b3eca917c0cdc0",
+    "figures\\score_distributions.pdf": "4582f3a28c612919880199f2b3a7a87bd60c5fd5df6376e8f9b6977dc4019014"
+  },
+  "updated_utc": "2026-12-02T21:17:08.778534+00:00"
+}

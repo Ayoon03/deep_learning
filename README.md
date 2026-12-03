@@ -2,9 +2,21 @@
 
 코드, 요약 통계, 후보 **14,322개** 결과, 모든 프로젝트 PNG/PDF/SVG, 모델 가중치 및 실행 감사 기록을 GitHub 제출 대상으로 보존한다. 대규모 전체 라이브러리 중간 산출물과 가상환경은 `.gitignore`로 제외하며 로컬 원본은 삭제하지 않는다.
 
-## 1차 백업 범위와 2차 TODO
+## 2차 백업 — 도킹 완료
 
-1차는 도킹 진행 중의 백업 준비다. 커밋·push는 사용자가 확인한 뒤 별도로 수행한다. 현재 도킹 파일을 통합하거나 계산을 중단하지 않는다.
+도킹은 **16,467개 입력 ID = 성공 16,464개 + 준비 실패 3개**, 성공 구조 16,276개·포즈 146,484개로 완료됐다. 최종 record/unit 결과, 전체/대표 포즈 점수, 실패 사유, 분포·상관관계 그림과 원자료, ID 집합 대조·SHA-256 감사를 포함한다.
+
+- 개별 입력 SDF 16,276개 → ID와 원본 바이트를 유지한 `experiment/docking_full/backup_phase2/prepared_inputs.sdf`.
+- 준비 JSON 16,279개 → `preparation_with_attempts.parquet`. `attempts_json`과 원본 JSON 전문까지 보존한다.
+- 완료 샤드 포즈 33개 → `shards/shard-*/poses.sdf.gz`: **463.30MB → 69.83MB, 6.64배 압축**. 압축 해제 SHA-256 및 RDKit의 146,484개 포즈 읽기를 검증했다.
+- attempt 35개 중 34개는 최종 포즈에 내용이 포함된다. 중단된 1개는 다른 완결 레코드와 잘린 꼬리가 있어 별도 gzip으로 보존했다. 대용량 `all_poses.sdf`는 샤드 압축본에서 정확히 복원할 수 있으므로 중복 저장하지 않는다.
+- 개별 원본과 attempt 사본은 **로컬 유지, Git 대상에서만 제외**한다. 실시간 progress/heartbeat/checkpoint/console/gnina 제외 규칙도 유지한다.
+
+압축 전후 크기, 실패 ID·사유, gzip을 RDKit으로 읽는 방법과 복원 명령은 [2차 백업 README](experiment/docking_full/backup_phase2/README.md)에 있다. 최종 도킹 설명은 [도킹 README](experiment/docking_full/README.md), 추가 점수·상관관계 분석은 [분석 README](experiment/docking_analysis/README.md)를 참조한다.
+
+## 1차 백업 범위와 2차 완료 점검
+
+1차는 도킹 진행 중의 백업으로 커밋 `f638475`에 보존돼 있다. 아래는 당시 제외 방침과 이번 2차의 완료 점검이다. 도킹 계산은 이번 패키징에서 다시 실행하지 않았다.
 
 - `experiment/docking_full/shards/`, `inputs/`, `preparation/`, `experiment/admet_ai_full/inflight/`의 데이터와 REINVENT `*.prior`를 Git 대상에서 제외한다. 파일은 로컬에 그대로 유지한다.
 - 위 제외 경로에서도 코드·스크립트·PNG/PDF/SVG·counts/summary/metrics/threshold_counts/histogram_data 및 명명된 감사 파일은 예외로 보존한다. 특히 `completion.json`, `attempts.json`, `run.json`, `host_timing.json`, 샤드 `job.json`을 남긴다.
@@ -14,14 +26,14 @@
 - `backup_audit/phase1_excluded_snapshot_sha256.csv`는 제거 전 **Git 스냅샷**의 경로·크기·SHA-256이다. 현재 실행 중인 파일과 동일하다는 뜻은 아니다. 기존 `excluded_files.csv`도 과거 검사 기록으로 유지한다. 이번에는 제외된 도킹 파일을 다시 읽어 해시하거나 통합하지 않는다.
 - prior의 고정 DOI·MD5·복원 명령은 [REINVENT README](experiment/reinvent4_check/README.md)에 있다.
 
-### 2차 TODO — 도킹 완료 후에만 실행
+### 2차 TODO — 도킹 완료 후 검증 완료
 
-- [ ] 전체 완료 및 성공/실패 ID 집합·개수·해시를 검증한다.
-- [ ] `inputs/*.sdf`를 ID와 구조 좌표를 유지한 단일 multi-SDF로 통합하고 ID 목록·레코드 수·SHA-256을 검증한다.
-- [ ] `preparation/*.json`을 **attempts 이력까지 포함**한 Parquet로 통합한다. 현재 `preparation_results.parquet`에 없는 이력을 누락하지 않는다.
-- [ ] attempt 사본과 완료 샤드 포즈를 ID·포즈 수·좌표·점수·실패/재시도 기록으로 대조한 뒤 Git의 중복 사본을 제외한다.
-- [ ] 완료 샤드 포즈와 최종 통합 결과(`record_results`, `unit_results`, `failed_molecules`, 포즈/점수 표), 단계별 개수, 그림 원자료, PNG/PDF/SVG, 완료·해시 감사를 추가한다.
-- [ ] 1차 `.gitignore` 예외를 조정하고 파일당 100MB·전체 1GB 기준을 재검사한 뒤 2차 추가 커밋을 준비한다. 지금은 2차 통합이나 커밋을 실행하지 않는다.
+- [x] 전체 완료 및 성공/실패 ID 집합·개수·해시 검증: 16,467 = 16,464 + 3.
+- [x] `inputs/*.sdf`를 ID와 구조 좌표를 유지한 단일 multi-SDF로 통합하고 ID 목록·16,276개 레코드·SHA-256 검증.
+- [x] `preparation/*.json`을 **attempts 이력까지 포함**한 Parquet로 통합. 원본 JSON 전문도 보존.
+- [x] attempt 사본과 완료 샤드 포즈 대조. 중복 34개 제외, 중복이 아닌 중단 attempt 1개는 압축 증거로 보존.
+- [x] 완료 샤드 포즈 gzip과 최종 통합 결과, 실패 기록, 단계별 개수, 그림 원자료, PNG/PDF/SVG, 완료·해시 감사 추가.
+- [x] 2차 `.gitignore` 예외 조정. 개별 원본·통합 SDF 중복·실시간 파일 제외 정책 유지. 용량 최종 측정은 `backup_audit/size_report.json`과 push 후 `git count-objects -vH`로 확인.
 
 ## 제출 파일 찾기
 
@@ -33,7 +45,7 @@
 - `report/`: 제출 보고서
 - `backup_audit/`: 커밋 대상 SHA-256, 제외 파일별 크기·SHA-256·재생성 명령, 용량 검사
 
-`experiment/admet_ai_full/completion_audit.json`에는 전체 ADMET **2,501,912행 완료, 실패 0행**이 기록돼 있다. 도킹은 별도로 진행 중이며 아직 전체 완료로 표시하지 않는다. 기존 14,322개 후보 ADMET 결과와 전체 라이브러리 결과를 구분한다. 본 백업 준비에서는 계산 작업을 실행하거나 중단하지 않았다.
+`experiment/admet_ai_full/completion_audit.json`에는 전체 ADMET **2,501,912행 완료, 실패 0행**이 기록돼 있다. 도킹도 `experiment/docking_full/completion_audit.json`에서 완료를 확인했다. 기존 14,322개 후보 ADMET 결과와 전체 라이브러리 결과를 구분한다. 본 백업 준비에서는 계산 작업을 실행하거나 중단하지 않았다.
 
 ## ChEMBL 입력 출처와 원본 복원
 

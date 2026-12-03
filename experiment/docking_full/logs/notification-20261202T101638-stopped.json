@@ -1,0 +1,7 @@
+{
+  "title": "TYK2 도킹 중단",
+  "message": "Command '['C:\\\\Users\\\\DS\\\\deep-learning\\\\기말 과제\\\\experiment\\\\admet_ai\\\\.venv\\\\Scripts\\\\python.exe', 'C:\\\\Users\\\\DS\\\\deep-learning\\\\기말 과제\\\\experiment\\\\docking_full\\\\run_with_progress.py']' returned non-zero exit status 1.\n완료 체크포인트는 보존했습니다.\nC:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\docking_full\\pipeline_error.json",
+  "kind": "stopped",
+  "seconds": 60,
+  "requested_utc": "2026-12-02T10:16:38.061197+00:00"
+}

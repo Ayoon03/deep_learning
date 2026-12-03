@@ -1,0 +1,60 @@
+{
+  "created_utc": "2026-12-03T06:11:40.378251+00:00",
+  "analysis_only": true,
+  "final_candidates_selected": false,
+  "new_docking_performed": false,
+  "user_cutoffs": [
+    0.5,
+    0.7,
+    0.8,
+    0.8034
+  ],
+  "selection_rule": "For each molecule, filter poses by CNNscore >= cutoff, then choose minimum-affinity pose. Rank molecules by affinity ascending; exact ties by ChEMBL ID. All three scores come from that same selected pose.",
+  "confidence_score_not_used_for_inter_molecule_ranking": true,
+  "counts": {
+    "primary_IDs": 14322,
+    "similarity_only_IDs": 2145,
+    "primary_unique": 14169,
+    "similarity_only_unique": 2110,
+    "primary_successful_unique": 14166,
+    "similarity_only_successful_unique": 2110,
+    "shared_primary_control_structures": 0
+  },
+  "pose_choice": {
+    "unique_structures": 16276,
+    "different_pose_n": 13590,
+    "different_pose_percent": 83.49717375276481,
+    "tie_aware_disagreement_n": 13590,
+    "tie_aware_disagreement_percent": 83.49717375276481,
+    "ID_weighted_different_n": 13752,
+    "ID_weighted_successful_n": 16464,
+    "affinity_penalty_median": 0.7552300000000005,
+    "affinity_penalty_p95": 2.3618274999999995
+  },
+  "reference": {
+    "receptor": "8S9A_A_receptor.pdb",
+    "raw_CNNscore": 0.803361237,
+    "requested_rounded_cutoff": 0.8034,
+    "raw_reference_passes_rounded_cutoff": false,
+    "library_structures_in_rounding_gap": 3,
+    "warning": "Single correct redocking pose is a contextual reference, not a calibrated universal threshold; 0.8034 is the rounded display value.",
+    "top200_overlap_raw_vs_rounded": 200,
+    "raw_reference_remaining_unique": 7864,
+    "rounded_reference_remaining_unique": 7861
+  },
+  "all_four_top200_intersection": 58,
+  "all_four_top200_union": 376,
+  "input_sha256": {
+    "docking_full\\input_membership.parquet": "1c45e58a7ae4b695c760aa5feb3487f4adfbe7317c4eb1f750146a492ec7f6ae",
+    "docking_full\\unit_results.parquet": "8d1ecf45668a1360fef22916951461e86925a50a001e9e299ec02aa828a630da",
+    "docking_full\\all_pose_metrics.parquet": "747cbe20246cf62e53007321f700a390d74e20e9f87f4f1f34c278bb734cb2e8",
+    "redocking\\redocking_results.tsv": "db2c1fd4b123ebd7740b2cd9983e3d0fe0257ec73ee8fe343a0d843b3dd3a686"
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.0",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2",
+    "rdkit": "2026.9.2"
+  }
+}

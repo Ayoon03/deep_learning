@@ -1,0 +1,16 @@
+﻿selection,cohort,n,median_affinity,median_CNNaffinity
+affinity_best_unfiltered,activity_only,11333,-9.17555,6.5647215843
+affinity_best_unfiltered,both,2833,-9.39417,7.0591692924
+affinity_best_unfiltered,similarity_only,2110,-8.95684,6.394404649749999
+CNNscore_ge_0.5,activity_only,9002,-8.727135,6.9450070858
+CNNscore_ge_0.5,both,2513,-9.09486,7.442715168
+CNNscore_ge_0.5,similarity_only,1616,-8.50377,6.86112880705
+CNNscore_ge_0.7,activity_only,6753,-8.62661,7.0577683449
+CNNscore_ge_0.7,both,2160,-9.00827,7.5818002224
+CNNscore_ge_0.7,similarity_only,1116,-8.515875000000001,7.0906083584
+CNNscore_ge_0.8,activity_only,5226,-8.568625,7.09801506995
+CNNscore_ge_0.8,both,1884,-8.96044,7.66262698175
+CNNscore_ge_0.8,similarity_only,822,-8.50836,7.2040529251
+CNNscore_ge_0.8034,activity_only,5168,-8.56697,7.102223873150001
+CNNscore_ge_0.8034,both,1881,-8.95895,7.6630420685
+CNNscore_ge_0.8034,similarity_only,812,-8.515875000000001,7.21058034895

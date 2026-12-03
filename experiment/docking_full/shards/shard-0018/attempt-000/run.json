@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "exit_code": -999,
+  "timed_out": false,
+  "interrupted": true,
+  "manual_pause": true,
+  "gnina_seconds": 2430.3466425470033,
+  "timing_is_lower_bound": true,
+  "input_count": 498,
+  "started_utc": "2026-12-02T04:09:28.714355+00:00",
+  "completed_utc": "2026-12-02T04:51:30.846413+00:00",
+  "reason": "Explicit user-requested pause. Container stopped after host supervisor. Complete pose groups preserved; only unresolved molecules resume. Timing is last pre-stop heartbeat, not paused wall time."
+}
