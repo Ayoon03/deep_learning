@@ -1,5 +1,13 @@
 # 딥러닝 기말 과제 — TYK2 후보 스크리닝
 
+## 최종 후보 확정 — 2026-12-05
+
+**용해도 P25 + ADMET 보통 + PAINS 제외 + 도킹 LE ≥0.30**으로 **A01(CHEMBL5876157), A07(CHEMBL5988346), A09(CHEMBL6037818), A10(CHEMBL5814056), B10(CHEMBL4991561)**을 최종 계산 후보로 확정했다. 엄격 ADMET 민감도에서는 A07을 제외한4개가 남는다. B10은 activity_only이며 나머지4개는 both 집단이다.
+
+[최종 보고서](experiment/final_selection/README.md) · [표·그림 통합 화면](experiment/final_selection/index.html) · [2,897,819개부터 최종5개까지 깔때기](experiment/final_selection/final_funnel.md) · [최종 전체 값 CSV](experiment/final_selection/final_candidates_5.csv)
+
+보고서용 그림은 폭160mm,600dpi PNG와벡터 PDF/SVG로 정리했다. 최종5개 선정 포즈와9포즈 전체45개를 [무손실 SDF gzip](experiment/final_selection/poses/final_5_all_45_poses.sdf.gz)으로 보존한다. 기준의 근거는 문헌·참조 보정·재도킹·사용자 설계 선택을 구분했으며, 실험적 활성·선택성·안전성 검증을 주장하지 않는다. 이전20개 검토와 용해도 기준 검증은 근거 기록으로 함께 보존했다.
+
 코드, 요약 통계, 후보 **14,322개** 결과, 모든 프로젝트 PNG/PDF/SVG, 모델 가중치 및 실행 감사 기록을 GitHub 제출 대상으로 보존한다. 대규모 전체 라이브러리 중간 산출물과 가상환경은 `.gitignore`로 제외하며 로컬 원본은 삭제하지 않는다.
 
 ## 2차 백업 — 도킹 완료

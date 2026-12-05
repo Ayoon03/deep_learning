@@ -1,0 +1,32 @@
+{
+  "complete": true,
+  "checked_utc": "2026-12-03T07:13:41.570123+00:00",
+  "original_inputs_unchanged": true,
+  "LE_formula_verified": true,
+  "all_20_unique": true,
+  "PAINS_positives": 3,
+  "all_1800_endpoint_decisions_verified": true,
+  "all_24_filter_orders_per_level_identical": true,
+  "final_candidates_confirmed": false,
+  "proposals_marked_unconfirmed": true,
+  "source_population_rows": [
+    16276,
+    16276,
+    7932
+  ],
+  "output_sha256": {
+    "README.md": "a65cc132c8ac145a76c188b50ba907e2dd8d8a74121a47f1f4cc2b3a8d97ec11",
+    "index.html": "c40c206f6b896814b38e3426c85581b16abaa32b87d42309769c847f4e662a20",
+    "reviewed_20_candidates.csv": "5e9cdcc2153958e5cbf264bf6ee2c07eee786de8db9f6140763f0aaf1a79e917",
+    "LE_ranked_20.csv": "c5a8c9e4d8ad72c82b3298532770a8bfc1329658085212a464fd5fda507fb676",
+    "pains_matches.csv": "f622ea6b73e4810b9a9340ed6026d49c07fe29298661c0f1ce00d54fd9aa606e",
+    "independent_filter_counts.csv": "4a78697efd0989b3123a051b98da32db4dc27fc92392b7e7473a99d139e7bae0",
+    "sequential_filter_counts.csv": "dcb2d915dada55e176ab47dd854a423d3ba4874aed926b41c6d0c9fc8c0cb039",
+    "proposed_loose.csv": "29590e6182972e9152ac3884cb6ca663066825dc16b009ed0ca07387b10749ca",
+    "proposed_normal.csv": "b479acf0e5f1ccf8ce2dd0e2ac41731dc0456783eabfc66a4fae804c9ef6f274",
+    "proposed_strict.csv": "b479acf0e5f1ccf8ce2dd0e2ac41731dc0456783eabfc66a4fae804c9ef6f274",
+    "figures/affinity_vs_heavy_atoms_best_affinity_all_9.png": "d77f6a5ba708520ef5ad8e3db318556380bc15ecb62a391f8ccce4855d918844",
+    "figures/ligand_efficiency_20.png": "166fcfd957166b33e28d60b01f72b35905eefc14548e20b2dc7a233fff48ecc5",
+    "figures/pains_matched_patterns.png": "e34c7433f8266d9fede603fa22487d5511c74f58f2861c40510e5e035c163c27"
+  }
+}

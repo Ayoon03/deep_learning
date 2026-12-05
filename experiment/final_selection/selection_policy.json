@@ -1,0 +1,72 @@
+{
+  "status": "confirmed_by_user",
+  "confirmed_at_utc": "2026-12-05T11:49:59.284772+00:00",
+  "authorization": "User explicitly confirmed solubility P25 + ADMET normal + PAINS exclusion + LE >= 0.30; requested commit and push.",
+  "original_review_pool_n": 20,
+  "final_n": 5,
+  "final_labels": [
+    "A01",
+    "A07",
+    "A09",
+    "A10",
+    "B10"
+  ],
+  "final_chembl_ids": [
+    "CHEMBL5876157",
+    "CHEMBL5988346",
+    "CHEMBL6037818",
+    "CHEMBL5814056",
+    "CHEMBL4991561"
+  ],
+  "solubility_model": "same saved professor model; no refit",
+  "solubility_logS_threshold": -5.4070321554440035,
+  "solubility_reference_target_retention": 0.75,
+  "ADMET_reference_n": 2579,
+  "ADMET_level": "normal",
+  "ADMET_joint_target_retention": 0.75,
+  "ADMET_max_adverse_percentile": 98.25513765025204,
+  "ADMET_directional_endpoints": 30,
+  "ADMET_boundary_floating_point_tolerance": 1e-10,
+  "ADMET_tolerance_source": "existing experiment/admet_ai_full/analyze_funnels.py",
+  "context_dependent_endpoints_used": false,
+  "PAINS": "RDKit A+B+C catalog; no matches",
+  "ligand_efficiency_min": 0.3,
+  "ligand_efficiency_definition": "-selected pose affinity / heavy atom count; docking proxy",
+  "CNNscore_min": 0.8,
+  "ranking": "best affinity among CNNscore >=0.80 poses; original A/B top10 pools retained",
+  "sensitivity_ADMET_level": "strict",
+  "sensitivity_n": 4,
+  "sensitivity_labels": [
+    "A01",
+    "A09",
+    "A10",
+    "B10"
+  ],
+  "normal_strict_intersection_n": 4,
+  "normal_strict_union_n": 5,
+  "jaccard": 0.8,
+  "removed_in_strict": [
+    "A07"
+  ],
+  "reference_retention": [
+    {
+      "ADMET_level": "normal",
+      "reference_n": 2579,
+      "solubility_P25_pass_n": 1935,
+      "ADMET_pass_n": 1940,
+      "joint_solubility_ADMET_n": 1633,
+      "joint_percent": 63.31911593640947,
+      "PAINS_LE_applied_to_reference": false
+    },
+    {
+      "ADMET_level": "strict",
+      "reference_n": 2579,
+      "solubility_P25_pass_n": 1935,
+      "ADMET_pass_n": 1291,
+      "joint_solubility_ADMET_n": 1174,
+      "joint_percent": 45.52151996898022,
+      "PAINS_LE_applied_to_reference": false
+    }
+  ],
+  "clinical_or_experimental_validation_claimed": false
+}

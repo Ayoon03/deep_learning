@@ -1,0 +1,4 @@
+﻿candidate_label,chembl_id,level,endpoint,direction,operator,threshold_percentile,raw_prediction,drugbank_percentile,adverse_percentile,passed
+A07,CHEMBL5988346,strict,ClinTox,낮음 선호,<=,95.26948429623884,0.5827912092208862,95.46335789065529,95.46335789065529,False
+A07,CHEMBL5988346,strict,DILI,낮음 선호,<=,95.26948429623884,0.9857198596000671,97.44086855370298,97.44086855370298,False
+A07,CHEMBL5988346,strict,SR-ATAD5,낮음 선호,<=,95.26948429623884,0.2610517144203186,96.0837533927879,96.0837533927879,False

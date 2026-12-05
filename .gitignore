@@ -105,3 +105,13 @@
 !/experiment/docking_full/shards/shard-*/poses.sdf.gz
 !/experiment/docking_full/shards/shard-*/results.parquet
 /experiment/docking_full/pause_checkpoint.json
+
+# Final selection: local rendering dependencies/browser profiles are reproducible runtime files.
+/experiment/final_selection/_vendor/
+/experiment/final_candidates/**/cdp_profile/
+/experiment/final_selection/**/cdp_profile/
+/experiment/final_candidates/browser_validation/profile/
+/experiment/final_candidates/review/browser_validation/profile/
+# Preserve local uncompressed candidates; publish verified gzip equivalents.
+/experiment/final_candidates/poses/*.sdf
+/experiment/final_selection/poses/*.sdf

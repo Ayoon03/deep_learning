@@ -1,0 +1,19 @@
+[
+  {
+    "url": "https://cdn.jsdelivr.net/npm/3dmol/build/3Dmol-min.js",
+    "resolved_url": "https://cdn.jsdelivr.net/npm/3dmol/build/3Dmol-min.js",
+    "file": "3Dmol-min.js",
+    "bytes": 580276,
+    "sha256": "a886e24944310cea8111915209efb2c1246e327858a898ad56ac90fccc314053",
+    "headers": {
+      "x-jsd-version": "3.0.0",
+      "x-jsd-version-type": "version"
+    },
+    "downloaded_utc": "2026-12-03T06:47:45.278568+00:00"
+  },
+  {
+    "url": "https://cdn.jsdelivr.net/npm/3dmol/LICENSE",
+    "file": "3Dmol-LICENSE.txt",
+    "sha256": "4c6eaaed856f3f28a3b1a98e74f4a8a71618de7d51ea4155c29f6f793bcef861"
+  }
+]

@@ -1,0 +1,23 @@
+﻿candidate_label,chembl_id,dock_id,selection_track,residue_id,residue_name,chain,residue_number,insertion_code,min_distance_A,closest_ligand_atom_index_1based,closest_ligand_element,closest_receptor_atom,closest_receptor_atom_serial,heavy_atom_pairs_within_5A,contact_definition
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:GLU688,GLU,A,688,,2.8069302752295084,35,N,O,730,6,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:VAL690,VAL,A,690,,2.8071360601153628,37,O,N,748,21,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:THR599,THR,A,599,,3.078108940567243,32,O,N,187,15,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:LEU595,LEU,A,595,,3.2505987294650827,12,C,O,165,49,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:LYS642,LYS,A,642,,3.27212311198708,25,N,NZ,356,14,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:TYR689,TYR,A,689,,3.4498511938922793,37,O,CA,737,28,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:LEU741,LEU,A,741,,3.466041137955521,35,N,CD1,1166,17,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:VAL640,VAL,A,640,,3.5313609699377926,36,C,CG1,338,16,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:SER758,SER,A,758,,3.547618054413412,25,N,OG,1291,6,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:GLY598,GLY,A,598,,3.5666044145657656,32,O,CA,184,18,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:ASN739,ASN,A,739,,3.578253541883244,30,C,OD1,1150,15,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:VAL603,VAL,A,603,,3.6194924022575345,28,C,CG2,226,19,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:PRO694,PRO,A,694,,3.73000896781764,13,C,CD,784,20,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:ASN734,ASN,A,734,,3.812042064300972,31,C,ND2,1115,4,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:GLY761,GLY,A,761,,3.8502512021944764,33,C,CA,1308,5,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:GLY693,GLY,A,693,,3.8654116093890982,7,N,CA,775,11,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:THR601,THR,A,601,,3.8942994812931366,34,C,OG1,210,3,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:GLN597,GLN,A,597,,4.099580489513531,27,N,O,177,4,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:ARG738,ARG,A,738,,4.132527315094237,30,C,CG,1138,7,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:PRO760,PRO,A,760,,4.348219925440753,33,C,O,1303,4,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:GLU605,GLU,A,605,,4.479962019928295,21,C,OE1,246,1,heavy-atom distance <= 5.0 A; not a typed chemical interaction
+A02,CHEMBL3649653,LIG_feefd2682c341c902460,A,A:ARG775,ARG,A,775,,4.57217640189002,32,O,NH2,1419,2,heavy-atom distance <= 5.0 A; not a typed chemical interaction

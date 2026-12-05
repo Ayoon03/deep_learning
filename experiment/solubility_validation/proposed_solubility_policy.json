@@ -1,0 +1,15 @@
+{
+  "rule": "professor_model_approved_reference_P25",
+  "operator": ">=",
+  "logS_threshold": -5.4070321554440035,
+  "unit": "log10(mol/L)",
+  "reference_rows": 2579,
+  "reference_model_sha256": "ad8ce316e1fe29991db8a44f11762eafb62e4b1086d4871f1342108a24c468e2",
+  "target_reference_retention": 0.75,
+  "actual_reference_retained": 1935,
+  "reference_percentile_preferred_direction": "higher",
+  "calibration": "empirical lower 25th quantile, ties retained",
+  "status": "applied_for_requested_reanalysis; final_candidates_not_confirmed",
+  "is_experimental_solubility_validation": false,
+  "is_clinical_or_regulatory_threshold": false
+}

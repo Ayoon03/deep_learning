@@ -1,0 +1,61 @@
+{
+  "complete": true,
+  "created_utc": "2026-12-03T07:10:18.644317+00:00",
+  "n_candidates": 20,
+  "heavy_atom_counts_verified_n": 16276,
+  "LE_definition": "-selected_pose_affinity/heavy_atoms; docking proxy, not experimental free energy",
+  "LE_quantiles": {
+    "0": 0.25564953488372094,
+    "0.25": 0.312185003968254,
+    "0.5": 0.33205426839826835,
+    "0.75": 0.3758970514112903,
+    "1": 0.48594374999999995
+  },
+  "heavy_atom_quantiles": {
+    "0": 24.0,
+    "0.25": 32.0,
+    "0.5": 34.0,
+    "0.75": 36.0,
+    "1": 43.0
+  },
+  "proposed_LE_cutoff": 0.3,
+  "PAINS_catalog_entries": 480,
+  "PAINS_positive_n": 3,
+  "PAINS_positive_labels": [
+    "B03",
+    "B06",
+    "B07"
+  ],
+  "PAINS_match_rows": 4,
+  "PAINS_existing_alerts_consistent": true,
+  "ADMET_endpoints": 30,
+  "ADMET_reference_n": 2579,
+  "existing_ADMET_policy_unchanged": true,
+  "ADMET_flags_independently_recomputed_and_identical": true,
+  "reference_calibration_reproduced": true,
+  "logS_cutoff": -4,
+  "final_selection_confirmed": false,
+  "proposed_primary_labels": [
+    "A09",
+    "B10"
+  ],
+  "proposed_loose_reserve_labels": [
+    "B08"
+  ],
+  "outputs_do_not_modify_original_20": true,
+  "source_sha256": {
+    "experiment\\final_candidates\\all_20_candidates.parquet": "91cab6ba1366add79b1b8bcbddccc2b82a4a07c9d5ccc7849784197f73fe6011",
+    "experiment\\docking_full\\all_pose_metrics.parquet": "747cbe20246cf62e53007321f700a390d74e20e9f87f4f1f34c278bb734cb2e8",
+    "experiment\\docking_full\\unit_results.parquet": "8d1ecf45668a1360fef22916951461e86925a50a001e9e299ec02aa828a630da",
+    "experiment\\admet_ai_full\\filter_policy.json": "5213c07f00439eac4fd2da1dd126769699a6e9320037248412bc2e4fe8b55799",
+    "experiment\\admet_ai_full\\endpoint_thresholds.tsv": "8ffb7ecf0bc0a637344004624b29da8ecd814670644323c9d8578c2c1b50460c",
+    "experiment\\admet_ai_full\\decision_matrix.parquet": "0b3c64e8680201a9ae4c5f42347f10255ca8a5908806d911aeab11be4a2f30fc",
+    "experiment\\admet_ai_full\\reference\\approved_reference_percentiles.parquet": "fa4419dbfc34e04df5b4a89ae3a3806d4ffd0a4459fab42bec8ebfcd77b26c8f",
+    "predict.py": "9382a3f6e49e8084c31e8ab6c4ceeefae99f9a49a8a2c88c812966345adb0431"
+  },
+  "PAINS_pattern_source": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\admet_ai\\.venv\\Lib\\site-packages\\rdkit\\Data\\Pains\\wehi_pains.csv",
+  "PAINS_pattern_source_sha256": "2772d200fd60c59a58f6ba89caa7a1cad85f28a37f408fed9a2de749357c8caf",
+  "RDKit_version": "2026.09.2",
+  "wide_ADMET_source": "admet_ai_full\\admet_ai_ro5_all.parquet",
+  "wide_ADMET_subset_sha256": "1bef163b38e3717eb97d53f31cd05ad1c079d30370647387b4f0f06bc7c2c9d7"
+}

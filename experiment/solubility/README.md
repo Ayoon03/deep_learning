@@ -1,5 +1,7 @@
 # 교수님 방식 용해도 모델
 
+> 2026-12-05 후속 분석: 같은 저장 모델을 승인 참조 2,579개와 deucravacitinib·TAK-279에 적용하여 −4 기준을 검토했다. [용해도 기준 재검토 README](../solubility_validation/README.md)에 P25 경계와 원래 20개 재선별 결과를 기록했다. 아래 내용은 최초 모델 준비 기록이며 원본 모델·predict.py는 그대로 보존했다.
+
 프로젝트 루트의 `predict.py`와 `delaney-processed.csv`를 그대로 사용했다. 원본 코드는 수정하지 않았다. `predict.py`의 import·특징 함수·학습·MAE 계산 부분을 원본 AST에서 그대로 실행하고, 입력 후보와 출력 부분만 별도 스크립트에서 처리했다.
 
 - 학습 데이터: Delaney/ESOL 1,128개, 실측 `measured log solubility in mols per litre`.

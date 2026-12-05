@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "confirmed_final_n": 5,
+  "sensitivity_n": 4,
+  "all_30_ADMET_endpoints_pass_normal": true,
+  "strict_exclusion": "A07: ClinTox, DILI, SR-ATAD5",
+  "source_hashes_unchanged": 21,
+  "selected_pose_records": 5,
+  "all_pose_records": 45,
+  "original_pose_bytes_verified": true,
+  "selected_poses_match_best_eligible_affinity": true,
+  "all_5_contact_sets_and_distances_independently_recomputed": true,
+  "view_coordinates_equal_archived_pose_coordinates": true,
+  "funnel_arithmetic_verified": true,
+  "figure_files_verified": 22,
+  "PNG_dpi": 600,
+  "PDF_width_mm": 160,
+  "structure_PDF_all_labels_present": true,
+  "local_report_links_checked": 125,
+  "gzip_roundtrips_verified": 30
+}

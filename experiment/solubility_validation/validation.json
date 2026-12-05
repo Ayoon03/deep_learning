@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "reference_rows": 2579,
+  "candidate_rows": 20,
+  "all_original_candidate_columns_unchanged": true,
+  "source_files_and_model_hashes_unchanged": true,
+  "all_30_ADMET_endpoint_policy_recomputed_and_matched": true,
+  "empirical_quantile_counts_verified": true,
+  "proposed_percentile_and_raw_cutoff_agree_on_candidates": true,
+  "candidate_subset_files_match_decisions": true,
+  "local_report_links_verified": 35,
+  "all_30_endpoint_source": "experiment\\final_candidates\\review\\ADMET_endpoint_decisions_30x20x3.csv",
+  "all_30_endpoint_source_sha256": "4f15d461f6fa992b9dd15d0d2e7e66e5065cb7da90fb9dfccf6d381922287a45",
+  "javascript_policy_checks": 32,
+  "pass": true,
+  "final_candidates_confirmed": false
+}

@@ -1,0 +1,326 @@
+{
+  "status": "generated_and_metadata_verified",
+  "target": "A4 coursework report, body 11 pt; assumed full text width 160 mm",
+  "no_publisher_compliance_claim": true,
+  "figure_width_mm": 160,
+  "png_dpi": 600,
+  "fonts": "Panel titles 11 pt, body 9–10 pt; contact numbers 8.5 pt, atom labels 9 pt",
+  "source_data": [
+    "final_candidates_5.parquet",
+    "residue_contacts_5A.parquet",
+    "viewer_data_5.json",
+    "../receptor/8S9A_A_receptor.pdb"
+  ],
+  "molecular_geometry_unchanged": true,
+  "protein_view": {
+    "common_elevation_degrees": -65.13802472359683,
+    "common_azimuth_degrees": 5.7654952136931295,
+    "second_azimuth_degrees": 95.76549521369313,
+    "center_xyz_A": [
+      9.3595,
+      -36.2905,
+      26.556
+    ],
+    "half_range_A": 17.73876,
+    "original_coordinates_changed": false
+  },
+  "files": [
+    {
+      "file": "figures/final_5_structures_160mm.svg",
+      "width_mm": 160,
+      "height_mm": 200,
+      "description": "2D model SMILES; atom labels 9 pt, panel labels 10 pt at 160 mm; no structural edits",
+      "sha256": "a42643c7178312e31f8c23a6c1c4349100ef8a63409be7cd2ef055c4a2bec50a"
+    },
+    {
+      "file": "figures/final_5_structures_160mm.png",
+      "width_mm": 160,
+      "height_mm": 200,
+      "description": "Native 600 DPI molecular drawings; no upsampling",
+      "sha256": "5c7cd425df445e84c4619c59b8378af3d647aa93e751560e3530c7639e7b05bd",
+      "pixels": [
+        3780,
+        4724
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "figures/final_5_structures_160mm.pdf",
+      "width_mm": 160,
+      "height_mm": 200,
+      "description": "Vector structure grid converted from SVG",
+      "sha256": "a6c42173a9b0e4ed9e9290c96bcd4398c46cf4c2aefac2f2becaba9bb8c625bf",
+      "pages": 1,
+      "measured_page_mm": [
+        [
+          159.99999749999998,
+          199.99998805555552
+        ]
+      ]
+    },
+    {
+      "file": "figures/A01_CHEMBL5876157_pocket_160mm.png",
+      "width_mm": 160,
+      "height_mm": 170,
+      "description": "Two orthographic views of unchanged selected pose and all <=5 Å residues; common camera and distance scale; 8.5–11 pt",
+      "sha256": "8be270bd1e13add81a7bfbe7a6efa0b7711fd97c560d6dcd1e79f0df67c5de48",
+      "pixels": [
+        3779,
+        4015
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "figures/A01_CHEMBL5876157_pocket_160mm.pdf",
+      "width_mm": 160,
+      "height_mm": 170,
+      "description": "Two orthographic views of unchanged selected pose and all <=5 Å residues; common camera and distance scale; 8.5–11 pt",
+      "sha256": "fcffb1e3d93c4763dcb6a2d25ba1e3cc66c63a33c07dd5bd603d3db1cab0e10d",
+      "pages": 1,
+      "measured_page_mm": [
+        [
+          159.999999999995,
+          169.99999999999025
+        ]
+      ]
+    },
+    {
+      "file": "figures/A01_CHEMBL5876157_pocket_160mm.svg",
+      "width_mm": 160,
+      "height_mm": 170,
+      "description": "Two orthographic views of unchanged selected pose and all <=5 Å residues; common camera and distance scale; 8.5–11 pt",
+      "sha256": "ce92df83b6fec410f9915b31a4494c55ee5919a45a382e4c2cb270a0d9a3c5a8"
+    },
+    {
+      "file": "figures/A07_CHEMBL5988346_pocket_160mm.png",
+      "width_mm": 160,
+      "height_mm": 170,
+      "description": "Two orthographic views of unchanged selected pose and all <=5 Å residues; common camera and distance scale; 8.5–11 pt",
+      "sha256": "67634c0c404aa89d8dcf5d11794f51ccbace92501e55485096f49823417e604c",
+      "pixels": [
+        3779,
+        4015
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "figures/A07_CHEMBL5988346_pocket_160mm.pdf",
+      "width_mm": 160,
+      "height_mm": 170,
+      "description": "Two orthographic views of unchanged selected pose and all <=5 Å residues; common camera and distance scale; 8.5–11 pt",
+      "sha256": "5d86bc5be1b40cb734f02514beabe3e648aee6ec2c1076ab7d93c65be4fd5bd1",
+      "pages": 1,
+      "measured_page_mm": [
+        [
+          159.999999999995,
+          169.99999999999025
+        ]
+      ]
+    },
+    {
+      "file": "figures/A07_CHEMBL5988346_pocket_160mm.svg",
+      "width_mm": 160,
+      "height_mm": 170,
+      "description": "Two orthographic views of unchanged selected pose and all <=5 Å residues; common camera and distance scale; 8.5–11 pt",
+      "sha256": "36166b246cda32c11d8da5190628bab555e4cb51a15fd3b0eed5804ddbf76e9c"
+    },
+    {
+      "file": "figures/A09_CHEMBL6037818_pocket_160mm.png",
+      "width_mm": 160,
+      "height_mm": 170,
+      "description": "Two orthographic views of unchanged selected pose and all <=5 Å residues; common camera and distance scale; 8.5–11 pt",
+      "sha256": "889b1cadc9e152da5f75caf7378fb61e892a0e3dc77ef380a1c854373dec1a58",
+      "pixels": [
+        3779,
+        4015
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "figures/A09_CHEMBL6037818_pocket_160mm.pdf",
+      "width_mm": 160,
+      "height_mm": 170,
+      "description": "Two orthographic views of unchanged selected pose and all <=5 Å residues; common camera and distance scale; 8.5–11 pt",
+      "sha256": "bd21c1ee23644ea316ec397972756fb74dd9f9a1270e6d9f62acb67ef82f9dfb",
+      "pages": 1,
+      "measured_page_mm": [
+        [
+          159.999999999995,
+          169.99999999999025
+        ]
+      ]
+    },
+    {
+      "file": "figures/A09_CHEMBL6037818_pocket_160mm.svg",
+      "width_mm": 160,
+      "height_mm": 170,
+      "description": "Two orthographic views of unchanged selected pose and all <=5 Å residues; common camera and distance scale; 8.5–11 pt",
+      "sha256": "aa0506155b55e1636e2ed17dcbee409d05521c9dc77b8d5ba23881df2f7b555d"
+    },
+    {
+      "file": "figures/A10_CHEMBL5814056_pocket_160mm.png",
+      "width_mm": 160,
+      "height_mm": 170,
+      "description": "Two orthographic views of unchanged selected pose and all <=5 Å residues; common camera and distance scale; 8.5–11 pt",
+      "sha256": "33806e6a146be2a335de97fd624fe208be1f057007a96a9a1a0f757ff6c7e2f6",
+      "pixels": [
+        3779,
+        4015
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "figures/A10_CHEMBL5814056_pocket_160mm.pdf",
+      "width_mm": 160,
+      "height_mm": 170,
+      "description": "Two orthographic views of unchanged selected pose and all <=5 Å residues; common camera and distance scale; 8.5–11 pt",
+      "sha256": "1c6b57fd5e8b5306b0ace9e3347cc19c7d99ba95c27979535f4221ab11aa0f3b",
+      "pages": 1,
+      "measured_page_mm": [
+        [
+          159.999999999995,
+          169.99999999999025
+        ]
+      ]
+    },
+    {
+      "file": "figures/A10_CHEMBL5814056_pocket_160mm.svg",
+      "width_mm": 160,
+      "height_mm": 170,
+      "description": "Two orthographic views of unchanged selected pose and all <=5 Å residues; common camera and distance scale; 8.5–11 pt",
+      "sha256": "cb5ef7276c63629679ea49b7dec61137ed63783cf5b7b45e9e50a1c0f760f116"
+    },
+    {
+      "file": "figures/B10_CHEMBL4991561_pocket_160mm.png",
+      "width_mm": 160,
+      "height_mm": 170,
+      "description": "Two orthographic views of unchanged selected pose and all <=5 Å residues; common camera and distance scale; 8.5–11 pt",
+      "sha256": "99f405eda340026ec1bb978d4cf3e8d2b7946c3a23ccfbf8ba865db807496a2a",
+      "pixels": [
+        3779,
+        4015
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "figures/B10_CHEMBL4991561_pocket_160mm.pdf",
+      "width_mm": 160,
+      "height_mm": 170,
+      "description": "Two orthographic views of unchanged selected pose and all <=5 Å residues; common camera and distance scale; 8.5–11 pt",
+      "sha256": "f082a730fa598b4a5df0145a2827c982a1d69b58e01a618b16cbaac40874ab69",
+      "pages": 1,
+      "measured_page_mm": [
+        [
+          159.999999999995,
+          169.99999999999025
+        ]
+      ]
+    },
+    {
+      "file": "figures/B10_CHEMBL4991561_pocket_160mm.svg",
+      "width_mm": 160,
+      "height_mm": 170,
+      "description": "Two orthographic views of unchanged selected pose and all <=5 Å residues; common camera and distance scale; 8.5–11 pt",
+      "sha256": "b7fd118105f875dedcbff974c5122410dae753ea0bdaeba8fcde337d27b67fcd"
+    },
+    {
+      "file": "figures/final_5_pocket_contacts_160mm.pdf",
+      "width_mm": 160,
+      "height_mm": 170,
+      "description": "Five pages, one selected pose per page; original coordinates; geometric contacts",
+      "sha256": "19bd2377cc287ad85a66c1e74df6b3f2d6d22d4b323f57b3128ff6759b3275cc",
+      "pages": 5,
+      "measured_page_mm": [
+        [
+          159.999999999995,
+          169.99999999999025
+        ],
+        [
+          159.999999999995,
+          169.99999999999025
+        ],
+        [
+          159.999999999995,
+          169.99999999999025
+        ],
+        [
+          159.999999999995,
+          169.99999999999025
+        ],
+        [
+          159.999999999995,
+          169.99999999999025
+        ]
+      ]
+    },
+    {
+      "file": "figures/final_5_residue_contacts_160mm.png",
+      "width_mm": 160,
+      "height_mm": 165,
+      "description": "All contact residues of the final five; gray missing cells mean no atom pair <=5 Å; common 2–5 Å color scale",
+      "sha256": "f1599229eb9e5cdca293fb0252fe57939cfe0b88462574cbd4fef35622a6ce48",
+      "pixels": [
+        3779,
+        3897
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "figures/final_5_residue_contacts_160mm.pdf",
+      "width_mm": 160,
+      "height_mm": 165,
+      "description": "All contact residues of the final five; gray missing cells mean no atom pair <=5 Å; common 2–5 Å color scale",
+      "sha256": "11aaff10db2f8fda85dd82f505c1dc9d270bd858c97adece4dc9ad49ba5acba4",
+      "pages": 1,
+      "measured_page_mm": [
+        [
+          159.999999999995,
+          165.00000000001026
+        ]
+      ]
+    },
+    {
+      "file": "figures/final_5_residue_contacts_160mm.svg",
+      "width_mm": 160,
+      "height_mm": 165,
+      "description": "All contact residues of the final five; gray missing cells mean no atom pair <=5 Å; common 2–5 Å color scale",
+      "sha256": "68bd07f11a1c1cbd317d915e812a2afe067fb3884a16ec5002041cacb4f318a2"
+    }
+  ],
+  "versions": {
+    "matplotlib": "3.11.2",
+    "reportlab": "5.1.3",
+    "svglib": "2.5.0",
+    "pypdf": "7.2.0",
+    "pillow": "13.0.0",
+    "rdkit": "2026.9.2"
+  }
+}
