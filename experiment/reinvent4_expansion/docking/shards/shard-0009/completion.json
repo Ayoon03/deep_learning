@@ -1,0 +1,18 @@
+{
+  "shard": 9,
+  "units": 100,
+  "success": 100,
+  "failed": 0,
+  "poses": 900,
+  "raw_SDF_sha256": "c154ba61aa44b04321ce208256ee6a3b745fdc8134dc86ab8709162ab3c91b07",
+  "gzip_roundtrip_verified": true,
+  "gnina_seconds": 727.3343888540003,
+  "wall_seconds": 728.1737564999785,
+  "completed_utc": "2026-12-06T12:37:19.266045+00:00",
+  "files": {
+    "poses.sdf.gz": "aec774753bc211dcc11a9d1048b1241eefbaf426b6707f12e3ff2afbf6d39fd6",
+    "results.parquet": "92b7a888ba405b2ddb225e2de923c8ea391376e0f1c6da9b4efe367dc462e6ba",
+    "pose_metrics.parquet": "c67b1abf5b61cf6dc1061d6432c4e7f36493f66e857fa5244151bb983f9754a6",
+    "attempts.json": "00e61803d4f498a0babb0ef08b30ef4531aa4ac2d2d1177aad3cbc0f680ac2fc"
+  }
+}

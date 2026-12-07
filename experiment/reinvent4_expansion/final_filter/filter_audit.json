@@ -1,0 +1,81 @@
+{
+  "complete": true,
+  "created_utc": "2026-12-07T04:11:19.146339+00:00",
+  "input_n": 946,
+  "original_5_unchanged": true,
+  "final_selection_confirmed": false,
+  "model_retrained": false,
+  "reference_recalibrated": false,
+  "passed_n": 568,
+  "passed_scaffold_n": 168,
+  "sequential_counts": [
+    {
+      "stage": "용해도 P25",
+      "input_n": 946,
+      "newly_excluded_n": 13,
+      "remaining_n": 933,
+      "scaffold_n": 290
+    },
+    {
+      "stage": "ADMET 보통",
+      "input_n": 933,
+      "newly_excluded_n": 170,
+      "remaining_n": 763,
+      "scaffold_n": 219
+    },
+    {
+      "stage": "PAINS 제외 재확인",
+      "input_n": 763,
+      "newly_excluded_n": 0,
+      "remaining_n": 763,
+      "scaffold_n": 219
+    },
+    {
+      "stage": "동일 최종 기준 통과",
+      "input_n": 763,
+      "newly_excluded_n": 195,
+      "remaining_n": 568,
+      "scaffold_n": 168
+    }
+  ],
+  "independent_counts": {
+    "solubility": 933,
+    "ADMET_normal": 764,
+    "PAINS": 946,
+    "LE": 683
+  },
+  "ADMET_unknown_n": 0,
+  "same_thresholds": true,
+  "logS_cutoff": -5.4070321554440035,
+  "ADMET_reference_n": 2579,
+  "ADMET_max_adverse_percentile": 98.25513765025204,
+  "ADMET_boundary_epsilon": 1e-10,
+  "LE_min": 0.3,
+  "PAINS_catalog_n": 480,
+  "similarity_reference_n": 447,
+  "all_passed_chembl37_novel": true,
+  "input_equals_pass_plus_excluded": true,
+  "best_original_values": {
+    "affinity": -11.55223,
+    "CNNaffinity": 8.0005846024,
+    "LE": 0.39835275862068964
+  },
+  "after_final_filter_improvements": {
+    "beats_best_original_affinity_n": 1,
+    "beats_best_original_CNNaffinity_n": 6,
+    "beats_best_original_LE_n": 0,
+    "beats_own_parent_all_three_n": 2
+  },
+  "source_hashes": {
+    "experiment/reinvent4_expansion/final_filter/chemistry_946.parquet": "222b1616d9a50831fd4f2a009a5ef3ee58c744ce85c1929f4e7c2259696ce6e0",
+    "experiment/reinvent4_expansion/final_filter/admet/admet_predictions_946.parquet": "6196d987bcf1fc14f1c180cc06e9f643e08f2cb97959c3db4f7e0825e1c11a93",
+    "experiment/reinvent4_expansion/final_filter/admet/audit.json": "0ab61e072a0b7d53f9a0c9b8e4404c8b5d2b06fce83965fdda25d8db4b2ce8a7",
+    "experiment/reinvent4_expansion/final_filter/pre_final_funnel.parquet": "3bfcb933698a9618c1f7cedf359c5406a68d73d92bf4f32e8261cc3d35570dab",
+    "experiment/final_selection/selection_policy.json": "f118e6aeb9d2251aad385b4cf47b9aa3a2443e171ff292409b24766f58e6b51c",
+    "experiment/admet_ai_full/filter_policy.json": "5213c07f00439eac4fd2da1dd126769699a6e9320037248412bc2e4fe8b55799",
+    "experiment/final_selection/final_funnel.csv": "4dc8609bd36b1533e2859cf32f22055b6ceb8731053324a95085338904d8c933",
+    "experiment/final_selection/final_candidates_5.parquet": "c29cca090d5fcc2d66cb532dbea390bdae67ed0319eb7fa68bfb8ade575dc765",
+    "experiment/reinvent4_expansion/analysis/generated_vs_own_parent.parquet": "984b7931d743cdd005d4420198a075d4a66a619a3f0df38ec8e4b848906b0c26"
+  },
+  "source_hashes_unchanged": true
+}

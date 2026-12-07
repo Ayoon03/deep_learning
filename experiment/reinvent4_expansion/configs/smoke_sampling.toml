@@ -1,0 +1,13 @@
+run_type = "sampling"
+device = "cuda:0"
+json_out_config = "C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/configs/smoke_sampling.resolved.json"
+
+[parameters]
+model_file = "C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/priors/pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior"
+smiles_file = "C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/seeds.smi"
+output_file = "C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/sampling/smoke.csv"
+num_smiles = 2
+sample_strategy = "multinomial"
+temperature = 1.0
+unique_molecules = false
+randomize_smiles = false

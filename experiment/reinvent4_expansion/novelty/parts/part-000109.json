@@ -1,0 +1,17 @@
+{
+  "rows": 25000,
+  "matches": {},
+  "errors": [
+    {
+      "source_row_number": 1607298,
+      "chembl_id": "CHEMBL5828057",
+      "smiles": "NN(C[Ar])C(=S)Nc1sccc1C(=O)c1ccc(Cl)cc1",
+      "error": "ValueError: invalid original SMILES or no heavy atoms",
+      "cached_parent_error": false,
+      "original_structure_parseable": false
+    }
+  ],
+  "normalization_status_counts": {
+    "normalized_parent": 24999
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "sampling_rows": 10,
+  "sampling_unique_valid": 10,
+  "all_five_parents_represented": true,
+  "RL_steps_tested": 1,
+  "RL_rows": 5,
+  "RL_checkpoint_bytes": 81207219,
+  "all_frozen_scores_finite": true,
+  "original_metal_salt_rejected": true,
+  "prior_MD5_verified": true,
+  "docking_smoke_complete": true,
+  "docking_smoke_successful_IDs": 1,
+  "docking_smoke_failed_IDs": 0,
+  "docking_smoke_all_poses_retained": 9,
+  "docking_smoke_GNINA_seconds": 11.070864508,
+  "validated_utc": "2026-12-06T09:31:11.576078+00:00"
+}

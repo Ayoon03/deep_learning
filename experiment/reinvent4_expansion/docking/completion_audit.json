@@ -1,0 +1,27 @@
+{
+  "complete": true,
+  "completed_utc": "2026-12-06T12:37:22.540114+00:00",
+  "input_IDs": 1000,
+  "successful_IDs": 1000,
+  "failed_IDs": 0,
+  "input_equals_success_union_failure": true,
+  "success_failure_disjoint": true,
+  "all_poses_retained": 9000,
+  "maximum_requested_modes": 9,
+  "fewer_than_9_pose_successes": 0,
+  "all_returned_validated_poses_retained": true,
+  "mode": {
+    "name": "rescore_e16",
+    "cnn": "rescore",
+    "exhaustiveness": 16
+  },
+  "seed": 20261130,
+  "GNINA_seconds": 6919.791997409002,
+  "receptor_and_box_unchanged": true,
+  "candidate_status": "exploratory_not_confirmed",
+  "outputs_sha256": {
+    "unit_results.parquet": "60c003324e6947b014bc6368bf1ae158721f038e19d9396a33198ac1ecabe998",
+    "all_pose_metrics.parquet": "bf6976dd19d2e899155825a90f350248aa6893c9e0cb2e508c5b43d625d1fe95",
+    "all_poses.sdf.gz": "9a67079dc78b0adfde9c1c273f8f740b88244d223b7931b31e98832b0a609005"
+  }
+}

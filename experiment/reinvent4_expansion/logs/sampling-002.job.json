@@ -1,0 +1,21 @@
+{
+  "command": [
+    "C:\\Users\\DS\\miniconda3\\envs\\reinvent4\\Scripts\\reinvent.exe",
+    "-s",
+    "20262208",
+    "-l",
+    "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\logs\\sampling-002.reinvent.log",
+    "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-002.toml"
+  ],
+  "cwd": "C:\\Users\\DS\\deep-learning\\기말 과제",
+  "log": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\logs\\sampling-002.console.log",
+  "status": "complete",
+  "requested_utc": "2026-12-06T09:40:56.548702+00:00",
+  "wrapper_pid": 8644,
+  "wrapper_created": 1796550056.550222,
+  "child_pid": 10060,
+  "child_created": 1796550056.6172032,
+  "exit_code": 0,
+  "seconds": 116.66259170000558,
+  "completed_utc": "2026-12-06T09:42:53.284434+00:00"
+}

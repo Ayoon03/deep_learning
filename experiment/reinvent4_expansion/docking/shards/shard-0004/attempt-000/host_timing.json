@@ -1,0 +1,13 @@
+{
+  "docker_exec_wall_seconds": 715.7037896999973,
+  "gnina_seconds": 715.599352489,
+  "command": [
+    "docker",
+    "exec",
+    "tyk2-reinvent4-expansion-20261206",
+    "python3",
+    "/work/docking_full/container_job.py",
+    "/work/reinvent4_expansion/docking/shards/shard-0004/attempt-000/job.json"
+  ],
+  "completed_utc": "2026-12-06T11:38:02.517773+00:00"
+}

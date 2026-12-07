@@ -1,0 +1,292 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>기존·확장 트랙 깔때기</title><style>body{font:15px system-ui,sans-serif;margin:24px;color:#20252b}h1{font-size:24px}table{border-collapse:collapse;font-size:12px}th,td{border:1px solid #ccd4da;padding:6px;white-space:nowrap}th{background:#edf3f7;position:sticky;top:0}tr:nth-child(even){background:#f7f9fb}.scroll{overflow:auto;max-height:80vh}.tracks{display:grid;grid-template-columns:1fr 1fr;gap:24px}.tracks th,.tracks td{white-space:normal;min-width:65px}input{padding:8px;width:420px}@media(max-width:1000px){.tracks{grid-template-columns:1fr}}</style><body><h1>기존·확장 트랙 깔때기</h1><p>두 열은 별도 흐름입니다. 같은 행 위치가 동일한 선별 단계라는 뜻은 아닙니다. 기존 트랙의 ID/구조 집계 단위를 보존했습니다. 기존 전수 단계의 미계산 골격 수는 추정해서 채우지 않았습니다.</p><div class="tracks"><section><h2>기존 ChEMBL 트랙</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>단계</th>
+      <th>개수</th>
+      <th>집계 단위</th>
+      <th>규칙</th>
+      <th>근거·한계</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ChEMBL 37 입력</td>
+      <td>2897819</td>
+      <td>ChEMBL ID</td>
+      <td>전체 chemreps; 헤더 제외</td>
+      <td>ChEMBL 37 배포 자료 2,897,819행 확인</td>
+    </tr>
+    <tr>
+      <td>유효 구조</td>
+      <td>2897804</td>
+      <td>ChEMBL ID</td>
+      <td>RDKit 파싱 성공 및 중원자 존재</td>
+      <td>계산 가능한 구조만 유지; 파싱 실패 15개 보존</td>
+    </tr>
+    <tr>
+      <td>원본 canonical 구조 중복 제거</td>
+      <td>2897639</td>
+      <td>고유 원본 구조 / 대표 ID</td>
+      <td>canonical isomeric SMILES 완전 일치 시 첫 행</td>
+      <td>입체화학을 보존한 정확 중복 제거; 165개 별칭 중복</td>
+    </tr>
+    <tr>
+      <td>Ro5 통과</td>
+      <td>2501912</td>
+      <td>대표 ChEMBL ID</td>
+      <td>MW &gt;500, cLogP &gt;5, HBD &gt;5, HBA &gt;10 중 위반 ≤1</td>
+      <td>Lipinski 경험칙의 네 경계; 위반 1개 허용은 기존 프로젝트 정책. 경구 효능 보장은 아님</td>
+    </tr>
+    <tr>
+      <td>활성·유사도·ADMET 전체 예측</td>
+      <td>2501912</td>
+      <td>대표 ChEMBL ID</td>
+      <td>예측만 저장; 이 단계 ADMET 필터 없음</td>
+      <td>전체 분포·순서 비교를 위해 모두 계산; WT는 교차 확인용</td>
+    </tr>
+    <tr>
+      <td>주 후보: 혼합 MLP</td>
+      <td>14466</td>
+      <td>ChEMBL ID</td>
+      <td>jh2_mixed_classifier_score ≥ 0.10</td>
+      <td>사용자가 확정한 탐색 폭. ≥0.10/0.05/0.01 골격 다양성 비교를 기록; 보정된 활성 확률이나 검증된 생물학적 경계 아님</td>
+    </tr>
+    <tr>
+      <td>주 후보: 금속·무기 제외</td>
+      <td>14322</td>
+      <td>ChEMBL ID</td>
+      <td>원본에 금속 없음; 부모 구조 탄소 있음; 열거된 단순 무기 탄소 제외</td>
+      <td>사용자 요청 유기 후보 정의. 금속 반대이온도 제외; 규칙 목록과 144개 사유 보존</td>
+    </tr>
+    <tr>
+      <td>병렬 대조군: 유사도 상위</td>
+      <td>5000</td>
+      <td>ChEMBL ID</td>
+      <td>JH2 447개 기준 최대 Morgan Tanimoto 상위 5,000</td>
+      <td>사용자 지정 비교 집합 크기. 실현된 최저 유사도 약 0.364706은 순위 결과이며 별도 경계가 아님</td>
+    </tr>
+    <tr>
+      <td>주 후보·대조군 합집합</td>
+      <td>16467</td>
+      <td>ChEMBL ID</td>
+      <td>합집합; 공통 ID 2,855개 한 번</td>
+      <td>14,322 + 5,000 − 2,855 = 16,467; 유사도 전용 추가 ID 2,145</td>
+    </tr>
+    <tr>
+      <td>도킹 부모 구조 중복 제거</td>
+      <td>16279</td>
+      <td>고유 model_smiles 구조</td>
+      <td>model_smiles 완전 일치; 명시 입체화학·전하 유지</td>
+      <td>추가 별칭 188개를 같은 구조 결과로 연결; 원본 canonical 중복 제거와 다른 단계</td>
+    </tr>
+    <tr>
+      <td>준비·도킹 성공</td>
+      <td>16276</td>
+      <td>고유 구조 (16,464 ID)</td>
+      <td>유효 새 3D 좌표 및 GNINA 결과 존재</td>
+      <td>3개 준비 실패는 별도 보존. 검증 수용체·22 Å 상자; CNN rescore/exhaustiveness16은 100개 속도시험으로 3일 이내 최고 정밀 조건</td>
+    </tr>
+    <tr>
+      <td>포즈 신뢰도 통과</td>
+      <td>7932</td>
+      <td>고유 구조 (8,005 ID)</td>
+      <td>9개 중 CNNscore ≥ 0.80인 포즈 ≥1; 그 중 affinity 최저 포즈</td>
+      <td>재도킹 RMSD 0.771 Å 정답 포즈 CNNscore 0.8034를 참조해 사용자가 0.80 승인. 단일 정답 사례로 전체 정확도를 보장하지 않음</td>
+    </tr>
+    <tr>
+      <td>A 갈래: both 집단</td>
+      <td>1884</td>
+      <td>고유 구조</td>
+      <td>in_primary 및 in_similarity_control 모두 참</td>
+      <td>활성·유사도 두 선별법의 공통 집단; 독립 실험 검증은 아님</td>
+    </tr>
+    <tr>
+      <td>B 갈래: 낮은 참조 유사도</td>
+      <td>6322</td>
+      <td>고유 구조</td>
+      <td>max_tanimoto_jh2_447 &lt; 0.40</td>
+      <td>사용자가 지정한 신규성 탐색 경계; Morgan r2/2048/chirality 기준이며 특허·문헌 신규성 보장은 아님</td>
+    </tr>
+    <tr>
+      <td>A 점수 우선 검토 목록</td>
+      <td>10</td>
+      <td>고유 구조</td>
+      <td>affinity 오름차순 상위 10개</td>
+      <td>사용자 지정 후속 검토 규모. 절대 affinity 합격점은 만들지 않음</td>
+    </tr>
+    <tr>
+      <td>B 신규성 우선 검토 목록</td>
+      <td>10</td>
+      <td>고유 구조</td>
+      <td>affinity 오름차순 상위 10개</td>
+      <td>사용자 지정 후속 검토 규모. 집단 무관; activity_only도 포함</td>
+    </tr>
+    <tr>
+      <td>두 갈래 검토 목록 합집합</td>
+      <td>20</td>
+      <td>고유 구조</td>
+      <td>10 + 10; 선택 결과 중복 0</td>
+      <td>A/B 후보 풀은 겹칠 수 있으나 실제 상위 10개 목록 간 중복 없음</td>
+    </tr>
+    <tr>
+      <td>용해도 P25</td>
+      <td>13</td>
+      <td>고유 구조</td>
+      <td>교수님 예측 logS ≥ -5.4070321554440035</td>
+      <td>같은 모델의 승인 참조 2,579개 하위25분위; 1,935개(75.03%) 유지. 두 기준 약물 통과; 사용자 최종 승인</td>
+    </tr>
+    <tr>
+      <td>ADMET 보통</td>
+      <td>6</td>
+      <td>고유 구조</td>
+      <td>낮음 선호 백분위 ≤ 98.25513765025204; 높음 선호 ≥ 1.7448623497479616; 30항목 모두</td>
+      <td>승인 참조 1,940/2,579(75.22%)가 30항목을 공동 통과하도록 보정. 맥락 의존 항목 제외; 안전성 인증 아님</td>
+    </tr>
+    <tr>
+      <td>PAINS 제외</td>
+      <td>5</td>
+      <td>고유 구조</td>
+      <td>RDKit PAINS A+B+C 480개 패턴 일치 0</td>
+      <td>Baell–Holloway 패턴 기반 간섭 경고; 사용자 제외 승인. 추가 제외 B03(catechol_A); 간섭 실측 확증은 아님</td>
+    </tr>
+    <tr>
+      <td>최종 후보 확정</td>
+      <td>5</td>
+      <td>고유 구조</td>
+      <td>도킹 LE = −affinity / 중원자 수 ≥ 0.30</td>
+      <td>사용자가 채택한 관례적 LE 기준으로 크기 편향을 보조 점검. 도킹 에너지 대리지표이며 TYK2 실험 임계값은 아님</td>
+    </tr>
+    <tr>
+      <td>민감도: ADMET 엄격 + PAINS + LE</td>
+      <td>4</td>
+      <td>고유 구조</td>
+      <td>ADMET 낮음 선호 ≤ 95.26948429623884; 높음 선호 ≥ 4.7305157037611565; PAINS 0; LE ≥0.30</td>
+      <td>승인 참조 1,291/2,579(50.06%) 공동 유지. 보통 최종 5개와 4개 공통; A07만 제외. 주 결론의 후보 수는 5개</td>
+    </tr>
+  </tbody>
+</table></section><section><h2>REINVENT 확장 트랙</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>단계</th>
+      <th>분자 수</th>
+      <th>추가 제외</th>
+      <th>골격 수</th>
+      <th>임계값·규칙</th>
+      <th>근거·한계</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>유효·중복 제거 생성 구조</td>
+      <td>20,000</td>
+      <td>—</td>
+      <td>7,285</td>
+      <td>유효 canonical parent SMILES 중복 제거; 최대20,000개</td>
+      <td>사용자 목표 1–2만 개. 부모별 기회를 보존하는 round-robin으로 실제 생성된20,534종 중20,000개를 분석 풀에 포함; 제외534종은 raw occurrence에 보존</td>
+    </tr>
+    <tr>
+      <td>활성·물성 계산 성공</td>
+      <td>20,000</td>
+      <td>0</td>
+      <td>7,285</td>
+      <td>기존 동결 모델·RDKit 물성 계산 성공</td>
+      <td>모델 재학습 없음; 계산 실패는 보존하고 점수 합격으로 취급하지 않음</td>
+    </tr>
+    <tr>
+      <td>혼합 활성 MLP 통과</td>
+      <td>16,952</td>
+      <td>3,048</td>
+      <td>5,763</td>
+      <td>jh2_mixed_classifier_score ≥0.10</td>
+      <td>원래 주 후보에 사용한 사용자 지정 탐색 경계 유지; 보정된 활성 확률 경계가 아님</td>
+    </tr>
+    <tr>
+      <td>Ro5 통과</td>
+      <td>16,893</td>
+      <td>59</td>
+      <td>5,732</td>
+      <td>MW&gt;500, cLogP&gt;5, HBD&gt;5, HBA&gt;10 중 위반 ≤1</td>
+      <td>원래 프로젝트의 Ro5 경계·위반 1개 허용 정책 유지</td>
+    </tr>
+    <tr>
+      <td>유기 구조 통과</td>
+      <td>16,893</td>
+      <td>0</td>
+      <td>5,732</td>
+      <td>원본 생성 구조 금속·dummy atom 없음; 부모 구조 탄소 있음; 단순 무기 탄소 제외</td>
+      <td>원본 생성 occurrence의 유기 여부를 보존. 같은 부모가 여러 방식으로 생성됐으면 유기 원본 occurrence가 하나 이상 있어야 통과</td>
+    </tr>
+    <tr>
+      <td>생성 단계 PAINS 제외</td>
+      <td>16,834</td>
+      <td>59</td>
+      <td>5,709</td>
+      <td>RDKit PAINS A+B+C 480개 패턴 일치 0</td>
+      <td>기존 PAINS 제외 기준; assay 간섭이 없다는 실험적 인증은 아님</td>
+    </tr>
+    <tr>
+      <td>ChEMBL 37 부재 구조</td>
+      <td>16,772</td>
+      <td>62</td>
+      <td>5,707</td>
+      <td>ChEMBL 37 전체 원본 행에서 부모 구조 및 isotope/stereo-free connectivity 일치 없음</td>
+      <td>2,897,819행에 대한 구조 부재 확인; 특허·문헌·전 세계 화합물 신규성 보장은 아님</td>
+    </tr>
+    <tr>
+      <td>생성 점수 상위 도킹 대상</td>
+      <td>1,000</td>
+      <td>15,772</td>
+      <td>319</td>
+      <td>reward↓, 혼합 MLP↓, SA↑, SMILES↑ 순서 상위1,000</td>
+      <td>사용자 지정 도킹 규모1,000. reward는 기존 혼합 MLP·Ro5 desirability·PAINS 없음·SA desirability의 같은 가중 기하평균; 새 SA 임계값 없음</td>
+    </tr>
+    <tr>
+      <td>준비·도킹 성공</td>
+      <td>1,000</td>
+      <td>0</td>
+      <td>319</td>
+      <td>새3D 준비 및 GNINA 결과 존재; 모든 반환 포즈 보존</td>
+      <td>검증된8S9A 수용체·22Å상자·CNN rescore·exhaustiveness16·seed20261130·num_modes9 그대로 사용; 실패는 별도 기록</td>
+    </tr>
+    <tr>
+      <td>포즈 신뢰도 통과</td>
+      <td>946</td>
+      <td>54</td>
+      <td>296</td>
+      <td>9포즈 중 CNNscore ≥0.80인 포즈 존재; 그 안에서 affinity 최저 포즈</td>
+      <td>원래 후보의0.80 기준 그대로. 재도킹 정답 포즈0.8034를 참조한 사용자 결정; 단일 사례가 전체 포즈 정확도를 보장하지는 않음</td>
+    </tr>
+    <tr>
+      <td>용해도 P25</td>
+      <td>933</td>
+      <td>13</td>
+      <td>290</td>
+      <td>교수님 예측 logS ≥ -5.4070321554440035</td>
+      <td>기존 저장 모델·승인 참조2579개 P25 고정; 참조1935개(75.03%) 유지; 표시값 −5.407032와 통과 집합 동일</td>
+    </tr>
+    <tr>
+      <td>ADMET 보통</td>
+      <td>763</td>
+      <td>170</td>
+      <td>219</td>
+      <td>30항목 모두: 낮음 선호 ≤98.25513765025204, 높음 선호 ≥1.7448623497479616</td>
+      <td>기존 승인 참조2579개 중1940개(75.22%) 공동 유지 경계; 맥락 의존 항목 제외; 새 보정 없음</td>
+    </tr>
+    <tr>
+      <td>PAINS 제외 재확인</td>
+      <td>763</td>
+      <td>0</td>
+      <td>219</td>
+      <td>RDKit PAINS A+B+C480패턴 매칭0</td>
+      <td>생성 후 필터와 같은 카탈로그 재검사; 앞 단계 통과 집합이므로 추가 제외0이어도 정상</td>
+    </tr>
+    <tr>
+      <td>동일 최종 기준 통과</td>
+      <td>568</td>
+      <td>195</td>
+      <td>168</td>
+      <td>−선정 affinity / 중원자 수 ≥0.30</td>
+      <td>사용자가 채택한 기존 도킹LE 기준; 실측 열역학·효능 기준 아님; 후보 확정 아님</td>
+    </tr>
+  </tbody>
+</table></section></div></body></html>

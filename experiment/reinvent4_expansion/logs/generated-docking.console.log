@@ -1,0 +1,51 @@
+PREPARED 25/1000
+PREPARED 50/1000
+PREPARED 75/1000
+PREPARED 100/1000
+PREPARED 125/1000
+PREPARED 150/1000
+PREPARED 175/1000
+PREPARED 200/1000
+PREPARED 225/1000
+PREPARED 250/1000
+PREPARED 275/1000
+PREPARED 300/1000
+PREPARED 325/1000
+PREPARED 350/1000
+PREPARED 375/1000
+PREPARED 400/1000
+PREPARED 425/1000
+PREPARED 450/1000
+PREPARED 475/1000
+PREPARED 500/1000
+PREPARED 525/1000
+PREPARED 550/1000
+PREPARED 575/1000
+PREPARED 600/1000
+PREPARED 625/1000
+PREPARED 650/1000
+PREPARED 675/1000
+PREPARED 700/1000
+PREPARED 725/1000
+PREPARED 750/1000
+PREPARED 775/1000
+PREPARED 800/1000
+PREPARED 825/1000
+PREPARED 850/1000
+PREPARED 875/1000
+PREPARED 900/1000
+PREPARED 925/1000
+PREPARED 950/1000
+PREPARED 975/1000
+PREPARED 1000/1000
+SHARD_COMPLETE {"shard": 0, "units": 100, "success": 100, "failed": 0, "poses": 900, "raw_SDF_sha256": "1b791d46af9a2a5445787f23650d5761c9d483701ed8b28fbcbf5926c2a85dfb", "gzip_roundtrip_verified": true, "gnina_seconds": 598.0509370930004, "wall_seconds": 599.0415487000137, "completed_utc": "2026-12-06T10:51:49.119484+00:00", "files": {"poses.sdf.gz": "742f357a388aacfeaf8fc646ebf63fbc39209941aeb79d291b587c0292e2d0ba", "results.parquet": "999188a4ad7c7c5f7444fc8f156e879a21f45c101b42d137a769a0597f549a4a", "pose_metrics.parquet": "de07e61381cffd45a8c4e1ee6c17a209d24803fe670eca6377d731d901730c19", "attempts.json": "cc72df4eff7351ecb799e2f8189d9e36a8fc875be893db465cb6bb7bb7224d3a"}}
+SHARD_COMPLETE {"shard": 1, "units": 100, "success": 100, "failed": 0, "poses": 900, "raw_SDF_sha256": "cee9cae0fa1fcb4a698496bd941965ea63e9a11bdb696fa8b0d907a77b7f88bb", "gzip_roundtrip_verified": true, "gnina_seconds": 675.5810548010004, "wall_seconds": 676.5229644999781, "completed_utc": "2026-12-06T11:03:05.667769+00:00", "files": {"poses.sdf.gz": "ccce8bf4aea4bbf3e13c0f254a5078a9e761658438e041fd6821ca4089b7af71", "results.parquet": "0e47150ce78f297d66204525045afdc691aa2b4e03a08507bfa17cd8d7fb3726", "pose_metrics.parquet": "816ffb32c9017f7f54a347c51105e31baf57e404a07cd3084eb19dcc82075b6e", "attempts.json": "556aba3063a1d96b0d5fb152befe8e94d1e66a7ef351a6b4e6cb503fa73d7a36"}}
+SHARD_COMPLETE {"shard": 2, "units": 100, "success": 100, "failed": 0, "poses": 900, "raw_SDF_sha256": "22179de7947ff8f6e354fe2843c50cf13e42b629dbd86198cc414afc39c0fd1b", "gzip_roundtrip_verified": true, "gnina_seconds": 690.0756436940001, "wall_seconds": 691.0265932000184, "completed_utc": "2026-12-06T11:14:36.730123+00:00", "files": {"poses.sdf.gz": "4ffda839bf71af60709b345db8f3ad3b9cc0a38f6a935408ff7a5fa4a3f81c20", "results.parquet": "e9c5a1b42694c7deee6bf5162cec00df0d6382038368c8cdefb3d076f4a5646e", "pose_metrics.parquet": "a5b667a2abaf8f3d16811869f141c590ffa09c81432d4317b8b3951b23aadc73", "attempts.json": "bfbebbf2c8dba6a3f1cb06c9c4f3d9c3500911a13cafbd5a3aed657d2c411695"}}
+SHARD_COMPLETE {"shard": 3, "units": 100, "success": 100, "failed": 0, "poses": 900, "raw_SDF_sha256": "9194dc6f37fcbaffb9e27ad65a0b76b710f625b89665caa209cc457057d17065", "gzip_roundtrip_verified": true, "gnina_seconds": 689.0837079639996, "wall_seconds": 689.9850864000036, "completed_utc": "2026-12-06T11:26:06.748939+00:00", "files": {"poses.sdf.gz": "f32cb6a30828e10e2c6bbe90321efe1e7b0c17a37b166986494b51691b6a3802", "results.parquet": "a9ce0c0b09ebc2b05056dfef7087544b86876695a50d0a12991a63cd2abcaedf", "pose_metrics.parquet": "d1ec02a9198261d4f67e096700b24fd10164238993402ce765c733affe63144a", "attempts.json": "2bb52ff40d64ba34a0c61e7c8ddae0a8cd0094d3c5b21f8c1cfef8002002fa8c"}}
+SHARD_COMPLETE {"shard": 4, "units": 100, "success": 100, "failed": 0, "poses": 900, "raw_SDF_sha256": "89fca38a595ad42dc9eceb2299498ed23b1ff86b80ced742b806b051c6d5e32a", "gzip_roundtrip_verified": true, "gnina_seconds": 715.599352489, "wall_seconds": 716.4937739000015, "completed_utc": "2026-12-06T11:38:03.274967+00:00", "files": {"poses.sdf.gz": "2a45e07dac964395587a4ff21bb1d6c2440bbfc1036233e53e655b643aac797d", "results.parquet": "8f9e5432327d50c31326790bacc72c964d5a40375e1f666f1c3c42f6ed29f387", "pose_metrics.parquet": "19f9b185b11b42ce43c6e76b212bc0364918697e31366619a94a3753a6369ba8", "attempts.json": "47c4b29fbf0afb07eeeda70666e1280feaa9152cbfa72d351ea2c2ba8b49c3e6"}}
+SHARD_COMPLETE {"shard": 5, "units": 100, "success": 100, "failed": 0, "poses": 900, "raw_SDF_sha256": "54b8c76ec438f4378fe67f25418e4018e4706e907751a5b00bd225afaa511f05", "gzip_roundtrip_verified": true, "gnina_seconds": 684.8673534419995, "wall_seconds": 685.729800400004, "completed_utc": "2026-12-06T11:49:29.028206+00:00", "files": {"poses.sdf.gz": "561e4559b89df7359b2b6874ec2642423a499e6605f3a2e442df2d66437f7a0e", "results.parquet": "ab5565617fe17c7610712ed4bac228436c1739959f364f8a5ef2deb0053d4860", "pose_metrics.parquet": "4c61c1fa56d2e3c520ee47772df25b1c47c4971122fae7765016559567efd5e2", "attempts.json": "620ebaac59a3f27e9e8d2cf0bb2dd2ae3f8ea8ec2218d8183d96ea872e44651b"}}
+SHARD_COMPLETE {"shard": 6, "units": 100, "success": 100, "failed": 0, "poses": 900, "raw_SDF_sha256": "ebb31008efef12f5b7dc73eee52235a09a568caa4e274368416ff3e518ee01eb", "gzip_roundtrip_verified": true, "gnina_seconds": 695.2574194549998, "wall_seconds": 696.1391304000281, "completed_utc": "2026-12-06T12:01:05.194700+00:00", "files": {"poses.sdf.gz": "a5f33b2f360d701ed2a7b7e56427ea3258d2426dab62a69eb809ca06b3616d50", "results.parquet": "eddcf4f4b8e0602a284edc6440aa5995daed95bee999a7c19711163385da4140", "pose_metrics.parquet": "ab1b5d76f3eb87bd0c8c1f48e0cb1a3e2ffe559e73a2c61a7153903557620eb7", "attempts.json": "9e440cc4368de74b603842679cfcbba9762e61b283c2c3a0193d07e4d52eca31"}}
+SHARD_COMPLETE {"shard": 7, "units": 100, "success": 100, "failed": 0, "poses": 900, "raw_SDF_sha256": "3e9a4e286422c33a3d4fc3b9eca75370c2a57d2bc599093826b962e92bda02b7", "gzip_roundtrip_verified": true, "gnina_seconds": 705.4360472830012, "wall_seconds": 706.4506427999877, "completed_utc": "2026-12-06T12:12:51.668328+00:00", "files": {"poses.sdf.gz": "c953c785cfc65cd9c92a95263889f1e167f2bfc7dec16eb9e8d467c15cd1a7e7", "results.parquet": "69ac2be01adfe46719040dd13676903cc716a0a0e8c70f3bb92ad81a21f51141", "pose_metrics.parquet": "59d3258a190bffd20843e886f8151dd8f2def49608e4296f1e35b3d4e6fc1b23", "attempts.json": "9de05d78fed09792fe64a6ad54a9d3b762427a63878701e0aab1081eac50c0a7"}}
+SHARD_COMPLETE {"shard": 8, "units": 100, "success": 100, "failed": 0, "poses": 900, "raw_SDF_sha256": "2858dc36256c2dd5fb75ad6b50955f35ce5435b963e9cf759175b852a9006043", "gzip_roundtrip_verified": true, "gnina_seconds": 738.5060923340006, "wall_seconds": 739.3651785000111, "completed_utc": "2026-12-06T12:25:11.063957+00:00", "files": {"poses.sdf.gz": "45f7261b4283f3cc595d7f75c1ee362424b73c21202f7cea9cc860741bedeb3d", "results.parquet": "2b52e70e0588b47f4502371ffb1199ebf0869011d9ee95033c721b8ba998784d", "pose_metrics.parquet": "d03b90d4d69ad4169b4af92a9a976d17f85948cc64303730aaa2cb2f9271ea64", "attempts.json": "b58cf6d96f6ab58142d88b50cddec02c5726a94746eb4a01b147b4caac7a8074"}}
+SHARD_COMPLETE {"shard": 9, "units": 100, "success": 100, "failed": 0, "poses": 900, "raw_SDF_sha256": "c154ba61aa44b04321ce208256ee6a3b745fdc8134dc86ab8709162ab3c91b07", "gzip_roundtrip_verified": true, "gnina_seconds": 727.3343888540003, "wall_seconds": 728.1737564999785, "completed_utc": "2026-12-06T12:37:19.266045+00:00", "files": {"poses.sdf.gz": "aec774753bc211dcc11a9d1048b1241eefbaf426b6707f12e3ff2afbf6d39fd6", "results.parquet": "92b7a888ba405b2ddb225e2de923c8ea391376e0f1c6da9b4efe367dc462e6ba", "pose_metrics.parquet": "c67b1abf5b61cf6dc1061d6432c4e7f36493f66e857fa5244151bb983f9754a6", "attempts.json": "00e61803d4f498a0babb0ef08b30ef4531aa4ac2d2d1177aad3cbc0f680ac2fc"}}
+DOCKING_COMPLETE {"complete": true, "completed_utc": "2026-12-06T12:37:22.540114+00:00", "input_IDs": 1000, "successful_IDs": 1000, "failed_IDs": 0, "input_equals_success_union_failure": true, "success_failure_disjoint": true, "all_poses_retained": 9000, "maximum_requested_modes": 9, "fewer_than_9_pose_successes": 0, "all_returned_validated_poses_retained": true, "mode": {"name": "rescore_e16", "cnn": "rescore", "exhaustiveness": 16}, "seed": 20261130, "GNINA_seconds": 6919.791997409002, "receptor_and_box_unchanged": true, "candidate_status": "exploratory_not_confirmed", "outputs_sha256": {"unit_results.parquet": "60c003324e6947b014bc6368bf1ae158721f038e19d9396a33198ac1ecabe998", "all_pose_metrics.parquet": "bf6976dd19d2e899155825a90f350248aa6893c9e0cb2e508c5b43d625d1fe95", "all_poses.sdf.gz": "9a67079dc78b0adfde9c1c273f8f740b88244d223b7931b31e98832b0a609005"}}

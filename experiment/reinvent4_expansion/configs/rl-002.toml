@@ -1,0 +1,64 @@
+run_type = "staged_learning"
+device = "cuda:0"
+json_out_config = "C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/configs/rl-002.resolved.json"
+tb_logdir = "C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/rl/tensorboard/rl-002"
+
+[parameters]
+prior_file = "C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/priors/pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior"
+agent_file = "C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/rl/chunk-001.chkpt"
+smiles_file = "C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/seeds.smi"
+summary_csv_prefix = "C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/rl/chunk-002"
+use_checkpoint = false
+purge_memories = true
+batch_size = 8
+sample_strategy = "multinomial"
+temperature = 1.0
+distance_threshold = 99999
+randomize_smiles = false
+isomeric_smiles = true
+tb_isim = false
+
+[learning_strategy]
+type = "dap"
+sigma = 128
+rate = 0.0001
+
+[[stage]]
+chkpt_file = "C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/rl/chunk-002.chkpt"
+termination = "null"
+max_steps = 10
+min_steps = 0
+
+[stage.scoring]
+type = "geometric_mean"
+
+[[stage.scoring.component]]
+[stage.scoring.component.ExternalProcess]
+
+[[stage.scoring.component.ExternalProcess.endpoint]]
+name = "Frozen mixed MLP"
+weight = 1.0
+params.executable = "C:/Python314/python.exe"
+params.args = "\"C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/score_frozen.py\""
+params.property = "activity"
+
+[[stage.scoring.component.ExternalProcess.endpoint]]
+name = "Ro5 desirability"
+weight = 1.0
+params.executable = "C:/Python314/python.exe"
+params.args = "\"C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/score_frozen.py\""
+params.property = "ro5"
+
+[[stage.scoring.component.ExternalProcess.endpoint]]
+name = "PAINS free"
+weight = 1.0
+params.executable = "C:/Python314/python.exe"
+params.args = "\"C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/score_frozen.py\""
+params.property = "pains_free"
+
+[[stage.scoring.component.ExternalProcess.endpoint]]
+name = "SA desirability"
+weight = 1.0
+params.executable = "C:/Python314/python.exe"
+params.args = "\"C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/score_frozen.py\""
+params.property = "sa_desirability"

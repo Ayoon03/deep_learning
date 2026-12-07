@@ -1,0 +1,9 @@
+{
+  "number": 2,
+  "filename": "part-002.parquet",
+  "rows": 256,
+  "failed": 0,
+  "sha256": "eda0f0bcc294575d5970010b54b7e618e4acf73e274daec1dedd55aa0fcf9542",
+  "inference_seconds": 6.148069999995641,
+  "completed_utc": "2026-12-07T04:07:45.249629+00:00"
+}

@@ -1,0 +1,7 @@
+﻿population,molecule_n,distinct_scaffolds_including_acyclic_bucket,distinct_nonempty_ring_scaffolds,acyclic_molecule_n,scaffolds_not_in_final_5_including_acyclic_bucket,scaffolds_shared_with_final_5,union_with_final_5_scaffold_n
+original_final_5,5,5,5,0,0,5,5
+all_valid_unique_generated,20000,7285,7285,0,7280,5,7285
+all_filtered_novel_generated,16772,5707,5707,0,5702,5,5707
+docking_input,1000,319,319,0,314,5,319
+successful_docking,1000,319,319,0,314,5,319
+CNNscore_ge_0p80,946,296,296,0,292,4,297

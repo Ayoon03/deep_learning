@@ -1,0 +1,387 @@
+18:33:45 <INFO> Started REINVENT 4.8.24 (C) AstraZeneca 2017, 2023 on 2026-12-06
+18:33:45 <INFO> Command line: C:\Users\DS\miniconda3\envs\reinvent4\Scripts\reinvent -s 20261209 -l C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\logs\rl-003.reinvent.log C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\configs\rl-003.toml
+18:33:45 <INFO> Reading run configuration from C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\configs\rl-003.toml using format toml
+18:33:45 <INFO> User DS on host DESKTOP-U1S65FS
+18:33:45 <INFO> Python version 3.11.18
+18:33:45 <INFO> PyTorch version 2.12.0+cu126 git 7661cd9c6b841b62b7f411aa52ec51f05457263b
+18:33:45 <INFO> PyTorch compiled with CUDA version 12.6
+18:33:45 <INFO> RDKit version 2026.09.1
+18:33:45 <INFO> Platform Windows-10-10.0.26300-SP0
+18:33:45 <INFO> Number of PyTorch CUDA devices 1
+18:33:45 <INFO> Using GPU device:0 NVIDIA GeForce RTX 4060
+18:33:45 <INFO> GPU memory: 7106 MiB free, 8187 MiB total
+18:33:45 <INFO> Set seed for all random generators to 20261209
+18:33:45 <INFO> Writing TensorBoard summary to C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\rl\tensorboard\rl-003
+18:33:45 <INFO> Writing JSON config file to C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\configs\rl-003.resolved.json
+18:33:45 <INFO> Starting 1 stage of Reinforcement Learning
+18:33:45 <WARN> C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\priors\pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior does not contain metadata
+18:33:45 <INFO> Number of network parameters: 17,713,863
+18:33:45 <INFO> Network architecture:
+EncoderDecoder(
+  (encoder): Encoder(
+    (layers): ModuleList(
+      (0-5): 6 x EncoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-1): 2 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (decoder): Decoder(
+    (layers): ModuleList(
+      (0-5): 6 x DecoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (src_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-2): 3 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (src_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (tgt_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (generator): Generator(
+    (proj): Linear(in_features=256, out_features=455, bias=True)
+  )
+)
+18:33:45 <INFO> C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\rl\chunk-002.chkpt has valid hash:
+{ 'comments': ['REINVENT4', 'RL', 'RL', 'RL', 'RL', 'RL'],
+  'creation_date': 1796549445.309851,
+  'date_format': 'UNIX epoch',
+  'hash_id': '229a7da77c31e571fd7961508509a239',
+  'hash_id_format': 'xxhash.xxh3_128_hex 3.8.2',
+  'model_id': '4fb074b96e19418e9ba6e1c768f797c7',
+  'model_id_format': 'uuid.uuid4 3.11.18',
+  'origina_data_source': 'unknown',
+  'updates': [ 1796549494.9239652,
+               1796549553.6666605,
+               1796549553.9672277,
+               1796549613.4701645,
+               1796549613.770905]}
+18:33:45 <INFO> Number of network parameters: 17,713,863
+18:33:45 <INFO> Network architecture:
+EncoderDecoder(
+  (encoder): Encoder(
+    (layers): ModuleList(
+      (0-5): 6 x EncoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-1): 2 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (decoder): Decoder(
+    (layers): ModuleList(
+      (0-5): 6 x DecoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (src_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-2): 3 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (src_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (tgt_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (generator): Generator(
+    (proj): Linear(in_features=256, out_features=455, bias=True)
+  )
+)
+18:33:45 <INFO> Using generator Mol2Mol
+18:33:45 <INFO> Prior read from C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/priors/pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior
+18:33:45 <INFO> Agent read from C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/rl/chunk-002.chkpt
+18:33:45 <INFO> Input molecules/fragments read from file C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/seeds.smi
+18:33:45 <INFO> Using reward strategy dap
+18:33:45 <INFO> Purging diversity filter memories after each stage
+18:33:45 <ERRO> Component reinvent_plugins.components.OpenEye.comp_rocs could not be imported: No module named 'openeye'
+18:33:45 <INFO> Registered scoring component GroupCount
+18:33:45 <INFO> Registered scoring component FragmentQed
+18:33:45 <INFO> Registered scoring component FragmentSlogP
+18:33:45 <INFO> Registered scoring component FragmentMolecularWeight
+18:33:45 <INFO> Registered scoring component FragmentTPSA
+18:33:45 <INFO> Registered scoring component FragmentDistanceMatrix
+18:33:45 <INFO> Registered scoring component FragmentNumAtomStereoCenters
+18:33:45 <INFO> Registered scoring component FragmentHBondAcceptors
+18:33:45 <INFO> Registered scoring component FragmentHBondDonors
+18:33:45 <INFO> Registered scoring component FragmentNumRotBond
+18:33:45 <INFO> Registered scoring component FragmentCsp3
+18:33:45 <INFO> Registered scoring component Fragmentnumsp
+18:33:45 <INFO> Registered scoring component Fragmentnumsp2
+18:33:45 <INFO> Registered scoring component Fragmentnumsp3
+18:33:45 <INFO> Registered scoring component FragmentEffectiveLength
+18:33:45 <INFO> Registered scoring component FragmentGraphLength
+18:33:45 <INFO> Registered scoring component FragmentLengthRatio
+18:33:45 <INFO> Registered scoring component FragmentNumHeavyAtoms
+18:33:45 <INFO> Registered scoring component FragmentNumHeteroAtoms
+18:33:45 <INFO> Registered scoring component FragmentNumRings
+18:33:45 <INFO> Registered scoring component FragmentNumAromaticRings
+18:33:45 <INFO> Registered scoring component FragmentNumAliphaticRings
+18:33:45 <INFO> Registered scoring component FragmentSlogP
+18:33:45 <INFO> Registered scoring component MatchingSubstructure
+18:33:45 <INFO> Registered scoring component MolVolume
+18:33:45 <INFO> Registered scoring component Qed
+18:33:45 <INFO> Registered scoring component LargestRingSize
+18:33:45 <INFO> Registered scoring component MolecularWeight
+18:33:45 <INFO> Registered scoring component GraphLength
+18:33:45 <INFO> Registered scoring component NumAtomStereoCenters
+18:33:45 <INFO> Registered scoring component HBondAcceptors
+18:33:45 <INFO> Registered scoring component HBondDonors
+18:33:45 <INFO> Registered scoring component NumRotBond
+18:33:45 <INFO> Registered scoring component Csp3
+18:33:45 <INFO> Registered scoring component numsp
+18:33:45 <INFO> Registered scoring component numsp2
+18:33:45 <INFO> Registered scoring component numsp3
+18:33:45 <INFO> Registered scoring component NumHeavyAtoms
+18:33:45 <INFO> Registered scoring component NumHeteroAtoms
+18:33:45 <INFO> Registered scoring component NumRings
+18:33:45 <INFO> Registered scoring component NumAromaticRings
+18:33:45 <INFO> Registered scoring component NumAliphaticRings
+18:33:45 <INFO> Registered scoring component SlogP
+18:33:45 <INFO> Registered scoring component LargestRingSize
+18:33:45 <INFO> Registered scoring component PMI
+18:33:45 <INFO> Registered scoring component RDKitDescriptors
+18:33:45 <INFO> Registered scoring component TanimotoSimilarity
+18:33:45 <INFO> Registered scoring component TanimotoDistance
+18:33:45 <INFO> Registered scoring component TPSA
+18:33:45 <INFO> Registered scoring component SAScore
+18:33:45 <ERRO> Component reinvent_plugins.components.comp_chemprop could not be imported: No module named 'chemprop'
+18:33:45 <ERRO> Component reinvent_plugins.components.comp_chemprop2 could not be imported: No module named 'chemprop'
+18:33:45 <INFO> Registered scoring component CustomAlerts
+18:33:45 <INFO> Registered scoring component DockStream
+18:33:45 <INFO> Registered scoring component ExternalProcess
+18:33:45 <INFO> Registered scoring component REST
+18:33:45 <INFO> Registered scoring component Icolos
+18:33:45 <INFO> Registered scoring component MMP
+18:33:45 <INFO> Registered scoring component Qptuna
+18:33:45 <INFO> Registered scoring component ReactionFilter
+18:33:45 <INFO> Registered scoring component RingPrecedence
+18:33:45 <INFO> Registered scoring component Maize
+18:33:45 <INFO> Registered scoring component SynthSense
+18:33:45 <INFO> Registered scoring component CAZP
+18:33:45 <INFO> Creating scoring component ExternalProcess
+18:33:45 <INFO> Writing tabular data for stage to C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/rl/chunk-003_1.csv
+18:33:45 <INFO> Starting stage 1 <<<
+18:33:47 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2cccc(-c3c[nH]c(=O)n3)c2)CC1 failed to sanitize.
+18:33:50 <INFO> Score: 0.75 Agent NLL: 8.92 Valid:  95% Step: 1
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES Frozen mixed MLP Frozen mixed MLP (raw) Ro5 desirability Ro5 desirability (raw) PAINS free PAINS free (raw) SA desirability SA desirability (raw)
+ | 7.4527 7.0337 106.5718 0.8875430 NC(=O)c1cnc(N2CCCC(N)C2)nc1Nc1cccc(C(=O)N2CC(C(F)(F)F)C2)c1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.8181370 0.8181 1.0000000 1.0000 1.0000000 1.0000 0.7584580 0.7585
+ | 14.1315 14.0193 82.8660 0.7569164 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cn(-c2ccccc2)c(=O)nc1-c1cccnc1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.4419320 0.4419 1.0000000 1.0000 1.0000000 1.0000 0.7427389 0.7427
+ | 7.6750 8.6342 111.0537 0.9350619 CC(=O)N1CCCN(C(=O)c2cccc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)c2)CC1 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.9836890 0.9837 1.0000000 1.0000 1.0000000 1.0000 0.7771479 0.7771
+ | 6.7184 6.1025 95.6040 0.7945819 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCCCC2)cc(C(F)(F)F)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.5206174 0.5206 1.0000000 1.0000 1.0000000 1.0000 0.7656601 0.7657
+ | 5.6986 6.8293 99.6507 0.8318757 Cc1cc(-c2ccc3nnc(C)n3n2)ccc1NC(=O)C1CCN(S(C)(=O)=O)CC1 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.5699615 0.5700 1.0000000 1.0000 1.0000000 1.0000 0.8402109 0.8402
+ | 7.4249 9.2106 90.7690 0.7810908 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cccc(C(=O)N2CC3CCC2C3)c1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.5825738 0.5826 1.0000000 1.0000 1.0000000 1.0000 0.6389327 0.6389
+ | 10.9363 17.8656 101.9043 0.9357022 CCc1cc(=O)n(-c2ccccc2)cc1Nc1nc(N2CCCC2)ncc1C(N)=O 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.9339344 0.9339 1.0000000 1.0000 1.0000000 1.0000 0.8207942 0.8208
+ | 9.2930 12.7073 109.7144 0.9564198 CC(=O)N1CCN(C(=O)c2cccc(Nc3nc(N4CCCCC4)ncc3C(N)=O)c2)CC1 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.9881819 0.9882 1.0000000 1.0000 1.0000000 1.0000 0.8467543 0.8468
+ | 11.1164 12.3306 49.0522 0.4795531 CCN1CCN(C(=O)c2cc(Nc3nc(N4CCCC(C)C4)ncc3C(N)=O)cc(C(F)(F)F)c2)CC1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.1383594 0.1384 0.5000000 0.5000 1.0000000 1.0000 0.7644835 0.7645
+ | 8.0027 7.7048 25.0276 0.2557225 CCS(=O)(=O)N1CCC(C(=O)Nc2cccc(-c3ccc4nnc(SC)n4n3)c2)CC1 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.0051591 0.0052 1.0000000 1.0000 1.0000000 1.0000 0.8288941 0.8289
+18:33:55 <INFO> Score: 0.76 Agent NLL: 9.50 Valid: 100% Step: 2
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES Frozen mixed MLP Frozen mixed MLP (raw) Ro5 desirability Ro5 desirability (raw) PAINS free PAINS free (raw) SA desirability SA desirability (raw)
+ | 9.5695 8.7772 106.9190 0.9038761 CC1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@@H](N)C4)ncc3C(N)=O)c2)CCO1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.8966551 0.8967 1.0000000 1.0000 1.0000000 1.0000 0.7444064 0.7444
+ | 11.3163 11.7102 79.7213 0.7143081 NC(=O)c1cnc(N2CCC(N)C(CO)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.7247975 0.7248 0.5000000 0.5000 1.0000000 1.0000 0.7183822 0.7184
+ | 4.9923 5.5950 112.3583 0.9215101 CN1CCN(C(=O)c2ccc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)cc2)CC1=O 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.9356389 0.9356 1.0000000 1.0000 1.0000000 1.0000 0.7707120 0.7707
+ | 9.9043 14.1025 104.3544 0.9254451 NC(=O)c1cnc(N2CC2)nc1Nc1cc(C(=O)N2CCCC2)cc(C(F)(F)F)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.8737785 0.8738 1.0000000 1.0000 1.0000000 1.0000 0.8394625 0.8395
+ | 12.6429 15.7672 68.5156 0.6584590 CC(C)S(=O)(=O)N1CCC(C(=O)Nc2ccc3nnc(-c4ccc(F)cc4)n3n2)CC1 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.2259545 0.2260 1.0000000 1.0000 1.0000000 1.0000 0.8319436 0.8319
+ | 4.8832 7.8676 112.1004 0.9372501 NC(=O)c1cnc(N2CCCC(N)C2)nc1Nc1cccc(C(=O)N2CCC2)c1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.9706580 0.9707 1.0000000 1.0000 1.0000000 1.0000 0.7949792 0.7950
+ | 12.1293 12.9082 70.5436 0.6519678 NC(=O)c1cnc(N2CC[C@@H]3CCCC[C@H]3C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.7415141 0.7415 0.3333333 0.3333 1.0000000 1.0000 0.7309815 0.7310
+ | 11.0786 13.8390 106.6675 0.9414571 NC(=O)c1cnc(N2CCCC2)nc1Nc1cccc(C(=O)N2CC[C@H](O)C2)c1 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.9831678 0.9832 1.0000000 1.0000 1.0000000 1.0000 0.7990509 0.7991
+ | 8.8644 15.9915 105.1234 0.9462102 NC(=O)c1cnc(N2CCOCC2)nc1Nc1cc(C(=O)N2CCC2)cc(C(F)F)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.9813859 0.9814 1.0000000 1.0000 1.0000000 1.0000 0.8167905 0.8168
+ | 4.3630 4.8150 71.0705 0.5928551 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)C4)c3)nn12 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.1551836 0.1552 1.0000000 1.0000 1.0000000 1.0000 0.7960648 0.7961
+18:33:57 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2cccc(-c3cc4nnc(C5CC5)n4n3)c2)CC1 failed to sanitize.
+18:34:00 <INFO> Score: 0.76 Agent NLL: 8.61 Valid:  95% Step: 3
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES Frozen mixed MLP Frozen mixed MLP (raw) Ro5 desirability Ro5 desirability (raw) PAINS free PAINS free (raw) SA desirability SA desirability (raw)
+ | 9.0459 12.6662 100.7170 0.8858058 CC1CS(=O)(=O)CCN1C(=O)c1cccc(Nc2nc(N3CCCC(N)C3)ncc2C(N)=O)c1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.8627996 0.8628 1.0000000 1.0000 1.0000000 1.0000 0.7135824 0.7136
+ | 11.8341 10.4313 74.2994 0.6619585 NC(=O)Oc1ccc(-c2cc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)cn(-c3ccccc3)c2=O)cc1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.5172550 0.5173 0.5000000 0.5000 1.0000000 1.0000 0.7424179 0.7424
+ | 10.9374 9.3083 92.9755 0.7990921 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cccc(C(=O)N2CCn3cccc3C2)c1 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.5447614 0.5448 1.0000000 1.0000 1.0000000 1.0000 0.7484814 0.7485
+ | 13.1922 20.6308 97.9719 0.9265837 COC(C)c1cc(Nc2nc(N3CCOCC3)ncc2C(N)=O)cc(C(=O)N2CCCCC2)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.9614956 0.9615 1.0000000 1.0000 1.0000000 1.0000 0.7666396 0.7666
+ | 6.2122 5.6827 34.4195 0.3132981 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(=O)(=O)CC(C)C)CC4)c3)nn12 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.0116567 0.0117 1.0000000 1.0000 1.0000000 1.0000 0.8265273 0.8265
+ | 15.1127 15.7307 102.6531 0.9248739 COC1CCN(c2ncc(C(N)=O)c(Nc3cccc(C(=O)N4CCC(C)CC4)c3)n2)C1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.9349068 0.9349 1.0000000 1.0000 1.0000000 1.0000 0.7826395 0.7826
+ | 6.7181 7.4926 103.2028 0.8648081 NC(=O)c1cnc(N2CCCC(N)C2)nc1Nc1cc(-c2ccco2)c(=O)n(-c2ccccc2)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.7507766 0.7508 1.0000000 1.0000 1.0000000 1.0000 0.7450207 0.7450
+ | 5.0720 3.1645 114.6715 0.9205932 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@@H](N)C4)ncc3C(N)=O)c2)CC1=O 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.9362867 0.9363 1.0000000 1.0000 1.0000000 1.0000 0.7671179 0.7671
+ | 5.3325 9.3426 106.3149 0.9035744 NC(=O)c1cnc(N2CCOCC2)nc1Nc1cc(C(=O)N2CCC(N)CC2)cc(C(F)(F)F)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.8239111 0.8239 1.0000000 1.0000 1.0000000 1.0000 0.8090498 0.8090
+ | 5.9647 6.8860 62.2273 0.5399475 Cc1nc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn2n1 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.1040163 0.1040 1.0000000 1.0000 1.0000000 1.0000 0.8171551 0.8172
+18:34:01 <INFO> Sampled SMILES CC(C)c1nnc2cc(NC(=O)C3CCN(S(C)(=O)=O)CC3)ccc12 failed to sanitize.
+18:34:04 <INFO> Score: 0.77 Agent NLL: 9.00 Valid:  98% Step: 4
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES Frozen mixed MLP Frozen mixed MLP (raw) Ro5 desirability Ro5 desirability (raw) PAINS free PAINS free (raw) SA desirability SA desirability (raw)
+ | 5.2599 9.2147 104.8173 0.8908749 CC1CCN(C(=O)c2cccc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)c2)CC1C 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.8767798 0.8768 1.0000000 1.0000 1.0000000 1.0000 0.7184167 0.7184
+ | 15.6764 21.1474 99.8290 0.9451279 NC(=O)c1cnc(N2CCCC2)nc1Nc1cc(=O)n(-c2ccccc2)nc1Oc1ccccc1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.9692864 0.9693 1.0000000 1.0000 1.0000000 1.0000 0.8232091 0.8232
+ | 13.4189 16.8615 100.2880 0.9152307 Cc1ccc(C(=O)OC(C)C)cc1Nc1nc(N2CCCC(N)C2)ncc1C(N)=O 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.8964061 0.8964 1.0000000 1.0000 1.0000000 1.0000 0.7827400 0.7827
+ | 7.6145 9.3526 110.2226 0.9341809 NC(=O)c1cnc(N2CCCC(N)C2)nc1Nc1cc(C(=O)N2CCOCC2)ccc1F 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.9807232 0.9807 1.0000000 1.0000 1.0000000 1.0000 0.7765645 0.7766
+ | 9.6291 8.3656 39.3299 0.3726209 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCCN(S(=O)(=O)C5CC5)C4)c3)nn12 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.0248473 0.0248 1.0000000 1.0000 1.0000000 1.0000 0.7758727 0.7759
+ | 23.1931 22.7579 76.0384 0.7718464 Cc1cc(C(=O)N2CCCC2)nc(Nc2cccc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)c2)n1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.9428301 0.9428 0.5000000 0.5000 1.0000000 1.0000 0.7528701 0.7529
+ | 7.5285 7.0575 109.9285 0.9139530 NC(=O)c1cnc(N2CCCC(N)C2)nc1Nc1cn(-c2ccccc2)c(=O)c2ccccc12 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.9052160 0.9052 1.0000000 1.0000 1.0000000 1.0000 0.7708026 0.7708
+ | 3.8539 7.5885 108.9184 0.9102095 CC1CCN(C(=O)c2cccc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)c2)CC1 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.8749467 0.8749 1.0000000 1.0000 1.0000000 1.0000 0.7844837 0.7845
+ | 8.2152 15.0620 106.3077 0.9482001 NC(=O)c1cnc(N2CCCC2)nc1Nc1cc(C(=O)N2CCCC2)cc(N2CCOCC2)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.9771540 0.9772 1.0000000 1.0000 1.0000000 1.0000 0.8272504 0.8273
+ | 14.5630 16.1914 -16.1914 0.0000000 CC(C)c1nnc2cc(NC(=O)C3CCN(S(C)(=O)=O)CC3)ccc12 0 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.0000000 0.0000 0.0000000 0.0000 0.0000000 0.0000 0.0000000 0.0000
+18:34:06 <INFO> Sampled SMILES Cc1cccc(-c2cc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)c[n+](-c3ccccc3)c2=O)c1 failed to sanitize.
+18:34:09 <INFO> Score: 0.76 Agent NLL: 8.60 Valid:  98% Step: 5
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES Frozen mixed MLP Frozen mixed MLP (raw) Ro5 desirability Ro5 desirability (raw) PAINS free PAINS free (raw) SA desirability SA desirability (raw)
+ | 10.1975 11.7532 105.3801 0.9151037 CN1CCC(OC(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.9114009 0.9114 1.0000000 1.0000 1.0000000 1.0000 0.7694348 0.7694
+ | 5.0801 6.3225 111.5711 0.9210433 NC(=O)c1cnc(N2CCC(N)CC2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.8833802 0.8834 1.0000000 1.0000 1.0000000 1.0000 0.8146525 0.8147
+ | 10.0822 15.3645 102.4212 0.9202012 CC1CC(C(=O)c2cccc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)c2)C1 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.9334393 0.9334 1.0000000 1.0000 1.0000000 1.0000 0.7681483 0.7681
+ | 7.4034 6.4146 113.0741 0.9335050 Cc1cc(Nc2nc(N3CCCC(N)C3)ncc2C(N)=O)cc(C(=O)N2CCOCC2)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.9811198 0.9811 1.0000000 1.0000 1.0000000 1.0000 0.7740062 0.7740
+ | 5.7747 9.8812 72.8920 0.6466660 CCS(=O)(=O)N1CCC(C(=O)Nc2ccc3nnc(C)n3n2)CC1 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.2092440 0.2092 1.0000000 1.0000 1.0000000 1.0000 0.8357320 0.8357
+ | 6.8236 9.6943 109.3237 0.9298279 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cccc(C(=O)C2CC2)c1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.9506165 0.9506 1.0000000 1.0000 1.0000000 1.0000 0.7863300 0.7863
+ | 16.3651 14.6753 -14.6753 0.0000000 Cc1cccc(-c2cc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)c[n+](-c3ccccc3)c2=O)c1 0 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.0000000 0.0000 0.0000000 0.0000 0.0000000 0.0000 0.0000000 0.0000
+ | 6.7595 9.2155 109.7227 0.9292048 NC(=O)c1cnc(N2CCCC(N)C2)nc1Nc1cccc(C(=O)N2CCCCCC2)c1 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.9423919 0.9424 1.0000000 1.0000 1.0000000 1.0000 0.7910687 0.7911
+ | 7.4883 8.3696 77.1565 0.6681727 NC[C@@H]1CCCN1c1ncc(C(N)=O)c(Nc2cc(C(=O)N3CCOCC3)cc(C(F)(F)F)c2)n1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.2648113 0.2648 1.0000000 1.0000 1.0000000 1.0000 0.7526938 0.7527
+ | 5.4335 6.6745 84.9638 0.7159240 Cc1ccc(-c2ccc3nnc(C)n3n2)cc1NC(=O)C1CCN(S(C)(=O)=O)CC1 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.3129096 0.3129 1.0000000 1.0000 1.0000000 1.0000 0.8395545 0.8396
+18:34:14 <INFO> Score: 0.76 Agent NLL: 8.04 Valid: 100% Step: 6
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES Frozen mixed MLP Frozen mixed MLP (raw) Ro5 desirability Ro5 desirability (raw) PAINS free PAINS free (raw) SA desirability SA desirability (raw)
+ | 14.7049 15.8131 29.9072 0.3571895 CC(C)N1CCN(CC2CCN(C(=O)c3cccc(Nc4nc(N5CCC[C@H](N)C5)ncc4C(N)=O)c3)CC2)CC1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.0433289 0.0433 0.5000000 0.5000 1.0000000 1.0000 0.7513583 0.7514
+ | 8.7917 13.9676 103.9683 0.9213744 NC(=O)c1cnc(N2CCCCCC2)nc1Nc1cc(-c2ccccc2)n(-c2ccccc2)c(=O)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.8687661 0.8688 1.0000000 1.0000 1.0000000 1.0000 0.8295484 0.8295
+ | 11.7035 16.9330 78.4666 0.7453092 CCC(=O)Nc1ccc(NC(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)cc1 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.7825599 0.7826 0.5000000 0.5000 1.0000000 1.0000 0.7886030 0.7886
+ | 4.8680 9.3426 106.3149 0.9035744 NC(=O)c1cnc(N2CCOCC2)nc1Nc1cc(C(=O)N2CCC(N)CC2)cc(C(F)(F)F)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.8239111 0.8239 1.0000000 1.0000 1.0000000 1.0000 0.8090498 0.8090
+ | 4.0565 5.3443 69.1214 0.5817626 Cc1nnc2ccc(-c3ccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)cc3)nn12 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.1345896 0.1346 1.0000000 1.0000 1.0000000 1.0000 0.8510829 0.8511
+ | 5.8851 10.2965 103.8316 0.8916263 CC1CN(C(=O)c2cccc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)c2)C1C 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.8857691 0.8858 1.0000000 1.0000 1.0000000 1.0000 0.7135278 0.7135
+ | 16.0756 20.0658 77.0285 0.7585496 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1c(-c2ccccc2)ccnc1-c1ccco1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.4392700 0.4393 1.0000000 1.0000 1.0000000 1.0000 0.7537102 0.7537
+ | 2.9489 2.5726 114.9481 0.9181302 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)c2)CC1=O 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.9263071 0.9263 1.0000000 1.0000 1.0000000 1.0000 0.7671179 0.7671
+ | 7.7913 13.8070 83.1558 0.7575216 NC(=O)c1cnc(N2CCOCC2)nc1Nc1cc(C(=O)N2CCCC(C(N)=O)C2)cc(C(F)(F)F)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.8665224 0.8665 0.5000000 0.5000 1.0000000 1.0000 0.7600294 0.7600
+ | 4.8572 5.2165 52.5843 0.4515687 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(=O)(=O)C(C)C)CC4)c3)nn12 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.0500488 0.0500 1.0000000 1.0000 1.0000000 1.0000 0.8308090 0.8308
+18:34:18 <INFO> Score: 0.79 Agent NLL: 7.18 Valid: 100% Step: 7
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES Frozen mixed MLP Frozen mixed MLP (raw) Ro5 desirability Ro5 desirability (raw) PAINS free PAINS free (raw) SA desirability SA desirability (raw)
+ | 4.8924 7.7302 111.6534 0.9326843 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cccc(C(=O)N2CCC2)c1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.9518814 0.9519 1.0000000 1.0000 1.0000000 1.0000 0.7949792 0.7950
+ | 10.7887 7.2109 55.6503 0.4911033 NC(=O)c1cnc(N2CCCC(N)C2)nc1Cc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.0765811 0.0766 1.0000000 1.0000 1.0000000 1.0000 0.7595732 0.7596
+ | 6.2680 10.0338 98.0877 0.8446993 CCC1CCCN(C(=O)c2cccc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)c2)C1 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.6801573 0.6802 1.0000000 1.0000 1.0000000 1.0000 0.7485125 0.7485
+ | 4.0735 6.6690 111.6280 0.9241955 NC(=O)c1cnc(N2CCCCC2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.8848965 0.8849 1.0000000 1.0000 1.0000000 1.0000 0.8244473 0.8244
+ | 5.5803 6.8860 62.2273 0.5399475 Cc1nc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn2n1 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.1040163 0.1040 1.0000000 1.0000 1.0000000 1.0000 0.8171551 0.8172
+ | 5.5317 8.8104 104.8632 0.8880752 CN1CC2CN(C(=O)c3cccc(Nc4nc(N5CCCC(N)C5)ncc4C(N)=O)c3)CC2C1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.8845288 0.8845 1.0000000 1.0000 1.0000000 1.0000 0.7032131 0.7032
+ | 8.5364 7.3031 100.2884 0.8405586 Cc1cccc(-c2cc(Nc3nc(N4CCC[C@@H](N)C4)ncc3C(N)=O)cn(-c3ccccc3)c2=O)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.6585599 0.6586 1.0000000 1.0000 1.0000000 1.0000 0.7580130 0.7580
+ | 10.8714 16.4094 103.3409 0.9355497 NC(=O)c1cnc(N2CCCC2)nc1Nc1cccc(C(=O)N2CCC[C@@H]2C(N)=O)c1 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.9654448 0.9654 1.0000000 1.0000 1.0000000 1.0000 0.7934874 0.7935
+ | 4.7463 9.7811 102.0452 0.8736429 CC1CCCN(C(=O)c2cc(Nc3nc(N4CCOCC4)ncc3C(N)=O)cc(C(F)(F)F)c2)C1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.7580547 0.7581 1.0000000 1.0000 1.0000000 1.0000 0.7684849 0.7685
+ | 9.6716 12.8992 53.6771 0.5201277 CS(=O)(=O)N1CCC(C(=O)Nc2cccc(-c3nc(C4CC4)n[nH]3)c2)CC1 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.0871775 0.0872 1.0000000 1.0000 1.0000000 1.0000 0.8395287 0.8395
+18:34:20 <INFO> Sampled SMILES CCn1c(=O)cn2cc(C(=O)c3cccc(Nc4nc(N5CCC[C@H](N)C5)ncc4C(N)=O)c3)nc2c1=O failed to sanitize.
+18:34:23 <INFO> Score: 0.76 Agent NLL: 8.08 Valid:  98% Step: 8
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES Frozen mixed MLP Frozen mixed MLP (raw) Ro5 desirability Ro5 desirability (raw) PAINS free PAINS free (raw) SA desirability SA desirability (raw)
+ | 7.2306 7.8396 89.8796 0.7634315 CCOC1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.4413746 0.4414 1.0000000 1.0000 1.0000000 1.0000 0.7696142 0.7696
+ | 6.6440 6.7485 92.2874 0.7737180 COc1ccccc1-c1cc(Nc2nc(N3CCCC(N)C3)ncc2C(N)=O)cn(-c2ccccc2)c1=O 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.9458023 0.9458 0.5000000 0.5000 1.0000000 1.0000 0.7578102 0.7578
+ | 3.9196 7.5884 108.9184 0.9102095 CC1CCN(C(=O)c2cccc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)c2)CC1 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.8749467 0.8749 1.0000000 1.0000 1.0000000 1.0000 0.7844837 0.7845
+ | 7.3263 13.6255 107.2130 0.9440508 NC(=O)c1cnc(N2CCCC2)nc1Nc1cc(OC(F)F)cc(C(=O)N2CCOCC2)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.9678711 0.9679 1.0000000 1.0000 1.0000000 1.0000 0.8206611 0.8207
+ | 10.3325 12.0912 76.7288 0.6939056 Cc1cc(-c2ccc3nncn3n2)ccc1NC(=O)C1CCN(S(C)(=O)=O)CC1 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.2771317 0.2771 1.0000000 1.0000 1.0000000 1.0000 0.8365949 0.8366
+ | 6.9834 10.6752 105.8971 0.9107212 CC(C)(C)OC(=O)c1cccc(Nc2nc(N3CCC[C@H](N)C3)ncc2C(N)=O)c1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.8767882 0.8768 1.0000000 1.0000 1.0000000 1.0000 0.7845979 0.7846
+ | 3.2642 6.3696 112.7660 0.9307465 NC(=O)c1cnc(N2CCCC2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.9010395 0.9010 1.0000000 1.0000 1.0000000 1.0000 0.8328787 0.8329
+ | 4.9342 12.9629 109.9964 0.9606197 NC(=O)c1cnc(N2CCCC2)nc1Nc1cccc(C(=O)N2CCCC2)c1 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.9863695 0.9864 1.0000000 1.0000 1.0000000 1.0000 0.8633091 0.8633
+ | 12.6808 13.0793 103.5855 0.9114439 NC(=O)c1cnc(N2CCCC(N)C2)nc1Nc1cc(CO)cc(C(=O)N2CCCC2)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.8940448 0.8940 1.0000000 1.0000 1.0000000 1.0000 0.7718989 0.7719
+ | 2.6857 3.3972 70.0298 0.5736485 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.1279558 0.1280 1.0000000 1.0000 1.0000000 1.0000 0.8462983 0.8463
+18:34:27 <INFO> Score: 0.77 Agent NLL: 8.09 Valid: 100% Step: 9
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES Frozen mixed MLP Frozen mixed MLP (raw) Ro5 desirability Ro5 desirability (raw) PAINS free PAINS free (raw) SA desirability SA desirability (raw)
+ | 9.9907 12.7318 95.9145 0.8487985 NC(=O)c1cnc(N2CCCC(N)C2)nc1Nc1cccc(C(=O)N2CCC2C2CC2)c1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.7002034 0.7002 1.0000000 1.0000 1.0000000 1.0000 0.7413002 0.7413
+ | 10.6329 13.7745 74.9067 0.6928223 CCc1cc(-c2cc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)cn(-c3ccccc3)c2=O)n(C)n1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.6350227 0.6350 0.5000000 0.5000 1.0000000 1.0000 0.7256518 0.7257
+ | 7.8729 14.0092 106.2586 0.9395927 CNC(=O)c1cccc(NC(=O)c2cccc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)c2)c1 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.9902981 0.9903 1.0000000 1.0000 1.0000000 1.0000 0.7870324 0.7870
+ | 5.6615 11.5102 100.7776 0.8772482 NC(=O)c1cnc(N2CCOCC2)nc1Nc1cc(C(=O)NC2CC2)cc(C(F)(F)F)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.7160202 0.7160 1.0000000 1.0000 1.0000000 1.0000 0.8271128 0.8271
+ | 10.7482 15.2695 58.9208 0.5796117 CS(=O)(=O)N1CCC(C(=O)Nc2ccc3nnc(C#N)n3c2)CC1 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.1396974 0.1397 1.0000000 1.0000 1.0000000 1.0000 0.8079049 0.8079
+ | 5.8759 8.8910 102.4954 0.8702062 CC1CC(C)CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.7923267 0.7923 1.0000000 1.0000 1.0000000 1.0000 0.7237429 0.7237
+ | 7.5846 12.3836 103.8147 0.9077991 NC(=O)c1cnc(N2CCC2)nc1Nc1cc(-c2ccncc2)c(=O)n(-c2ccccc2)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.8290827 0.8291 1.0000000 1.0000 1.0000000 1.0000 0.8191457 0.8191
+ | 19.1645 20.1276 95.2560 0.9014348 COc1cccc(OC)c1C(=O)N1CCC(Nc2nc(N3CCCC(N)C3)ncc2C(N)=O)CC1 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.8594387 0.8594 1.0000000 1.0000 1.0000000 1.0000 0.7682851 0.7683
+ | 10.4050 10.7948 107.9331 0.9275620 NC(=O)c1cnc(N2CC[C@H](N)C2)nc1Nc1ccc(C(=O)N2CCOCC2)cc1C(F)(F)F 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.9716967 0.9717 1.0000000 1.0000 1.0000000 1.0000 0.7618003 0.7618
+ | 2.6362 3.3972 70.0298 0.5736485 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.1279558 0.1280 1.0000000 1.0000 1.0000000 1.0000 0.8462983 0.8463
+18:34:32 <INFO> Score: 0.73 Agent NLL: 8.86 Valid:  98% Step: 10
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES Frozen mixed MLP Frozen mixed MLP (raw) Ro5 desirability Ro5 desirability (raw) PAINS free PAINS free (raw) SA desirability SA desirability (raw)
+ | 14.4975 15.2482 97.8404 0.8835044 CC1(C)O[C@H]2CN(C(=O)c3cccc(Nc4nc(N5CCCC(N)C5)ncc4C(N)=O)c3)C[C@@H]2O1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.8837112 0.8837 1.0000000 1.0000 1.0000000 1.0000 0.6894845 0.6895
+ | 9.1062 9.8546 105.6973 0.9027495 Cn1c(-c2ccccc2)cc(Nc2nc(N3CCCC(N)C3)ncc2C(N)=O)cc1=O 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.8663091 0.8663 1.0000000 1.0000 1.0000000 1.0000 0.7666482 0.7666
+ | 13.1766 13.7803 85.3705 0.7746156 CC(C)=C1CCCN(C(=O)c2cccc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)c2)C1 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.4823233 0.4823 1.0000000 1.0000 1.0000000 1.0000 0.7464601 0.7465
+ | 22.1502 23.5319 87.4967 0.8674106 N=Cc1cnc(N2CCCC(N)C2)nc1Nc1cc(C(=O)N2CCOCC2)ccc1C(N)=O 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.7639906 0.7640 1.0000000 1.0000 1.0000000 1.0000 0.7409875 0.7410
+ | 10.5242 10.7622 29.2831 0.3128544 CC(C)Oc1cccc(-c2ccc3nnc(NC(=O)C4CCN(S(C)(=O)=O)CC4)n3n2)c1 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.0116950 0.0117 1.0000000 1.0000 1.0000000 1.0000 0.8191632 0.8192
+ | 7.4469 13.0964 98.0076 0.8679998 CC1CC2CN(C(=O)c3cccc(Nc4nc(N5CCCC(N)C5)ncc4C(N)=O)c3)CC2C1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.8076259 0.8076 1.0000000 1.0000 1.0000000 1.0000 0.7028591 0.7029
+ | 13.6088 11.4586 79.8018 0.7129719 NC(=O)c1cnc(N2CCCC(N)C2)nc1Nc1cc(-c2ccc(F)cc2)c(=O)n(-c2ccc(Cl)cc2)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.6847075 0.6847 0.5000000 0.5000 1.0000000 1.0000 0.7547699 0.7548
+ | 5.1317 7.9026 111.5237 0.9330180 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cccc(C(=O)N2CCOCC2)c1 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.9640092 0.9640 1.0000000 1.0000 1.0000000 1.0000 0.7861021 0.7861
+ | 6.8476 8.5680 73.6159 0.6420614 NC(=O)c1cnc(N2CCC[C@H]2C(N)=O)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.4498100 0.4498 0.5000000 0.5000 1.0000000 1.0000 0.7556266 0.7556
+ | 13.2162 12.9182 19.7932 0.2555581 Cc1nnc2c(Cc3ccccc3)cc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.0103084 0.0103 0.5000000 0.5000 1.0000000 1.0000 0.8275529 0.8276
+18:34:33 <WARN> Maximum number of steps of 10 reached in stage 1. Terminating all stages.
+18:34:33 <INFO> Peak reserved GPU memory usage: 1558.000 MiB
+18:34:33 <INFO> Finished REINVENT on 2026-12-06

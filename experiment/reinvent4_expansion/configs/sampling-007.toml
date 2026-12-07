@@ -1,0 +1,13 @@
+run_type = "sampling"
+device = "cuda:0"
+json_out_config = "C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/configs/sampling-007.resolved.json"
+
+[parameters]
+model_file = "C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/rl/chunk-004.chkpt"
+smiles_file = "C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/seeds.smi"
+output_file = "C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/sampling/round-007.csv"
+num_smiles = 1000
+sample_strategy = "multinomial"
+temperature = 1.0
+unique_molecules = false
+randomize_smiles = false

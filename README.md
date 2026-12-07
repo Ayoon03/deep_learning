@@ -1,5 +1,11 @@
 # 딥러닝 기말 과제 — TYK2 후보 스크리닝
 
+## REINVENT 확장 트랙 — 2026-12-07
+
+최종5개를 출발점으로 생성한20,000개 중1,000개를 도킹했고, CNNscore≥0.80 통과946개에 **기존과 동일한 용해도P25·ADMET보통·PAINS제외·LE≥0.30**을 적용했다. **568개·Bemis–Murcko 골격168종**이 통과했다. 새 최종 후보를 확정한 것은 아니며 아래의 기존5개는 유지한다.
+
+[확장 최종기준 적용 보고서](experiment/reinvent4_expansion/final_filter/README.md) · [통과568개 전체표](experiment/reinvent4_expansion/final_filter/passed_candidates.html) · [기존·확장 깔때기 나란히 보기](experiment/reinvent4_expansion/final_filter/tracks_side_by_side.html) · [요청 항목 CSV](experiment/reinvent4_expansion/final_filter/passed_candidates_report.csv) · [생성 도킹9000포즈](experiment/reinvent4_expansion/docking/all_poses.sdf.gz)
+
 ## 최종 후보 확정 — 2026-12-05
 
 **용해도 P25 + ADMET 보통 + PAINS 제외 + 도킹 LE ≥0.30**으로 **A01(CHEMBL5876157), A07(CHEMBL5988346), A09(CHEMBL6037818), A10(CHEMBL5814056), B10(CHEMBL4991561)**을 최종 계산 후보로 확정했다. 엄격 ADMET 민감도에서는 A07을 제외한4개가 남는다. B10은 activity_only이며 나머지4개는 both 집단이다.

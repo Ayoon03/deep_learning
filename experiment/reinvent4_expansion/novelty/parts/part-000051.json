@@ -1,0 +1,21 @@
+{
+  "rows": 25000,
+  "matches": {
+    "exact\tNC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cccc(C(=O)N2CCOCC2)c1": {
+      "count": 1,
+      "ids": [
+        "CHEMBL5747422"
+      ]
+    },
+    "connectivity\tNC(=O)c1cnc(N2CCCC(N)C2)nc1Nc1cccc(C(=O)N2CCOCC2)c1": {
+      "count": 1,
+      "ids": [
+        "CHEMBL5747422"
+      ]
+    }
+  },
+  "errors": [],
+  "normalization_status_counts": {
+    "cached_parent": 25000
+  }
+}

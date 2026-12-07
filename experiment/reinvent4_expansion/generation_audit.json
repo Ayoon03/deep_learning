@@ -1,0 +1,59 @@
+{
+  "completed_utc": "2026-12-06T10:36:00.325782+00:00",
+  "raw_sampling_attempts": 55000,
+  "raw_valid_occurrences": 53597,
+  "unique_valid_before_target_cap": 20534,
+  "unique_valid_target_pool": 20000,
+  "filters": [
+    {
+      "stage": "valid_score",
+      "before": 20000,
+      "remaining": 20000,
+      "excluded": 0
+    },
+    {
+      "stage": "activity",
+      "before": 20000,
+      "remaining": 16952,
+      "excluded": 3048
+    },
+    {
+      "stage": "Ro5",
+      "before": 16952,
+      "remaining": 16893,
+      "excluded": 59
+    },
+    {
+      "stage": "organic",
+      "before": 16893,
+      "remaining": 16893,
+      "excluded": 0
+    },
+    {
+      "stage": "PAINS",
+      "before": 16893,
+      "remaining": 16834,
+      "excluded": 59
+    },
+    {
+      "stage": "ChEMBL37_novel",
+      "before": 16834,
+      "remaining": 16772,
+      "excluded": 62
+    }
+  ],
+  "eligible_n": 16772,
+  "docking_input_n": 1000,
+  "docking_target_n": 1000,
+  "shortfall": 0,
+  "predictive_model_retrained": false,
+  "generator_RL_steps": 50,
+  "final_selection_confirmed": false,
+  "ranking": [
+    "reward descending",
+    "activity descending",
+    "SA ascending",
+    "SMILES ascending"
+  ],
+  "novelty_audit": "experiment\\reinvent4_expansion\\novelty\\audit.json"
+}

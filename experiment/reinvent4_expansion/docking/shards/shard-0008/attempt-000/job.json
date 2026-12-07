@@ -1,0 +1,13 @@
+{
+  "directory": "/work/reinvent4_expansion/docking/shards/shard-0008/attempt-000",
+  "receptor": "/work/receptor/8S9A_A_receptor.pdb",
+  "ligand": "/work/reinvent4_expansion/docking/shards/shard-0008/attempt-000/input.sdf",
+  "box": "/work/reinvent4_expansion/docking/inputs/gnina_box.txt",
+  "seed": 20261130,
+  "cpu": 16,
+  "input_count": 100,
+  "cnn": "rescore",
+  "exhaustiveness": 16,
+  "timeout_seconds": 4300,
+  "input_sha256": "df77e9225368e1d2a03ff6003c65f61a115c63014b757e519ef4819f7d331292"
+}

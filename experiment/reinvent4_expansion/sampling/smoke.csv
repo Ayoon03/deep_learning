@@ -1,0 +1,11 @@
+SMILES,SMILES_state,Input_SMILES,Tanimoto,NLL
+CC(C)(O)C1CN(C(=O)c2ccc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)cc2)C1,1,CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1,0.8383838383838383,5.86
+NC(=O)c1cnc(N2CCC[C@@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccc(F)cc2)c1,1,NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1,0.8260869565217391,7.51
+COCCN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O,1,CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O,0.822429906542056,6.69
+C[C@H]1CN(c2ncc(C(N)=O)c(Nc3cc(OCCN4CCOCC4)cc(C(F)(F)F)c3)n2)CCO1,1,NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1,0.5873015873015873,14.77
+Cc1nc(S(=O)(=O)N2CCC(C(=O)Nc3cccc(-c4ccc5nnc(C)n5n4)c3)CC2)cn1C,1,Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12,0.7572815533980582,8.59
+CC(C)(O)C1CN(C(=O)c2cc(Nc3nc(N4CCC[C@@H](N)C4)ncc3C(N)=O)ccc2F)C1,1,CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1,0.803921568627451,8.31
+NC(=O)c1cnc(N2CC[S+]([O-])[C@@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1,1,NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1,0.8260869565217391,15.78
+NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cccc(C(=O)N2CC3C=CC=CN3C2)c1,1,CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O,0.6875,16.4
+CC1CN(c2ncc(C(N)=O)c(Nc3cc(C(=O)N4CCOCC4)cc(C(F)(F)F)c3)n2)CCN1C,1,NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1,0.7837837837837838,9.0
+CS(=O)(=O)N1CCC(C(=O)Nc2cccc(-c3c[nH]c4oc(=O)cnc34)c2)CC1,1,Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12,0.5471698113207547,24.21

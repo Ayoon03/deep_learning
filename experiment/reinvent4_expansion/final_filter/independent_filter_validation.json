@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "completed_utc": "2026-12-07T04:14:36.018199+00:00",
+  "independent_method": "Original 2026-12-05 boundary CSV ASCII operators; scipy rank; independent RDKit chemistry; frozen professor model only",
+  "original_boundary_operator_counts": {
+    "<=": 25,
+    ">=": 5
+  },
+  "original_csv_matches_original_tsv": true,
+  "all_28380_endpoint_decisions_match": true,
+  "max_percentile_difference": 0.0,
+  "max_saved_model_logS_difference": 8.881784197001252e-16,
+  "heavy_atom_LE_PAINS_scaffolds_recomputed": true,
+  "sequential_counts": [
+    946,
+    933,
+    763,
+    763,
+    568
+  ],
+  "sequential_scaffold_counts": [
+    296,
+    290,
+    219,
+    219,
+    168
+  ],
+  "exact_final_ID_set_matches": true,
+  "full_and_report_CSV_rows_and_scores_match": true,
+  "pass_n": 568,
+  "pass_scaffold_n": 168,
+  "preliminary_all_low_error_reproduction": {
+    "pass_n": 353,
+    "scaffold_n": 131,
+    "explanation": "Treating all 30 endpoints as lower-is-better reproduces the erroneous preliminary count exactly. Five absorption/solubility endpoints must use >=; the saved UTF-8 policy and original ASCII boundary operators agree."
+  },
+  "affinity_superior_to_best_original": [
+    {
+      "generated_id": "R4_8361F347808549B3",
+      "affinity": -11.58348,
+      "CNNaffinity": 7.8614029884,
+      "ligand_efficiency_docking": 0.35101454545454547
+    }
+  ],
+  "own_parent_all_three_improved_retained": [
+    "R4_04E65453F1B0F2C8",
+    "R4_51EC360649621BF9"
+  ],
+  "ADMET_reinferred": false,
+  "predictive_models_retrained": false,
+  "reference_recalibrated": false,
+  "final_selection_confirmed": false,
+  "source_sha256": {
+    "experiment/reinvent4_expansion/analysis/generated_selected_poses_CNNscore_ge_0p80.parquet": "66a70783d72eb3809ad8bdb3c9c74bd4c8da6b01aa7f37fe6ffcfd2668af789c",
+    "experiment/reinvent4_expansion/final_filter/chemistry_946.parquet": "222b1616d9a50831fd4f2a009a5ef3ee58c744ce85c1929f4e7c2259696ce6e0",
+    "experiment/reinvent4_expansion/final_filter/admet/admet_predictions_946.parquet": "6196d987bcf1fc14f1c180cc06e9f643e08f2cb97959c3db4f7e0825e1c11a93",
+    "experiment/final_selection/ADMET_30_endpoint_boundaries.csv": "e637086c7b7d24ac87e74a82b8883126b86351e6b2eba35f2183efaeb1e0bdcd",
+    "experiment/admet_ai_full/endpoint_thresholds.tsv": "8ffb7ecf0bc0a637344004624b29da8ecd814670644323c9d8578c2c1b50460c",
+    "experiment/final_selection/selection_policy.json": "f118e6aeb9d2251aad385b4cf47b9aa3a2443e171ff292409b24766f58e6b51c",
+    "experiment/admet_ai_full/filter_policy.json": "5213c07f00439eac4fd2da1dd126769699a6e9320037248412bc2e4fe8b55799",
+    "experiment/admet_ai_full/reference/drugbank_2579_admet_2_0_1.csv": "bfbc8c35e65b7e31436b968cb56b254d895d753113c23339461bc162c97c660d",
+    "experiment/solubility/professor_solubility_model.joblib": "ad8ce316e1fe29991db8a44f11762eafb62e4b1086d4871f1342108a24c468e2",
+    "experiment/solubility/executed_training_ast.py": "28fdd41e26d8a3b273ccddebf9c4d7702c408a198597bc53d24c27f524eeb1bc",
+    "experiment/final_selection/final_candidates_5.parquet": "c29cca090d5fcc2d66cb532dbea390bdae67ed0319eb7fa68bfb8ade575dc765",
+    "experiment/reinvent4_expansion/final_filter/passed_candidates.parquet": "7752ab1da154d41f4a59d81f0794e92ea2f3fb82a30c82176401d9c0dfebcb3f",
+    "experiment/reinvent4_expansion/final_filter/passed_candidates.csv": "66efb0f1bb1146cd8e1fdd5c80f6f015213d608b7c31948f520441fed9a7b8f8",
+    "experiment/reinvent4_expansion/final_filter/passed_candidates_report.parquet": "f2a6c42c81a70115232822081c18dd459d8aa4fa1daea79369eb4dc3de06cae2",
+    "experiment/reinvent4_expansion/final_filter/passed_candidates_report.csv": "ae1636685cb2353b4247965ff3d1414bc23700d72888fa4e3b051360aefd9125",
+    "experiment/reinvent4_expansion/final_filter/decisions_946.parquet": "fdfc34b4b052b945b70cf42d561f9d2eeb46efec47aed15754a564427563a4f9",
+    "experiment/reinvent4_expansion/final_filter/ADMET_endpoint_decisions_946x30.parquet": "60ba1155ac56a07a7dd501ae51ca2272b2251b134bbc0e49b32df54150ba15f0",
+    "experiment/reinvent4_expansion/final_filter/filter_audit.json": "dc4c4895a5153b1538f2b79b3f8784057e0e26e72e3802fa56c13d571babc464"
+  },
+  "source_hashes_unchanged": true
+}

@@ -1,0 +1,13 @@
+# Downloaded official model and generator checkpoints stay local; provenance/configs are retained.
+/priors/*.prior
+/priors/*.download
+/rl/*.chkpt
+/rl/tensorboard/
+# Preserve compressed pose evidence, avoid committing duplicate uncompressed SDFs.
+/docking/**/*.sdf
+/docking_smoke_*/**/*.sdf
+/*.lock
+# Tiny development fixtures and isolated docking smoke outputs; summary audit is retained.
+/novelty_selftest/
+/docking_smoke_*/
+/smoke_docking_input.parquet

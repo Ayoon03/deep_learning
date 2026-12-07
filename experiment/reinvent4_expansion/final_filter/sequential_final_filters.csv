@@ -1,0 +1,5 @@
+﻿stage_id,stage,n,excluded_since_parent,scaffold_n,input_n
+solubility_P25,용해도 P25,933,13.0,290,946.0
+ADMET_normal,ADMET 보통,763,170.0,219,933.0
+PAINS_final,PAINS 제외 재확인,763,0.0,219,763.0
+LE_final,동일 최종 기준 통과,568,195.0,168,763.0

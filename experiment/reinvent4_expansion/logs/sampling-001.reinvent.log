@@ -1,0 +1,228 @@
+18:38:10 <INFO> Started REINVENT 4.8.24 (C) AstraZeneca 2017, 2023 on 2026-12-06
+18:38:10 <INFO> Command line: C:\Users\DS\miniconda3\envs\reinvent4\Scripts\reinvent -s 20262207 -l C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\logs\sampling-001.reinvent.log C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\configs\sampling-001.toml
+18:38:10 <INFO> Reading run configuration from C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\configs\sampling-001.toml using format toml
+18:38:10 <INFO> User DS on host DESKTOP-U1S65FS
+18:38:10 <INFO> Python version 3.11.18
+18:38:10 <INFO> PyTorch version 2.12.0+cu126 git 7661cd9c6b841b62b7f411aa52ec51f05457263b
+18:38:10 <INFO> PyTorch compiled with CUDA version 12.6
+18:38:10 <INFO> RDKit version 2026.09.1
+18:38:10 <INFO> Platform Windows-10-10.0.26300-SP0
+18:38:10 <INFO> Number of PyTorch CUDA devices 1
+18:38:10 <INFO> Using GPU device:0 NVIDIA GeForce RTX 4060
+18:38:10 <INFO> GPU memory: 7106 MiB free, 8187 MiB total
+18:38:10 <INFO> Set seed for all random generators to 20262207
+18:38:10 <INFO> Writing JSON config file to C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\configs\sampling-001.resolved.json
+18:38:10 <INFO> Starting Sampling
+18:38:10 <INFO> C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\rl\chunk-004.chkpt has valid hash:
+{ 'comments': [ 'REINVENT4',
+                'RL',
+                'RL',
+                'RL',
+                'RL',
+                'RL',
+                'RL',
+                'RL',
+                'RL',
+                'RL'],
+  'creation_date': 1796549445.309851,
+  'date_format': 'UNIX epoch',
+  'hash_id': '0c11e535521606fe960a4cbfed5626c3',
+  'hash_id_format': 'xxhash.xxh3_128_hex 3.8.2',
+  'model_id': '4fb074b96e19418e9ba6e1c768f797c7',
+  'model_id_format': 'uuid.uuid4 3.11.18',
+  'origina_data_source': 'unknown',
+  'updates': [ 1796549494.9239652,
+               1796549553.6666605,
+               1796549553.9672277,
+               1796549613.4701645,
+               1796549613.770905,
+               1796549672.8798773,
+               1796549673.18099,
+               1796549732.6494699,
+               1796549732.9337244]}
+18:38:10 <INFO> Number of network parameters: 17,713,863
+18:38:10 <INFO> Network architecture:
+EncoderDecoder(
+  (encoder): Encoder(
+    (layers): ModuleList(
+      (0-5): 6 x EncoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-1): 2 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (decoder): Decoder(
+    (layers): ModuleList(
+      (0-5): 6 x DecoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (src_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-2): 3 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (src_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (tgt_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (generator): Generator(
+    (proj): Linear(in_features=256, out_features=455, bias=True)
+  )
+)
+18:38:10 <INFO> Using generator Mol2Mol
+18:38:10 <INFO> Writing sampled SMILES to CSV file C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/sampling/round-001.csv
+18:38:10 <INFO> Sampling 5000 SMILES from model C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/rl/chunk-004.chkpt
+18:39:58 <INFO> Sampled SMILES Cn1nc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn2n1 failed to sanitize.
+18:39:58 <INFO> Sampled SMILES COc1cc(Nc2nc(N3CCCC(N)C3)ncc2C(N)=O)cc(-c2cccc(C)c2)c1=O failed to sanitize.
+18:39:58 <INFO> Sampled SMILES Cc1ccc2noc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)n2n1 failed to sanitize.
+18:39:58 <INFO> Sampled SMILES Cc1cc(-c2nnc3ccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)cc23)ccn1 failed to sanitize.
+18:39:58 <INFO> Sampled SMILES Cc1nc2cc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn2n1 failed to sanitize.
+18:39:58 <INFO> Sampled SMILES Cc1nc2cc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn2n1 failed to sanitize.
+18:39:58 <INFO> Sampled SMILES Cc1cc2nnc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)n2n1 failed to sanitize.
+18:39:58 <INFO> Sampled SMILES CS(=O)(=O)c1nnc2nc(-c3cccc(NC(=O)C4CC4)c3)cn12 failed to sanitize.
+18:39:58 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2cccc(-c3cc4nncn4n3)c2)CC1 failed to sanitize.
+18:39:58 <INFO> Sampled SMILES NC(=O)c1cnc(N2CCCC(N)C2)nc1Nc1cc(-c2ccccc2)nc(=O)n1 failed to sanitize.
+18:39:58 <INFO> Sampled SMILES Cc1nnc2nc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 failed to sanitize.
+18:39:58 <INFO> Sampled SMILES Cc1nn(-c2cccc(NC(=O)C3CCN(S(C)(=O)=O)CC3)c2)c2nc(-c3ccccc3)nc12 failed to sanitize.
+18:39:58 <INFO> Sampled SMILES NC(=O)c1cnc(N2CCCC(N)C2)nc1Nc1cc(-c2ccccc2)nc(=O)n1 failed to sanitize.
+18:39:58 <INFO> Sampled SMILES Cc1c(NC(=O)C2CCN(S(C)(=O)=O)CC2)cc(-c2nn3c(C)nnc3c2Cl)cc1F failed to sanitize.
+18:39:58 <INFO> Sampled SMILES NC(=O)c1cnc(N2CCC[C@@H](N)C2)nc1Nc1ccc2c(c1)c(=O)n(-c1ccccc1)n2 failed to sanitize.
+18:39:58 <INFO> Sampled SMILES CCS(=O)(=O)N1CCC(C(=O)Nc2cccc(-c3cn4c(C)nnc4n3)c2)CC1 failed to sanitize.
+18:39:58 <INFO> Sampled SMILES Cc1nnc2c3cc(NC(=O)C4CCN(S(C)(=O)=O)CC4)ccc3nn12 failed to sanitize.
+18:39:58 <INFO> Sampled SMILES CCCc1nnn2c(NC(=O)C3CCN(S(C)(=O)=O)CC3)nc3cccc-3c12 failed to sanitize.
+18:39:58 <INFO> Sampled SMILES NC(=O)c1cnc(N2CCC[C@@H](N)C2)nc1Nc1ccc2c(=O)n(-c3ccccc3)cn2c1 failed to sanitize.
+18:39:58 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2cccc(-c3cc4nncn4n3)c2)CC1 failed to sanitize.
+18:39:58 <INFO> Sampled SMILES Cc1nnc2cc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES Cc1nnc2cc(-c3ccc4nnc(NC(=O)C5CCN(S(C)(=O)=O)CC5)n4n3)ccc12 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES CCN1CCc2cc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)cn(-c3ccccc3)c2C1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nc12 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES NC(=O)c1cnc(N2CCCC(N)C2)nc1NCc1cc(-c2ccccc2)c(=O)[nH]c1=O failed to sanitize.
+18:39:59 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2cccc(-c3cc4nncn4n3)c2)CC1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cn(-c2ccccc2)c(=O)c1Br failed to sanitize.
+18:39:59 <INFO> Sampled SMILES Cc1nc2nc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn2c1C failed to sanitize.
+18:39:59 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2ccc(-c3ccc4nccn4c3=O)cc2)CC1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES Cc1nnc2cc(=O)c(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)cnn12 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES Cc1nnc2c(=O)n(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2cc3nnc(C(F)(F)F)n3n2)CC1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2cccc(-c3cc(=O)n4ncnc4n3)c2)CC1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2cc3nnc4ccc(C#N)nn4c3cn2)CC1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES NC(=O)c1cnc(N2CCCC2)nc1Nc1cc(-c2ccccc2)c(=O)[nH]c1=O failed to sanitize.
+18:39:59 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2cccc(-c3ncn4c(=O)nnc4n3)c2)CC1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES Cc1nnc2cc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES Nc1c(-c2ccccc2)cc(Nc2nc(N3CCCC3)ncc2C(N)=O)cn1-c1ccccc1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES Cc1nc(=O)c2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn2n1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES Cc1cc(-c2nnc3ccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)cc23)on1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nc12 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(c5ncncs5)CC4)c3)nn12 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES NC(=O)c1cnc(N2CCCC(N)C2)nc1Nc1ccc(-c2ccccc2)c(=O)n1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES NC(=O)c1cnc(N2CCC(N)C2)nc1Nc1cccc(-c2csc(=O)n2)c1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES Cc1cc2nnc(-c3ccc4nnc(NC(=O)C5CCN(S(C)(=O)=O)CC5)n4c3)n2n1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES CNc1c(-c2ccccc2)cc(Nc2nc(N3CCCC(N)C3)ncc2C(N)=O)cn1C failed to sanitize.
+18:39:59 <INFO> Sampled SMILES Cc1nnc2c(=O)cc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2ccc(=O)n3ccnc23)CC1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES NC(=O)c1ccnc(N2CCC[C@H](N)C2)nc1Nc1cccc(C(=O)C2CC2)c1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES Cc1cc(-c2nn3c(C)nnc3c2C)ccc1NC(=O)C1CCN(S(C)(=O)=O)CC1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES O=C(Nc1cccc(-c2ccc3nnc(-c4oc(=O)cc4O)n3n2)c1)C1CCC1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1nc2c(s1)c(=O)nn2-c1ccccc1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES CN1CCF(C(=O)c2cccc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)c2)CC1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2cccc(-c3ccc4nnc(=N)n4n3)c2)CC1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES CC(C)c1cc2nnc(-c3cccc(NC(=O)C4CC4)c3)n2n1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2cccc(-c3cc4nncn4n3)c2)CC1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2ccc3nnc4ccc(C#N)nn4c3c2)CC1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2nnc3ccc(-c4cccc(Br)c4)nc23)CC1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)[nH]c1=O failed to sanitize.
+18:39:59 <INFO> Sampled SMILES Cc1cc2nnc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)n2n1 failed to sanitize.
+18:39:59 <INFO> Sampled SMILES CN1CCC(C(=O)Nc2cccc(-c3nn4c(C(C)(C)C)nnc4c3Cl)c2)CC1 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES NC(=O)c1cnc(N2CCC[C@@H](N)C2)nc1Nc1cc2c(=O)n(-c3ccccc3)c(=O)nc2cc1O failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1nnc2cccc(-c3ccc4nnc(NC(=O)C5CCN(S(C)(=O)=O)CC5)n4n3)c12 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1cc2nnc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)n2n1 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2ccc3nn(-c4nc(C(F)(F)F)ccc4C#N)c(=O)c3c2)CC1 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1nnc2cc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2cccc(-c3ccc4c(c3)nn3c(C(F)(F)F)nnc43)c2)CC1 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1cc2nnc(NC(=O)C3CCN(S(C)(=O)=O)CC3)n2n1 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1nnc2cc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES COc1cc2c(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)cc(C(=O)N3CCOCC3)cc2n1 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1nnc2ccc(NC(=O)C3CCN(S(C)(=O)=O)C3)cc12 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1nnc2c1ccc1cc(NC(=O)C3CCN(S(C)(=O)=O)CC3)ccc12 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES COc1cc(Nc2nc(N3CCCC(N)C3)ncc2C(N)=O)cc(-c2ccccc2)c1=O failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1cc2nn(-c3nnc4ccc(NC(=O)C5CCN(S(C)(=O)=O)CC5)cc34)c(C)c2cc1C failed to sanitize.
+18:40:00 <INFO> Sampled SMILES NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cccc(C(=O)N=c2cnc(N)[nH][nH]2)c1 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES CCOC(=O)C1CCCN(c2nnc3ccc(-c4ccc5nnc(C)n5n4)cc23)C1 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1nnc2nnc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)n12 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1nnc2c3ccc(-c4cccc(NC(=O)C5CCN(S(C)(=O)=O)CC5)c4)cc3nn12 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES COc1cc(NC(=O)C2CCN(S(C)(=O)=O)CC2)cc(-c2cn3nc(C)nc3n2)c1 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1nnc2n[nH]c(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)n12 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1nnc2nc3ccc(NC(=O)c4cccc(NC(=O)C5CC5)c4)cc3n12 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nc12 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES NC(=O)c1cnc(N2CCCC(N)C2)nc1Nc1ccc2c(=O)n(-c3ccccc3)cn2c1 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2ccc3nn4c(C(N)=O)nnc4c3c2)CC1 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1nnc2ccc3nnc(-c4cccc(NC(=O)C5CCN(S(C)(=O)=O)CC5)c4)n3c12 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES COc1cc2nnc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)n2n1 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1nnc2cc(-c3ccc4nnc(NC(=O)C5CCN(S(C)(=O)=O)CC5)n4n3)ccc12 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES NC(=O)c1cnc(N2CCC(N)C2)nc1Nc1cc(-c2ccc(=O)n(-c3ccccc3)c2)c(N)c1Cl failed to sanitize.
+18:40:00 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2cccc(-c3cn4nc(C(N)=O)cc4n3)c2)CC1 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1nnc2cc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1cc2nnc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)n2n1 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nc12 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2cccc(-c3cn4ncnn4n3)c2)CC1 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2ccc3nccc(-c4nnc(CO)n4)c3c2)CC1 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1ccc(-c2cc3nnc(NC(=O)C4CCN(S(C)(=O)=O)CC4)n3n2)cc1 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nc12 failed to sanitize.
+18:40:00 <INFO> Sampled SMILES Cc1cc(NC(=O)C2CCN(S(C)(=O)=O)CC2)c2nn3c(C)nnc3c2c1C failed to sanitize.
+18:40:01 <INFO> Sampled SMILES Cc1nnc2cc(NC(=O)C3CCCN(S(C)(=O)=O)C3)ccc12 failed to sanitize.
+18:40:01 <INFO> Sampled SMILES Cc1nnc2cc(NC(=O)C3CCN(S(C)(=O)=O)CC3)cc(-c3cncn3C)c12 failed to sanitize.
+18:40:01 <INFO> Sampled SMILES Cc1cccc(-c2nc3cc(-c4cccc(NC(=O)C5CCN(S(C)(=O)=O)CC5)c4)nn3n2)c1 failed to sanitize.
+18:40:01 <INFO> Sampled SMILES CS(=O)(=O)N1CCC(C(=O)Nc2cccc(-c3cc(Cl)nn3)c2)CC1 failed to sanitize.
+18:40:01 <INFO> Sampled SMILES Cc1nnc2c(C)c(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)cn12 failed to sanitize.
+18:40:01 <INFO> Sampled SMILES Cc1nnc2nc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)cn12 failed to sanitize.
+18:40:01 <INFO> Sampled SMILES NC(=O)c1cnc(N2CCCC(N)C2)nc1Nc1cccc(C(=O)N2CCc3nnnc3C2)c1 failed to sanitize.
+18:40:04 <INFO> Peak reserved GPU memory usage: 870.000 MiB
+18:40:04 <INFO> Finished REINVENT on 2026-12-06

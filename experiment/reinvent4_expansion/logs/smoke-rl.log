@@ -1,0 +1,256 @@
+18:26:35 <INFO> Started REINVENT 4.8.24 (C) AstraZeneca 2017, 2023 on 2026-12-06
+18:26:35 <INFO> Command line: C:\Users\DS\miniconda3\envs\reinvent4\Scripts\reinvent -s 20261206 -l experiment\reinvent4_expansion\logs\smoke-rl.log experiment\reinvent4_expansion\configs\smoke_rl.toml
+18:26:35 <INFO> Reading run configuration from C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\configs\smoke_rl.toml using format toml
+18:26:35 <INFO> User DS on host DESKTOP-U1S65FS
+18:26:35 <INFO> Python version 3.11.18
+18:26:35 <INFO> PyTorch version 2.12.0+cu126 git 7661cd9c6b841b62b7f411aa52ec51f05457263b
+18:26:35 <INFO> PyTorch compiled with CUDA version 12.6
+18:26:35 <INFO> RDKit version 2026.09.1
+18:26:36 <INFO> Platform Windows-10-10.0.26300-SP0
+18:26:36 <INFO> Number of PyTorch CUDA devices 1
+18:26:36 <INFO> Using GPU device:0 NVIDIA GeForce RTX 4060
+18:26:36 <INFO> GPU memory: 7106 MiB free, 8187 MiB total
+18:26:36 <INFO> Set seed for all random generators to 20261206
+18:26:36 <INFO> Writing TensorBoard summary to C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\rl\tensorboard\smoke_rl
+18:26:36 <INFO> Writing JSON config file to C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\configs\smoke_rl.resolved.json
+18:26:36 <INFO> Starting 1 stage of Reinforcement Learning
+18:26:36 <WARN> C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\priors\pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior does not contain metadata
+18:26:36 <INFO> Number of network parameters: 17,713,863
+18:26:36 <INFO> Network architecture:
+EncoderDecoder(
+  (encoder): Encoder(
+    (layers): ModuleList(
+      (0-5): 6 x EncoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-1): 2 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (decoder): Decoder(
+    (layers): ModuleList(
+      (0-5): 6 x DecoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (src_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-2): 3 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (src_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (tgt_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (generator): Generator(
+    (proj): Linear(in_features=256, out_features=455, bias=True)
+  )
+)
+18:26:36 <WARN> C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\priors\pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior does not contain metadata
+18:26:36 <INFO> Number of network parameters: 17,713,863
+18:26:36 <INFO> Network architecture:
+EncoderDecoder(
+  (encoder): Encoder(
+    (layers): ModuleList(
+      (0-5): 6 x EncoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-1): 2 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (decoder): Decoder(
+    (layers): ModuleList(
+      (0-5): 6 x DecoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (src_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-2): 3 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (src_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (tgt_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (generator): Generator(
+    (proj): Linear(in_features=256, out_features=455, bias=True)
+  )
+)
+18:26:36 <INFO> Using generator Mol2Mol
+18:26:36 <INFO> Prior read from C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/priors/pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior
+18:26:36 <INFO> Agent read from C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/priors/pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior
+18:26:36 <INFO> Input molecules/fragments read from file C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/seeds.smi
+18:26:36 <INFO> Using reward strategy dap
+18:26:36 <INFO> Purging diversity filter memories after each stage
+18:26:36 <ERRO> Component reinvent_plugins.components.OpenEye.comp_rocs could not be imported: No module named 'openeye'
+18:26:36 <INFO> Registered scoring component GroupCount
+18:26:36 <INFO> Registered scoring component FragmentQed
+18:26:36 <INFO> Registered scoring component FragmentSlogP
+18:26:36 <INFO> Registered scoring component FragmentMolecularWeight
+18:26:36 <INFO> Registered scoring component FragmentTPSA
+18:26:36 <INFO> Registered scoring component FragmentDistanceMatrix
+18:26:36 <INFO> Registered scoring component FragmentNumAtomStereoCenters
+18:26:36 <INFO> Registered scoring component FragmentHBondAcceptors
+18:26:36 <INFO> Registered scoring component FragmentHBondDonors
+18:26:36 <INFO> Registered scoring component FragmentNumRotBond
+18:26:36 <INFO> Registered scoring component FragmentCsp3
+18:26:36 <INFO> Registered scoring component Fragmentnumsp
+18:26:36 <INFO> Registered scoring component Fragmentnumsp2
+18:26:36 <INFO> Registered scoring component Fragmentnumsp3
+18:26:36 <INFO> Registered scoring component FragmentEffectiveLength
+18:26:36 <INFO> Registered scoring component FragmentGraphLength
+18:26:36 <INFO> Registered scoring component FragmentLengthRatio
+18:26:36 <INFO> Registered scoring component FragmentNumHeavyAtoms
+18:26:36 <INFO> Registered scoring component FragmentNumHeteroAtoms
+18:26:36 <INFO> Registered scoring component FragmentNumRings
+18:26:36 <INFO> Registered scoring component FragmentNumAromaticRings
+18:26:36 <INFO> Registered scoring component FragmentNumAliphaticRings
+18:26:36 <INFO> Registered scoring component FragmentSlogP
+18:26:36 <INFO> Registered scoring component MatchingSubstructure
+18:26:36 <INFO> Registered scoring component MolVolume
+18:26:36 <INFO> Registered scoring component Qed
+18:26:36 <INFO> Registered scoring component LargestRingSize
+18:26:36 <INFO> Registered scoring component MolecularWeight
+18:26:36 <INFO> Registered scoring component GraphLength
+18:26:36 <INFO> Registered scoring component NumAtomStereoCenters
+18:26:36 <INFO> Registered scoring component HBondAcceptors
+18:26:36 <INFO> Registered scoring component HBondDonors
+18:26:36 <INFO> Registered scoring component NumRotBond
+18:26:36 <INFO> Registered scoring component Csp3
+18:26:36 <INFO> Registered scoring component numsp
+18:26:36 <INFO> Registered scoring component numsp2
+18:26:36 <INFO> Registered scoring component numsp3
+18:26:36 <INFO> Registered scoring component NumHeavyAtoms
+18:26:36 <INFO> Registered scoring component NumHeteroAtoms
+18:26:36 <INFO> Registered scoring component NumRings
+18:26:36 <INFO> Registered scoring component NumAromaticRings
+18:26:36 <INFO> Registered scoring component NumAliphaticRings
+18:26:36 <INFO> Registered scoring component SlogP
+18:26:36 <INFO> Registered scoring component LargestRingSize
+18:26:36 <INFO> Registered scoring component PMI
+18:26:36 <INFO> Registered scoring component RDKitDescriptors
+18:26:36 <INFO> Registered scoring component TanimotoSimilarity
+18:26:36 <INFO> Registered scoring component TanimotoDistance
+18:26:36 <INFO> Registered scoring component TPSA
+18:26:36 <INFO> Registered scoring component SAScore
+18:26:36 <ERRO> Component reinvent_plugins.components.comp_chemprop could not be imported: No module named 'chemprop'
+18:26:36 <ERRO> Component reinvent_plugins.components.comp_chemprop2 could not be imported: No module named 'chemprop'
+18:26:36 <INFO> Registered scoring component CustomAlerts
+18:26:36 <INFO> Registered scoring component DockStream
+18:26:36 <INFO> Registered scoring component ExternalProcess
+18:26:36 <INFO> Registered scoring component REST
+18:26:36 <INFO> Registered scoring component Icolos
+18:26:36 <INFO> Registered scoring component MMP
+18:26:36 <INFO> Registered scoring component Qptuna
+18:26:36 <INFO> Registered scoring component ReactionFilter
+18:26:36 <INFO> Registered scoring component RingPrecedence
+18:26:36 <INFO> Registered scoring component Maize
+18:26:36 <INFO> Registered scoring component SynthSense
+18:26:36 <INFO> Registered scoring component CAZP
+18:26:36 <INFO> Creating scoring component ExternalProcess
+18:26:36 <INFO> Writing tabular data for stage to C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/rl/smoke_1.csv
+18:26:36 <INFO> Starting stage 1 <<<
+18:26:41 <INFO> Score: 0.68 Agent NLL: 9.74 Valid: 100% Step: 1
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES Frozen mixed MLP Frozen mixed MLP (raw) Ro5 desirability Ro5 desirability (raw) PAINS free PAINS free (raw) SA desirability SA desirability (raw)
+ | 13.9412 13.9412 82.3725 0.7524507 COC1CCN(C(=O)C2CN(C(=O)c3cccc(Nc4nc(N5CCCC(N)C5)ncc4C(N)=O)c3)C2)CC1 1 CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1 0.8554575 0.8555 0.5000000 0.5000 1.0000000 1.0000 0.7494520 0.7495
+ | 14.9841 14.9841 30.6176 0.3562630 NC1CCCN(c2ncc3c(=O)ncn(-c4cc(-c5ccccc5)c(=O)n(-c5ccccc5)c4)c3n2)C1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1 0.0216050 0.0216 1.0000000 1.0000 1.0000000 1.0000 0.7456387 0.7456
+ | 6.9440 6.9440 110.7974 0.9198546 CN1CCN(C(=O)c2cc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)ccc2F)CC1=O 1 CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O 0.9454138 0.9454 1.0000000 1.0000 1.0000000 1.0000 0.7572772 0.7573
+ | 2.6041 2.6041 111.3492 0.8902595 NC(=O)c1cnc(N2CCCC(N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 1 NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1 0.8268924 0.8269 1.0000000 1.0000 1.0000000 1.0000 0.7596568 0.7597
+ | 10.2484 10.2484 48.4435 0.4585306 CS(=O)(=O)Nc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 1 Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12 0.0542438 0.0542 1.0000000 1.0000 1.0000000 1.0000 0.8149348 0.8149
+18:26:41 <WARN> Maximum number of steps of 1 reached in stage 1. Terminating all stages.
+18:26:41 <INFO> Peak reserved GPU memory usage: 510.000 MiB
+18:26:41 <INFO> Finished REINVENT on 2026-12-06

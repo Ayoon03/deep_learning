@@ -1,0 +1,16 @@
+{
+  "original_policy_source": "experiment/final_selection/selection_policy.json",
+  "original_policy_sha256": "f118e6aeb9d2251aad385b4cf47b9aa3a2443e171ff292409b24766f58e6b51c",
+  "logS_cutoff_full_precision": -5.4070321554440035,
+  "user_display_cutoff": -5.407032,
+  "ADMET_level": "normal",
+  "ADMET_reference_n": 2579,
+  "ADMET_normal_upper_adverse_percentile": 98.25513765025204,
+  "ADMET_n_endpoints": 30,
+  "ADMET_boundary_epsilon": 1e-10,
+  "PAINS_pattern_catalog": "RDKit PAINS A+B+C480",
+  "LE_min": 0.3,
+  "final_selection_confirmed": false,
+  "presentation_order": "affinity ascending after fixed CNNscore>=.80 pose selection; no new rank cutoff",
+  "maximum_Tanimoto": "447 frozen JH2 actives; Morgan r2/2048/includeChirality=True; not only the five parents"
+}

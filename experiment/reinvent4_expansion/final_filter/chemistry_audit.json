@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "created_utc": "2026-12-07T04:06:47.903242+00:00",
+  "rows": 946,
+  "model_retrained": false,
+  "same_professor_saved_model": true,
+  "features_from_original_AST_only": true,
+  "original_5_logS_max_absolute_difference": 0.0,
+  "original_5_Tanimoto_max_absolute_difference": 1.1720014403415746e-08,
+  "logS_cutoff_full_precision": -5.4070321554440035,
+  "logS_cutoff_user_display": -5.407032,
+  "rounding_changes_pass_count": 0,
+  "solubility_pass_n": 933,
+  "PAINS_pass_n": 946,
+  "LE_pass_n": 683,
+  "similarity_reference_n": 447,
+  "similarity": "Morgan radius2,2048bits,includeChirality=True; max over frozen known JH2 actives",
+  "RDKit": "2026.03.6",
+  "source_hashes": {
+    "experiment/reinvent4_expansion/analysis/generated_selected_poses_CNNscore_ge_0p80.parquet": "66a70783d72eb3809ad8bdb3c9c74bd4c8da6b01aa7f37fe6ffcfd2668af789c",
+    "experiment/solubility/professor_solubility_model.joblib": "ad8ce316e1fe29991db8a44f11762eafb62e4b1086d4871f1342108a24c468e2",
+    "experiment/solubility/executed_training_ast.py": "28fdd41e26d8a3b273ccddebf9c4d7702c408a198597bc53d24c27f524eeb1bc",
+    "experiment/solubility_validation/approved_2579_same_model_logS.parquet": "84a111188f424a6beba834e06144f58145776446c1fa1eba0b7213f81624abd6",
+    "experiment/final_selection/final_candidates_5.parquet": "c29cca090d5fcc2d66cb532dbea390bdae67ed0319eb7fa68bfb8ade575dc765",
+    "experiment/final_selection/selection_policy.json": "f118e6aeb9d2251aad385b4cf47b9aa3a2443e171ff292409b24766f58e6b51c",
+    "experiment/activity_model/full_ro5_screen/similarity_references.json": "a64c39c5851e666bd230b114ea672178dca5989feb2773ef34bf166de53acab3",
+    "experiment/activity_model/model_features.py": "fb9a05ad1c988a0abfa3b1a0002f5c8262f2185d8ba4218ab3943ad5ec2c48b8"
+  },
+  "source_hashes_unchanged": true
+}

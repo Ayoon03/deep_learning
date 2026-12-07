@@ -1,0 +1,55 @@
+{
+  "files": [
+    {
+      "file": "docking_distributions_main_160mm.png",
+      "sha256": "dcc270f9bcf146b0dc9f6bf90f45959878c724a60d668cd0ff47ae14c04ee70e",
+      "width_mm": 160.0,
+      "height_mm": 190.0,
+      "dpi": 600,
+      "description": "Three ECDF panels; all selected molecule values retained; no smoothing, bins, or statistical significance claim. Original five shown with dashed lines and circular markers."
+    },
+    {
+      "file": "docking_distributions_main_160mm.pdf",
+      "sha256": "2dc07c1e35e0ebf1616a20bbea366b0bc80e11f03dfc670942a2c127541aa07d",
+      "width_mm": 160.0,
+      "height_mm": 190.0,
+      "dpi": null,
+      "description": "Three ECDF panels; all selected molecule values retained; no smoothing, bins, or statistical significance claim. Original five shown with dashed lines and circular markers."
+    },
+    {
+      "file": "docking_distributions_all_poses_sensitivity_160mm.png",
+      "sha256": "90607009bef18546241d33a00c0f48e7c852360eb9062bdef5e42d54cf911a3b",
+      "width_mm": 160.0,
+      "height_mm": 190.0,
+      "dpi": 600,
+      "description": "Three ECDF panels; all selected molecule values retained; no smoothing, bins, or statistical significance claim. Original five shown with dashed lines and circular markers."
+    },
+    {
+      "file": "docking_distributions_all_poses_sensitivity_160mm.pdf",
+      "sha256": "92c5152cb477cec66791ec037f5ba7cbde9812e2149471e90ed2b944af926273",
+      "width_mm": 160.0,
+      "height_mm": 190.0,
+      "dpi": null,
+      "description": "Three ECDF panels; all selected molecule values retained; no smoothing, bins, or statistical significance claim. Original five shown with dashed lines and circular markers."
+    },
+    {
+      "file": "docking_size_context_160mm.png",
+      "sha256": "2d3a50c5cec9ceee60e55c224bd4647a9365cdb48e488b925daec0cfb38ebec8",
+      "width_mm": 160.0,
+      "height_mm": 150.0,
+      "dpi": 600,
+      "description": "All qualifying generated molecules and five original references; LE is minus docking affinity divided by heavy-atom count. No fitted potency relationship."
+    },
+    {
+      "file": "docking_size_context_160mm.pdf",
+      "sha256": "12d28348ade7b47bf30baa28a3208ddee0e2f6b25bba154a70189c9ee7d3f442",
+      "width_mm": 160.0,
+      "height_mm": 150.0,
+      "dpi": null,
+      "description": "All qualifying generated molecules and five original references; LE is minus docking affinity divided by heavy-atom count. No fitted potency relationship."
+    }
+  ],
+  "scope": "Course report, 11 pt body assumed; not a journal compliance claim",
+  "publication_status": "Provisional comparison, not candidate confirmation",
+  "visual_inspection": "Generated automatically; inspect exported figures before inserting into final report."
+}

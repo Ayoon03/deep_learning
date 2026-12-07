@@ -1,0 +1,27 @@
+{
+  "rows": 25000,
+  "matches": {
+    "exact\tNC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1": {
+      "count": 1,
+      "ids": [
+        "CHEMBL5988346"
+      ]
+    },
+    "connectivity\tNC(=O)c1cnc(N2CCCC(N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1": {
+      "count": 1,
+      "ids": [
+        "CHEMBL5988346"
+      ]
+    },
+    "connectivity\tCN(C)C(=O)c1cccc(Nc2nc(N3CCCC(N)C3)ncc2C(N)=O)c1": {
+      "count": 1,
+      "ids": [
+        "CHEMBL6004688"
+      ]
+    }
+  },
+  "errors": [],
+  "normalization_status_counts": {
+    "cached_parent": 25000
+  }
+}

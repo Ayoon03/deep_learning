@@ -1,0 +1,10 @@
+{
+  "checked_utc": "2026-12-07T03:59:03.006530+00:00",
+  "completed": true,
+  "actual_compressed_pose_record_count": 9000,
+  "analysis_source_hashes_verified": 8,
+  "independent_pose_selection_recalculation_passed": true,
+  "independent_original_model_receptor_output_hash_checks": 17,
+  "main_distribution_figure_visually_reviewed": true,
+  "final_candidate_confirmation": false
+}

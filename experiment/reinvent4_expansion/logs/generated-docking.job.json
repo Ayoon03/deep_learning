@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\admet_ai\\.venv\\Scripts\\python.exe",
+    "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\dock_generated.py"
+  ],
+  "cwd": "C:\\Users\\DS\\deep-learning\\기말 과제",
+  "log": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\logs\\generated-docking.console.log",
+  "status": "complete",
+  "requested_utc": "2026-12-06T10:36:00.330441+00:00",
+  "wrapper_pid": 14432,
+  "wrapper_created": 1796553360.3325589,
+  "child_pid": 10764,
+  "child_created": 1796553360.3992927,
+  "exit_code": 0,
+  "seconds": 7282.144952200004,
+  "completed_utc": "2026-12-06T12:37:22.665212+00:00"
+}

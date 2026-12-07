@@ -1,0 +1,3 @@
+﻿generated_id,reference_label,reference_chembl_id,reference_is_generation_parent,affinity_difference,CNNaffinity_difference,LE_difference,better_affinity,better_CNNaffinity,better_LE,better_all_three
+R4_04E65453F1B0F2C8,A09,CHEMBL6037818,True,-0.015200000000000102,0.030848980000000026,0.00046060606060610576,True,True,True,True
+R4_51EC360649621BF9,A10,CHEMBL5814056,True,-0.1428900000000013,0.04300165170000003,0.004082571428571435,True,True,True,True

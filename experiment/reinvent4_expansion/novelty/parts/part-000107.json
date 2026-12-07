@@ -1,0 +1,41 @@
+{
+  "rows": 25000,
+  "matches": {},
+  "errors": [
+    {
+      "source_row_number": 968648,
+      "chembl_id": "CHEMBL5081654",
+      "smiles": "F[PH](F)(F)(F)(F)F.c1ccc(-c2ccnc3c2ccc2c(-c4ccccc4)ccnc23)cc1",
+      "error": "ValueError: invalid original SMILES or no heavy atoms",
+      "cached_parent_error": false,
+      "original_structure_parseable": false
+    },
+    {
+      "source_row_number": 1211363,
+      "chembl_id": "CHEMBL5089382",
+      "smiles": "Cc1cnc2c(ccc3c(C)c(C)cnc32)c1C.F[PH](F)(F)(F)(F)F",
+      "error": "ValueError: invalid original SMILES or no heavy atoms",
+      "cached_parent_error": false,
+      "original_structure_parseable": false
+    },
+    {
+      "source_row_number": 1212160,
+      "chembl_id": "CHEMBL5086217",
+      "smiles": "F[PH](F)(F)(F)(F)F.Nc1cc2cccnc2c2ncccc12",
+      "error": "ValueError: invalid original SMILES or no heavy atoms",
+      "cached_parent_error": false,
+      "original_structure_parseable": false
+    },
+    {
+      "source_row_number": 1217888,
+      "chembl_id": "CHEMBL5093058",
+      "smiles": "Clc1ccc2ccc3cccnc3c2n1.F[PH](F)(F)(F)(F)F",
+      "error": "ValueError: invalid original SMILES or no heavy atoms",
+      "cached_parent_error": false,
+      "original_structure_parseable": false
+    }
+  ],
+  "normalization_status_counts": {
+    "normalized_parent": 24996
+  }
+}

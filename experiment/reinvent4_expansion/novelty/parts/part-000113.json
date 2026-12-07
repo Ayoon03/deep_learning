@@ -1,0 +1,9 @@
+{
+  "rows": 25000,
+  "matches": {},
+  "errors": [],
+  "normalization_status_counts": {
+    "normalized_parent": 24999,
+    "charge_preserved_parent": 1
+  }
+}

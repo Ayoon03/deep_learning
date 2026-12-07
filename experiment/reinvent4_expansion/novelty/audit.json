@@ -1,0 +1,36 @@
+{
+  "complete": true,
+  "all_source_rows_covered": true,
+  "source_rows": 2897819,
+  "cached_normalized_rows": 2501912,
+  "remaining_original_rows": 395907,
+  "source_structure_error_count": 15,
+  "unresolved_valid_source_errors": 0,
+  "normalization_status_counts": {
+    "cached_parent": 2501912,
+    "normalized_parent": 395891,
+    "charge_preserved_parent": 1
+  },
+  "generated_rows": 20000,
+  "generated_invalid_keys": 0,
+  "exact_parent_matches": 21,
+  "connectivity_matches": 63,
+  "novel_structures": 19937,
+  "matching_method": "exact canonical parent and stereo/isotope-free parent connectivity; either match excludes",
+  "not_assessed": "tautomer-equivalence beyond existing normalization; patent/literature novelty; synthesis feasibility",
+  "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\novelty\\checkpoint.json",
+  "signature": {
+    "query_sha256": "cbb7b6fd9eb557a0567cd8071be303d14b7d8f4b014bd322956b5df2aff61fd6",
+    "ro5_sha256": "b8a8c8b79d584f469e72a3df1eadeeda9cc47c7109c5e8dd1e35bff3dd8965a2",
+    "audit_sha256": "2026ebd7c83e7b9d92e2bb91734d64b98a6198e8d9c62c439a35802e6551bc70",
+    "code_sha256": "1d8dbfcc6214b85ecb9f32bfb486df6603379b8aaac1a36b90bba5c91df604c7",
+    "normalizer_sha256": "fb9a05ad1c988a0abfa3b1a0002f5c8262f2185d8ba4218ab3943ad5ec2c48b8",
+    "rdkit": "2026.03.6",
+    "expected_rows": 2897819,
+    "expected_ro5_rows": 2501912,
+    "batch_size": 25000,
+    "connectivity_rule": "existing no_isotope_stereo: erase stereo/isotopes, canonical SMILES",
+    "chembl37_archive_sha256_in_source_manifest": "016b2b7acbad67d1afab43d1e836d13761811b0db7f627338687b439c2dc1df7"
+  },
+  "completed_utc": "2026-12-06T10:36:00.121203+00:00"
+}

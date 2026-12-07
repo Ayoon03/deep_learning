@@ -1,0 +1,10 @@
+{
+  "signature": {
+    "pool_sha256": "d3498486c6036bf4ab2f56deeb545d7a37d2c2ebbaaa5f16ba3e4befa5b445f9",
+    "start": 5000,
+    "n": 1000,
+    "scorer_sha256": "65f1006d3319fc58c2faee127d21bed38c31b7ed66c88eeed9d10b37bd47fddb"
+  },
+  "sha256": "da118bbf903da3214344dc24e01454348e29465427de00d0b67bf5aa919cba8d",
+  "completed_utc": "2026-12-06T10:27:02.076634+00:00"
+}

@@ -1,0 +1,255 @@
+{
+  "status": "configured_not_executed",
+  "created_utc": "2026-12-06T09:22:04.913179+00:00",
+  "generator": "REINVENT4 Mol2Mol",
+  "generator_version": "4.8.24",
+  "source_commit": "3cf206ea5b385ac955dc44bbae6063b55ee31e0a",
+  "prior": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\priors\\pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior",
+  "prior_expected_md5": "97a16081c3b5897b9e900d2f448e0bf6",
+  "frozen_predictive_model": "jh2_mixed_classifier_MLP",
+  "predictive_training": false,
+  "generator_adaptation": "DAP RL, five predeclared 10-step chunks with fresh Adam per chunk; prior fixed",
+  "rl_resume": "Resume from last fully completed chunk. Rerun interrupted chunk from its input agent and fixed seed; not bitwise continuation of Adam/RNG.",
+  "rl_jobs": [
+    {
+      "index": 0,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\rl-000.toml",
+      "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\rl\\chunk-000.chkpt",
+      "seed": 20261206,
+      "steps": 10,
+      "generated_per_step": 40
+    },
+    {
+      "index": 1,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\rl-001.toml",
+      "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\rl\\chunk-001.chkpt",
+      "seed": 20261207,
+      "steps": 10,
+      "generated_per_step": 40
+    },
+    {
+      "index": 2,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\rl-002.toml",
+      "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\rl\\chunk-002.chkpt",
+      "seed": 20261208,
+      "steps": 10,
+      "generated_per_step": 40
+    },
+    {
+      "index": 3,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\rl-003.toml",
+      "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\rl\\chunk-003.chkpt",
+      "seed": 20261209,
+      "steps": 10,
+      "generated_per_step": 40
+    },
+    {
+      "index": 4,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\rl-004.toml",
+      "checkpoint": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\rl\\chunk-004.chkpt",
+      "seed": 20261210,
+      "steps": 10,
+      "generated_per_step": 40
+    }
+  ],
+  "sampling_jobs": [
+    {
+      "index": 0,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-000.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-000.csv",
+      "seed": 20262206,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 1,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-001.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-001.csv",
+      "seed": 20262207,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 2,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-002.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-002.csv",
+      "seed": 20262208,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 3,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-003.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-003.csv",
+      "seed": 20262209,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 4,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-004.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-004.csv",
+      "seed": 20262210,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 5,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-005.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-005.csv",
+      "seed": 20262211,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 6,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-006.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-006.csv",
+      "seed": 20262212,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 7,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-007.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-007.csv",
+      "seed": 20262213,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 8,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-008.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-008.csv",
+      "seed": 20262214,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 9,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-009.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-009.csv",
+      "seed": 20262215,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 10,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-010.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-010.csv",
+      "seed": 20262216,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 11,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-011.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-011.csv",
+      "seed": 20262217,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 12,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-012.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-012.csv",
+      "seed": 20262218,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 13,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-013.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-013.csv",
+      "seed": 20262219,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 14,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-014.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-014.csv",
+      "seed": 20262220,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 15,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-015.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-015.csv",
+      "seed": 20262221,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 16,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-016.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-016.csv",
+      "seed": 20262222,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 17,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-017.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-017.csv",
+      "seed": 20262223,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 18,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-018.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-018.csv",
+      "seed": 20262224,
+      "raw_attempts": 5000
+    },
+    {
+      "index": 19,
+      "config": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\configs\\sampling-019.toml",
+      "output": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\sampling\\round-019.csv",
+      "seed": 20262225,
+      "raw_attempts": 5000
+    }
+  ],
+  "target_unique_valid_structures": 20000,
+  "minimum_target_unique_valid_structures": 10000,
+  "max_raw_sampling_attempts": 100000,
+  "per_parent_attempts_per_round": 1000,
+  "raw_sampling_includes_invalid_duplicates": true,
+  "rewards": {
+    "aggregation": "equal-weight geometric mean of four components",
+    "activity": "unchanged frozen MLP sigmoid score; larger preferred",
+    "ro5": "1/(1+number of violations); MW>500, cLogP>5, HBD>5, HBA>10",
+    "pains": "1 if no match in RDKit PAINS A+B+C (480 patterns), else0",
+    "sa": "clip((10-SA_score)/9,0,1); original RDKit Ertl-Schuffenhauer SA; lower rawSA preferred"
+  },
+  "filters": {
+    "activity_min": 0.1,
+    "ro5_max_violations": 1,
+    "organic": "same original-source metal/carbon/dummy-atom rules",
+    "pains": "no matches",
+    "novelty": "no exact parent or stereo/isotope-free connectivity match in ALL ChEMBL37 rows"
+  },
+  "selection": {
+    "max_docking_structures": 1000,
+    "ranking": [
+      "reward descending",
+      "activity descending",
+      "SA ascending",
+      "SMILES ascending"
+    ],
+    "no_new_SA_threshold": true,
+    "no_ADMET_or_solubility_filter": true,
+    "insufficient_eligible_policy": "record shortfall, dock all eligible up to1000; never relax filters or fabricate rows"
+  },
+  "final_candidate_confirmation": false,
+  "docking": {
+    "receptor": "experiment/receptor/8S9A_A_receptor.pdb",
+    "box": "experiment/receptor/docking_box.json",
+    "size_A": [
+      22,
+      22,
+      22
+    ],
+    "cnn_scoring": "rescore",
+    "exhaustiveness": 16,
+    "seed": 20261130,
+    "num_modes": 9,
+    "shard_size": 100
+  },
+  "seed": 20261206,
+  "chemistry_python": "C:\\Python314\\python.exe",
+  "generator_python": "C:\\Users\\DS\\miniconda3\\envs\\reinvent4\\python.exe",
+  "docking_python": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\admet_ai\\.venv\\Scripts\\python.exe",
+  "source_sha256": {
+    "experiment\\final_selection\\final_candidates_5.parquet": "c29cca090d5fcc2d66cb532dbea390bdae67ed0319eb7fa68bfb8ade575dc765",
+    "experiment\\activity_model\\enhancement\\production\\jh2_mixed_classifier_MLP.pt": "12151f2308c91471364b12d979f95501b53ad3ecfdcf7a650b89b2fa04fa5bfe",
+    "experiment\\activity_model\\enhancement\\production\\jh2_mixed_classifier_scaler.json": "a60e2213cc4684483c2be100399d20de449031b3132035c551be57cd568f695a",
+    "experiment\\activity_model\\model_features.py": "fb9a05ad1c988a0abfa3b1a0002f5c8262f2185d8ba4218ab3943ad5ec2c48b8",
+    "experiment\\receptor\\8S9A_A_receptor.pdb": "046da53b75e996b11b29f772b04717d952d2bb19e5d6e3f0fa0dc02591a0341c",
+    "experiment\\receptor\\docking_box.json": "6abd7f961ef7f1cf1d14ddbfc41c3a1f1e4ec2ffcdf49cca1b6194734a180ce1"
+  }
+}

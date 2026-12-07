@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:\\Python314\\python.exe",
+    "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\analyze_generated.py"
+  ],
+  "cwd": "C:\\Users\\DS\\deep-learning\\기말 과제",
+  "log": "C:\\Users\\DS\\deep-learning\\기말 과제\\experiment\\reinvent4_expansion\\logs\\generated-analysis.console.log",
+  "status": "complete",
+  "requested_utc": "2026-12-06T12:37:32.610653+00:00",
+  "wrapper_pid": 16604,
+  "wrapper_created": 1796560652.614884,
+  "child_pid": 4976,
+  "child_created": 1796560652.8052483,
+  "exit_code": 0,
+  "seconds": 25.759432299993932,
+  "completed_utc": "2026-12-06T12:37:58.564520+00:00"
+}

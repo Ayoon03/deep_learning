@@ -1,0 +1,263 @@
+{
+  "audit": {
+    "created_utc": "2026-12-07T04:07:35.900505+00:00",
+    "status": "pre_final_funnel_audited",
+    "final_selection_confirmed": false,
+    "RDKit": "2026.03.6",
+    "original_columns_preserved": [
+      "stage_id",
+      "parent_stage",
+      "stage",
+      "n",
+      "count_unit",
+      "threshold",
+      "basis_and_limit",
+      "evidence_type",
+      "source",
+      "excluded_since_parent"
+    ],
+    "scaffold_columns_added": [
+      "scaffold_n",
+      "nonempty_ring_scaffold_n",
+      "acyclic_molecule_n",
+      "scaffolds_lost_since_parent",
+      "scaffolds_not_in_original_final_5",
+      "scaffolds_shared_with_original_final_5"
+    ],
+    "scaffold_policy": "Existing model_features.scaffold: remove all isotope labels and stereochemistry, remove H, then RDKit atom/bond-aware Bemis-Murcko; count canonical scaffold SMILES. Empty scaffold is one separately reported acyclic bucket, not a nonempty ring scaffold. This is not a generic-carbon framework.",
+    "original_final_5_n": 5,
+    "original_final_5_scaffold_n": 5,
+    "original_generation_scaffold_column_matches_recomputed": true,
+    "all_previous_analysis_scaffold_counts_match": true,
+    "prior_stage_ID_sets_and_selected_pose_scores_verified": true,
+    "sources": {
+      "novelty": {
+        "path": "experiment\\reinvent4_expansion\\generated_novelty.parquet",
+        "sha256": "ff58b3ca8f2618b4a612a5e70963cd4109dd48bb6fb69e2b054aa3e5082993dc"
+      },
+      "scored": {
+        "path": "experiment\\reinvent4_expansion\\generated_scored.parquet",
+        "sha256": "9fda031929d5a6f5effe5cc8355a958ca14e75988b45aba48245b4390bfd3d88"
+      },
+      "filtered": {
+        "path": "experiment\\reinvent4_expansion\\generated_filtered.parquet",
+        "sha256": "a3fbb0bd59d06f422dc098a57782aec189b2a79e45913773a4c4a2bee7642423"
+      },
+      "docking_input": {
+        "path": "experiment\\reinvent4_expansion\\docking_input.parquet",
+        "sha256": "3c7d1ddd06b5eabda0f4200c8ab22511b6e5165c1f80d44e1739c8cfb77095d0"
+      },
+      "docking_units": {
+        "path": "experiment\\reinvent4_expansion\\docking\\unit_results.parquet",
+        "sha256": "60c003324e6947b014bc6368bf1ae158721f038e19d9396a33198ac1ecabe998"
+      },
+      "pose_metrics": {
+        "path": "experiment\\reinvent4_expansion\\docking\\all_pose_metrics.parquet",
+        "sha256": "bf6976dd19d2e899155825a90f350248aa6893c9e0cb2e508c5b43d625d1fe95"
+      },
+      "selected_946": {
+        "path": "experiment\\reinvent4_expansion\\analysis\\generated_selected_poses_CNNscore_ge_0p80.parquet",
+        "sha256": "66a70783d72eb3809ad8bdb3c9c74bd4c8da6b01aa7f37fe6ffcfd2668af789c"
+      },
+      "generation_audit": {
+        "path": "experiment\\reinvent4_expansion\\generation_audit.json",
+        "sha256": "24a3cf274b7b0a5e8f741a6652fc70ff1cc54997a62072edd587e88aae2ae7b5"
+      },
+      "analysis_summary": {
+        "path": "experiment\\reinvent4_expansion\\analysis\\summary.json",
+        "sha256": "65941eb17522ef398d034a2695c4ee25315232234d3168a72f8d104ad9f5ff47"
+      },
+      "baseline_5": {
+        "path": "experiment\\final_selection\\final_candidates_5.parquet",
+        "sha256": "c29cca090d5fcc2d66cb532dbea390bdae67ed0319eb7fa68bfb8ade575dc765"
+      },
+      "original_funnel_format": {
+        "path": "experiment\\final_selection\\final_funnel.csv",
+        "sha256": "4dc8609bd36b1533e2859cf32f22055b6ceb8731053324a95085338904d8c933"
+      }
+    },
+    "original_million_molecule_scaffold_counts": "not recomputed or invented; original reference funnel retained separately"
+  },
+  "stages": [
+    {
+      "stage_id": "generated_unique",
+      "parent_stage": null,
+      "stage": "유효·중복 제거 생성 구조",
+      "n": 20000,
+      "count_unit": "고유 생성 부모 구조 / generated_id",
+      "threshold": "유효 canonical parent SMILES 중복 제거; 최대20,000개",
+      "basis_and_limit": "사용자 목표 1–2만 개. 부모별 기회를 보존하는 round-robin으로 실제 생성된20,534종 중20,000개를 분석 풀에 포함; 제외534종은 raw occurrence에 보존",
+      "evidence_type": "사용자 지정 생성 규모",
+      "source": "experiment/reinvent4_expansion/generation_audit.json",
+      "excluded_since_parent": null,
+      "scaffold_n": 7285,
+      "nonempty_ring_scaffold_n": 7285,
+      "acyclic_molecule_n": 0,
+      "scaffolds_lost_since_parent": null,
+      "scaffolds_not_in_original_final_5": 7280,
+      "scaffolds_shared_with_original_final_5": 5
+    },
+    {
+      "stage_id": "valid_score",
+      "parent_stage": "generated_unique",
+      "stage": "활성·물성 계산 성공",
+      "n": 20000,
+      "count_unit": "고유 생성 부모 구조 / generated_id",
+      "threshold": "기존 동결 모델·RDKit 물성 계산 성공",
+      "basis_and_limit": "모델 재학습 없음; 계산 실패는 보존하고 점수 합격으로 취급하지 않음",
+      "evidence_type": "계산 가능성",
+      "source": "experiment/reinvent4_expansion/generated_novelty.parquet",
+      "excluded_since_parent": 0.0,
+      "scaffold_n": 7285,
+      "nonempty_ring_scaffold_n": 7285,
+      "acyclic_molecule_n": 0,
+      "scaffolds_lost_since_parent": 0.0,
+      "scaffolds_not_in_original_final_5": 7280,
+      "scaffolds_shared_with_original_final_5": 5
+    },
+    {
+      "stage_id": "activity",
+      "parent_stage": "valid_score",
+      "stage": "혼합 활성 MLP 통과",
+      "n": 16952,
+      "count_unit": "고유 생성 부모 구조 / generated_id",
+      "threshold": "jh2_mixed_classifier_score ≥0.10",
+      "basis_and_limit": "원래 주 후보에 사용한 사용자 지정 탐색 경계 유지; 보정된 활성 확률 경계가 아님",
+      "evidence_type": "기존 정책 유지",
+      "source": "experiment/reinvent4_expansion/generated_novelty.parquet",
+      "excluded_since_parent": 3048.0,
+      "scaffold_n": 5763,
+      "nonempty_ring_scaffold_n": 5763,
+      "acyclic_molecule_n": 0,
+      "scaffolds_lost_since_parent": 1522.0,
+      "scaffolds_not_in_original_final_5": 5758,
+      "scaffolds_shared_with_original_final_5": 5
+    },
+    {
+      "stage_id": "Ro5",
+      "parent_stage": "activity",
+      "stage": "Ro5 통과",
+      "n": 16893,
+      "count_unit": "고유 생성 부모 구조 / generated_id",
+      "threshold": "MW>500, cLogP>5, HBD>5, HBA>10 중 위반 ≤1",
+      "basis_and_limit": "원래 프로젝트의 Ro5 경계·위반 1개 허용 정책 유지",
+      "evidence_type": "문헌 경험칙 + 기존 정책",
+      "source": "experiment/reinvent4_expansion/generated_novelty.parquet",
+      "excluded_since_parent": 59.0,
+      "scaffold_n": 5732,
+      "nonempty_ring_scaffold_n": 5732,
+      "acyclic_molecule_n": 0,
+      "scaffolds_lost_since_parent": 31.0,
+      "scaffolds_not_in_original_final_5": 5727,
+      "scaffolds_shared_with_original_final_5": 5
+    },
+    {
+      "stage_id": "organic",
+      "parent_stage": "Ro5",
+      "stage": "유기 구조 통과",
+      "n": 16893,
+      "count_unit": "고유 생성 부모 구조 / generated_id",
+      "threshold": "원본 생성 구조 금속·dummy atom 없음; 부모 구조 탄소 있음; 단순 무기 탄소 제외",
+      "basis_and_limit": "원본 생성 occurrence의 유기 여부를 보존. 같은 부모가 여러 방식으로 생성됐으면 유기 원본 occurrence가 하나 이상 있어야 통과",
+      "evidence_type": "기존 유기 구조 정의",
+      "source": "experiment/reinvent4_expansion/generated_novelty.parquet",
+      "excluded_since_parent": 0.0,
+      "scaffold_n": 5732,
+      "nonempty_ring_scaffold_n": 5732,
+      "acyclic_molecule_n": 0,
+      "scaffolds_lost_since_parent": 0.0,
+      "scaffolds_not_in_original_final_5": 5727,
+      "scaffolds_shared_with_original_final_5": 5
+    },
+    {
+      "stage_id": "PAINS",
+      "parent_stage": "organic",
+      "stage": "생성 단계 PAINS 제외",
+      "n": 16834,
+      "count_unit": "고유 생성 부모 구조 / generated_id",
+      "threshold": "RDKit PAINS A+B+C 480개 패턴 일치 0",
+      "basis_and_limit": "기존 PAINS 제외 기준; assay 간섭이 없다는 실험적 인증은 아님",
+      "evidence_type": "패턴 기반 기존 기준",
+      "source": "experiment/reinvent4_expansion/generated_novelty.parquet",
+      "excluded_since_parent": 59.0,
+      "scaffold_n": 5709,
+      "nonempty_ring_scaffold_n": 5709,
+      "acyclic_molecule_n": 0,
+      "scaffolds_lost_since_parent": 23.0,
+      "scaffolds_not_in_original_final_5": 5704,
+      "scaffolds_shared_with_original_final_5": 5
+    },
+    {
+      "stage_id": "ChEMBL37_novel",
+      "parent_stage": "PAINS",
+      "stage": "ChEMBL 37 부재 구조",
+      "n": 16772,
+      "count_unit": "고유 생성 부모 구조 / generated_id",
+      "threshold": "ChEMBL 37 전체 원본 행에서 부모 구조 및 isotope/stereo-free connectivity 일치 없음",
+      "basis_and_limit": "2,897,819행에 대한 구조 부재 확인; 특허·문헌·전 세계 화합물 신규성 보장은 아님",
+      "evidence_type": "전수 참조 대조",
+      "source": "experiment/reinvent4_expansion/generated_novelty.parquet",
+      "excluded_since_parent": 62.0,
+      "scaffold_n": 5707,
+      "nonempty_ring_scaffold_n": 5707,
+      "acyclic_molecule_n": 0,
+      "scaffolds_lost_since_parent": 2.0,
+      "scaffolds_not_in_original_final_5": 5702,
+      "scaffolds_shared_with_original_final_5": 5
+    },
+    {
+      "stage_id": "docking_top1000",
+      "parent_stage": "ChEMBL37_novel",
+      "stage": "생성 점수 상위 도킹 대상",
+      "n": 1000,
+      "count_unit": "고유 생성 부모 구조 / generated_id",
+      "threshold": "reward↓, 혼합 MLP↓, SA↑, SMILES↑ 순서 상위1,000",
+      "basis_and_limit": "사용자 지정 도킹 규모1,000. reward는 기존 혼합 MLP·Ro5 desirability·PAINS 없음·SA desirability의 같은 가중 기하평균; 새 SA 임계값 없음",
+      "evidence_type": "사용자 지정 규모 + 기록된 점수식",
+      "source": "experiment/reinvent4_expansion/docking_input.parquet",
+      "excluded_since_parent": 15772.0,
+      "scaffold_n": 319,
+      "nonempty_ring_scaffold_n": 319,
+      "acyclic_molecule_n": 0,
+      "scaffolds_lost_since_parent": 5388.0,
+      "scaffolds_not_in_original_final_5": 314,
+      "scaffolds_shared_with_original_final_5": 5
+    },
+    {
+      "stage_id": "docking_success",
+      "parent_stage": "docking_top1000",
+      "stage": "준비·도킹 성공",
+      "n": 1000,
+      "count_unit": "고유 생성 부모 구조 / generated_id",
+      "threshold": "새3D 준비 및 GNINA 결과 존재; 모든 반환 포즈 보존",
+      "basis_and_limit": "검증된8S9A 수용체·22Å상자·CNN rescore·exhaustiveness16·seed20261130·num_modes9 그대로 사용; 실패는 별도 기록",
+      "evidence_type": "기존 도킹 조건 + 계산 성공",
+      "source": "experiment/reinvent4_expansion/docking/completion_audit.json",
+      "excluded_since_parent": 0.0,
+      "scaffold_n": 319,
+      "nonempty_ring_scaffold_n": 319,
+      "acyclic_molecule_n": 0,
+      "scaffolds_lost_since_parent": 0.0,
+      "scaffolds_not_in_original_final_5": 314,
+      "scaffolds_shared_with_original_final_5": 5
+    },
+    {
+      "stage_id": "CNNscore_0p80",
+      "parent_stage": "docking_success",
+      "stage": "포즈 신뢰도 통과",
+      "n": 946,
+      "count_unit": "고유 생성 부모 구조 / generated_id",
+      "threshold": "9포즈 중 CNNscore ≥0.80인 포즈 존재; 그 안에서 affinity 최저 포즈",
+      "basis_and_limit": "원래 후보의0.80 기준 그대로. 재도킹 정답 포즈0.8034를 참조한 사용자 결정; 단일 사례가 전체 포즈 정확도를 보장하지는 않음",
+      "evidence_type": "재도킹 참조 + 기존 사용자 결정",
+      "source": "experiment/reinvent4_expansion/analysis/generated_selected_poses_CNNscore_ge_0p80.parquet",
+      "excluded_since_parent": 54.0,
+      "scaffold_n": 296,
+      "nonempty_ring_scaffold_n": 296,
+      "acyclic_molecule_n": 0,
+      "scaffolds_lost_since_parent": 23.0,
+      "scaffolds_not_in_original_final_5": 292,
+      "scaffolds_shared_with_original_final_5": 4
+    }
+  ]
+}

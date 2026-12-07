@@ -1,0 +1,25 @@
+{
+  "dock_id": "R4_5220AF2C1A30FA40",
+  "SMILES": "Cc1cc(Nc2nc(N3CCC(N)C3)ncc2C(N)=O)c(C(=O)N2CCOCC2)cc1C",
+  "RDKit": "2026.09.2",
+  "seed": 1398134838,
+  "status": "ok",
+  "error": "",
+  "attempts": [
+    {
+      "attempt": 0,
+      "conformers": 3,
+      "valid_stereo_conformers": 3
+    }
+  ],
+  "heavy_atoms": 32,
+  "force_field": "MMFF94s",
+  "force_field_converged": true,
+  "energy_kcal_mol": 10.527824168947689,
+  "formal_charge": 0,
+  "unspecified_stereocenters": 1,
+  "crystal_coordinates_used": false,
+  "stereochemistry_check": true,
+  "sdf_sha256": "a15654e44d20cb4cbe4f8c03c104c06d54432e8eccfe83f877f60f8be4f9f30c",
+  "seconds": 0.4832695000222884
+}

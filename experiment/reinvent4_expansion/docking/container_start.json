@@ -1,0 +1,29 @@
+{
+  "container": "tyk2-reinvent4-expansion-20261206",
+  "id": "f7cb89109402846bd0716840ff5fe890445d802ea7470cbeffd99e2acda03966",
+  "image_id": "sha256:9da3dc61eef272cecb60798933a9a977d028c47024845fdf1f05a941ce5e25a2",
+  "command": [
+    "docker",
+    "run",
+    "-d",
+    "--name",
+    "tyk2-reinvent4-expansion-20261206",
+    "--gpus",
+    "all",
+    "--cpus",
+    "16",
+    "--memory",
+    "12g",
+    "--label",
+    "tyk2_docking_owner=experiment/reinvent4_expansion",
+    "--label",
+    "tyk2_expansion_workspace_sha256=3212d5127bf86c7ec9b80db75050eeff4b55034c736035857916c5c0b62a6bde",
+    "--mount",
+    "type=bind,source=C:\\Users\\DS\\deep-learning\\기말 과제\\experiment,target=/work",
+    "gnina/gnina:v1.3.3",
+    "sleep",
+    "infinity"
+  ],
+  "started_utc": "2026-12-06T10:41:50.065408+00:00",
+  "creation_seconds": 2.273693600000115
+}

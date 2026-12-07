@@ -1,0 +1,98 @@
+18:25:01 <INFO> Started REINVENT 4.8.24 (C) AstraZeneca 2017, 2023 on 2026-12-06
+18:25:01 <INFO> Command line: C:\Users\DS\miniconda3\envs\reinvent4\Scripts\reinvent -s 20261206 -l experiment\reinvent4_expansion\logs\smoke-sampling.log experiment\reinvent4_expansion\configs\smoke_sampling.toml
+18:25:01 <INFO> Reading run configuration from C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\configs\smoke_sampling.toml using format toml
+18:25:01 <INFO> User DS on host DESKTOP-U1S65FS
+18:25:01 <INFO> Python version 3.11.18
+18:25:01 <INFO> PyTorch version 2.12.0+cu126 git 7661cd9c6b841b62b7f411aa52ec51f05457263b
+18:25:01 <INFO> PyTorch compiled with CUDA version 12.6
+18:25:01 <INFO> RDKit version 2026.09.1
+18:25:01 <INFO> Platform Windows-10-10.0.26300-SP0
+18:25:01 <INFO> Number of PyTorch CUDA devices 1
+18:25:01 <INFO> Using GPU device:0 NVIDIA GeForce RTX 4060
+18:25:01 <INFO> GPU memory: 7106 MiB free, 8187 MiB total
+18:25:01 <INFO> Set seed for all random generators to 20261206
+18:25:01 <INFO> Writing JSON config file to C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\configs\smoke_sampling.resolved.json
+18:25:01 <INFO> Starting Sampling
+18:25:01 <WARN> C:\Users\DS\deep-learning\기말 과제\experiment\reinvent4_expansion\priors\pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior does not contain metadata
+18:25:01 <INFO> Number of network parameters: 17,713,863
+18:25:01 <INFO> Network architecture:
+EncoderDecoder(
+  (encoder): Encoder(
+    (layers): ModuleList(
+      (0-5): 6 x EncoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-1): 2 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (decoder): Decoder(
+    (layers): ModuleList(
+      (0-5): 6 x DecoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (src_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-2): 3 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (src_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (tgt_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (generator): Generator(
+    (proj): Linear(in_features=256, out_features=455, bias=True)
+  )
+)
+18:25:01 <INFO> Using generator Mol2Mol
+18:25:01 <INFO> Writing sampled SMILES to CSV file C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/sampling/smoke.csv
+18:25:01 <INFO> Sampling 10 SMILES from model C:/Users/DS/deep-learning/기말 과제/experiment/reinvent4_expansion/priors/pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior
+18:25:03 <INFO> Peak reserved GPU memory usage: 164.000 MiB
+18:25:03 <INFO> Finished REINVENT on 2026-12-06

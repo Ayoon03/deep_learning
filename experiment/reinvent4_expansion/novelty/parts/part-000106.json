@@ -1,0 +1,33 @@
+{
+  "rows": 25000,
+  "matches": {},
+  "errors": [
+    {
+      "source_row_number": 957254,
+      "chembl_id": "CHEMBL5079826",
+      "smiles": "Cc1ccc2ccc3ccc(C)nc3c2n1.F[PH](F)(F)(F)(F)F",
+      "error": "ValueError: invalid original SMILES or no heavy atoms",
+      "cached_parent_error": false,
+      "original_structure_parseable": false
+    },
+    {
+      "source_row_number": 957406,
+      "chembl_id": "CHEMBL5081058",
+      "smiles": "F[PH](F)(F)(F)(F)F.c1cnc2c(c1)ccc1cccnc12",
+      "error": "ValueError: invalid original SMILES or no heavy atoms",
+      "cached_parent_error": false,
+      "original_structure_parseable": false
+    },
+    {
+      "source_row_number": 959191,
+      "chembl_id": "CHEMBL5080118",
+      "smiles": "F[PH](F)(F)(F)(F)F.O=[N+]([O-])c1cc2cccnc2c2ncccc12",
+      "error": "ValueError: invalid original SMILES or no heavy atoms",
+      "cached_parent_error": false,
+      "original_structure_parseable": false
+    }
+  ],
+  "normalization_status_counts": {
+    "normalized_parent": 24997
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "folder": "shards/shard-0007/attempt-000",
+    "inputs": 100,
+    "success": 100,
+    "seconds": 705.4360472830012,
+    "exit_code": 0,
+    "timed_out": false,
+    "parse_errors": [],
+    "output_sha256": "3e9a4e286422c33a3d4fc3b9eca75370c2a57d2bc599093826b962e92bda02b7"
+  }
+]

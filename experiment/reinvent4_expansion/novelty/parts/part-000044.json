@@ -1,0 +1,21 @@
+{
+  "rows": 25000,
+  "matches": {
+    "exact\tCc1nnc2ccc(-c3ccc(NS(C)(=O)=O)cc3)nn12": {
+      "count": 1,
+      "ids": [
+        "CHEMBL1456441"
+      ]
+    },
+    "connectivity\tCc1nnc2ccc(-c3ccc(NS(C)(=O)=O)cc3)nn12": {
+      "count": 1,
+      "ids": [
+        "CHEMBL1456441"
+      ]
+    }
+  },
+  "errors": [],
+  "normalization_status_counts": {
+    "cached_parent": 25000
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "rows": 946,
+  "columns": 109,
+  "finite_raw_and_percentile_cells": 98384,
+  "all_IDs_and_SMILES_unchanged": true,
+  "independent_scipy_rank_check_cells": 49192,
+  "max_percentile_difference": 0,
+  "output_hashes_verified": true,
+  "script_hash_matches_run": true,
+  "reference_rows": 2579,
+  "validation_only_original_5_excluded_from_946": true,
+  "completed_utc": "2026-12-07T04:08:35.351905+00:00"
+}

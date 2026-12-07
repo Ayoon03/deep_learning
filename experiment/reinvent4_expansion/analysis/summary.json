@@ -1,0 +1,168 @@
+{
+  "analyzed_at_utc": "2026-12-06T12:37:58.344070+00:00",
+  "status": "completed_comparison",
+  "final_selection_confirmed": false,
+  "original_final_five_unchanged": true,
+  "all_valid_unique_generated_n": 20000,
+  "filtered_novel_generated_n": 16772,
+  "docking_input_n": 1000,
+  "docking_success_n": 1000,
+  "docking_failed_n": 0,
+  "docking_pending_n": 0,
+  "all_pose_n": 9000,
+  "pose_count_distribution": {
+    "9": 1000
+  },
+  "CNNscore_cutoff": 0.8,
+  "CNNscore_pass_molecule_n": 946,
+  "CNNscore_fail_molecule_n": 54,
+  "main": {
+    "generated_n": 946,
+    "reference_n": 5,
+    "best_reference_thresholds": {
+      "affinity_below": -11.55223,
+      "CNNaffinity_above": 8.0005846024,
+      "LE_above": 0.39835275862068964
+    },
+    "beats_best_reference_affinity_n": 1,
+    "beats_best_reference_CNNaffinity_n": 15,
+    "beats_best_reference_LE_n": 0,
+    "beats_all_three_best_reference_thresholds_n": 0,
+    "beats_all_three_best_reference_thresholds_ids": [],
+    "beats_at_least_one_reference_on_all_three_n": 10,
+    "parent_mapping_available_n": 946,
+    "beats_at_least_one_own_parent_on_all_three_n": 3,
+    "comparison": "strict numerical inequality; descriptive docking predictions, not demonstrated potency improvements"
+  },
+  "all_poses_sensitivity": {
+    "generated_n": 1000,
+    "reference_n": 5,
+    "best_reference_thresholds": {
+      "affinity_below": -11.55223,
+      "CNNaffinity_above": 8.0005846024,
+      "LE_above": 0.39835275862068964
+    },
+    "beats_best_reference_affinity_n": 4,
+    "beats_best_reference_CNNaffinity_n": 10,
+    "beats_best_reference_LE_n": 0,
+    "beats_all_three_best_reference_thresholds_n": 0,
+    "beats_all_three_best_reference_thresholds_ids": [],
+    "beats_at_least_one_reference_on_all_three_n": 8,
+    "parent_mapping_available_n": 1000,
+    "beats_at_least_one_own_parent_on_all_three_n": 1,
+    "comparison": "strict numerical inequality; descriptive docking predictions, not demonstrated potency improvements"
+  },
+  "scaffolds": [
+    {
+      "population": "original_final_5",
+      "molecule_n": 5,
+      "distinct_scaffolds_including_acyclic_bucket": 5,
+      "distinct_nonempty_ring_scaffolds": 5,
+      "acyclic_molecule_n": 0,
+      "scaffolds_not_in_final_5_including_acyclic_bucket": 0,
+      "scaffolds_shared_with_final_5": 5,
+      "union_with_final_5_scaffold_n": 5
+    },
+    {
+      "population": "all_valid_unique_generated",
+      "molecule_n": 20000,
+      "distinct_scaffolds_including_acyclic_bucket": 7285,
+      "distinct_nonempty_ring_scaffolds": 7285,
+      "acyclic_molecule_n": 0,
+      "scaffolds_not_in_final_5_including_acyclic_bucket": 7280,
+      "scaffolds_shared_with_final_5": 5,
+      "union_with_final_5_scaffold_n": 7285
+    },
+    {
+      "population": "all_filtered_novel_generated",
+      "molecule_n": 16772,
+      "distinct_scaffolds_including_acyclic_bucket": 5707,
+      "distinct_nonempty_ring_scaffolds": 5707,
+      "acyclic_molecule_n": 0,
+      "scaffolds_not_in_final_5_including_acyclic_bucket": 5702,
+      "scaffolds_shared_with_final_5": 5,
+      "union_with_final_5_scaffold_n": 5707
+    },
+    {
+      "population": "docking_input",
+      "molecule_n": 1000,
+      "distinct_scaffolds_including_acyclic_bucket": 319,
+      "distinct_nonempty_ring_scaffolds": 319,
+      "acyclic_molecule_n": 0,
+      "scaffolds_not_in_final_5_including_acyclic_bucket": 314,
+      "scaffolds_shared_with_final_5": 5,
+      "union_with_final_5_scaffold_n": 319
+    },
+    {
+      "population": "successful_docking",
+      "molecule_n": 1000,
+      "distinct_scaffolds_including_acyclic_bucket": 319,
+      "distinct_nonempty_ring_scaffolds": 319,
+      "acyclic_molecule_n": 0,
+      "scaffolds_not_in_final_5_including_acyclic_bucket": 314,
+      "scaffolds_shared_with_final_5": 5,
+      "union_with_final_5_scaffold_n": 319
+    },
+    {
+      "population": "CNNscore_ge_0p80",
+      "molecule_n": 946,
+      "distinct_scaffolds_including_acyclic_bucket": 296,
+      "distinct_nonempty_ring_scaffolds": 296,
+      "acyclic_molecule_n": 0,
+      "scaffolds_not_in_final_5_including_acyclic_bucket": 292,
+      "scaffolds_shared_with_final_5": 4,
+      "union_with_final_5_scaffold_n": 297
+    }
+  ],
+  "scaffold_policy": "RDKit atom/bond-aware Bemis-Murcko, canonical SMILES, isomericSmiles=False for scaffold counting only; empty frameworks separately counted as <acyclic>. Novel-scaffold comparison is versus the final five, not all ChEMBL.",
+  "plot_policy": "Empirical CDFs: all molecule values, no bins/smoothing, no significance claims. Common axis for each metric and both cohorts. 160 mm width, 600 dpi PNG, vector PDF.",
+  "sampling": "No resampling, bootstrap, jitter, or RNG in analysis; generation and docking seeds are recorded in pipeline configuration.",
+  "limitations": [
+    "Original five were selected using solubility and ADMET; generated set has not been matched on those criteria.",
+    "Scoring-model optimization can exploit predictive-model errors; higher predicted activity or docking score does not establish experimental potency.",
+    "LE is a docking-score size correction, not experimental thermodynamic ligand efficiency.",
+    "Numerical improvements are descriptive; analogues and multiple poses are not independent biological replicates.",
+    "No final generated candidate has been confirmed."
+  ],
+  "versions": {
+    "python": "3.14.7",
+    "pandas": "3.1.1",
+    "numpy": "2.5.3",
+    "matplotlib": "3.11.2",
+    "rdkit": "2026.03.6"
+  },
+  "sources": {
+    "scored": {
+      "path": "experiment\\reinvent4_expansion\\generated_scored.parquet",
+      "sha256": "9fda031929d5a6f5effe5cc8355a958ca14e75988b45aba48245b4390bfd3d88"
+    },
+    "filtered": {
+      "path": "experiment\\reinvent4_expansion\\generated_filtered.parquet",
+      "sha256": "a3fbb0bd59d06f422dc098a57782aec189b2a79e45913773a4c4a2bee7642423"
+    },
+    "input": {
+      "path": "experiment\\reinvent4_expansion\\docking_input.parquet",
+      "sha256": "3c7d1ddd06b5eabda0f4200c8ab22511b6e5165c1f80d44e1739c8cfb77095d0"
+    },
+    "poses": {
+      "path": "experiment\\reinvent4_expansion\\docking\\all_pose_metrics.parquet",
+      "sha256": "bf6976dd19d2e899155825a90f350248aa6893c9e0cb2e508c5b43d625d1fe95"
+    },
+    "units": {
+      "path": "experiment\\reinvent4_expansion\\docking\\unit_results.parquet",
+      "sha256": "60c003324e6947b014bc6368bf1ae158721f038e19d9396a33198ac1ecabe998"
+    },
+    "dock_audit": {
+      "path": "experiment\\reinvent4_expansion\\docking\\completion_audit.json",
+      "sha256": "93735856439627d184416a137b79ef5775b26b1fd6c5b95da5ee9a217043b9a0"
+    },
+    "reference": {
+      "path": "experiment\\final_selection\\final_candidates_5.parquet",
+      "sha256": "c29cca090d5fcc2d66cb532dbea390bdae67ed0319eb7fa68bfb8ade575dc765"
+    },
+    "reference_poses": {
+      "path": "experiment\\final_selection\\pose_manifest.parquet",
+      "sha256": "f0a205aa90219a833dd4aa26e31f1129b14e2cab3d21953459016fa877dd15aa"
+    }
+  }
+}

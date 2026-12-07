@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "completed_utc": "2026-12-06T12:38:02.657015+00:00",
+  "generation_n": 20000,
+  "eligible_n": 16772,
+  "docking_input_n": 1000,
+  "final_selection_confirmed": false,
+  "report": "experiment/reinvent4_expansion/analysis/README.md",
+  "original_models_unchanged": true
+}

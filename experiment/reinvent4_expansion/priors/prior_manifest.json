@@ -1,0 +1,16 @@
+{
+  "file": "pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior",
+  "url": "https://raw.githubusercontent.com/MolecularAI/REINVENT4/ae35395b7a65891a362468f797fa39a00b3b2f24/priors/pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior?full=1",
+  "downloaded_utc": "2026-12-06T09:24:33.495467+00:00",
+  "bytes": 81205029,
+  "md5": "97a16081c3b5897b9e900d2f448e0bf6",
+  "sha256": "3bdf03adb4e77f21a1d344adcb8b2e18f06004cf9b9f276e412c5a7c4468ea31",
+  "expected_md5": "97a16081c3b5897b9e900d2f448e0bf6",
+  "metadata_source": "https://zenodo.org/records/20701824",
+  "git_commit": "ae35395b7a65891a362468f797fa39a00b3b2f24",
+  "seconds": 9.085342100006528,
+  "network_failures": [
+    "ZenodoAPIcontentHTTP504threeattempts",
+    "ZenodorecordfileReadTimeout30s"
+  ]
+}

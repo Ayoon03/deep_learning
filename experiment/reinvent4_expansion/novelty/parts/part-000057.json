@@ -1,0 +1,39 @@
+{
+  "rows": 25000,
+  "matches": {
+    "connectivity\tCC(C)n1cc(Nc2nc(N3CCCC(N)C3)ncc2C(N)=O)cc(-c2ccccc2)c1=O": {
+      "count": 1,
+      "ids": [
+        "CHEMBL5868746"
+      ]
+    },
+    "exact\tCC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1": {
+      "count": 1,
+      "ids": [
+        "CHEMBL5876157"
+      ]
+    },
+    "connectivity\tCC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCCC(N)C4)ncc3C(N)=O)c2)C1": {
+      "count": 1,
+      "ids": [
+        "CHEMBL5876157"
+      ]
+    },
+    "exact\tCC(C)c1cc(Nc2nc(N3CCC[C@H](N)C3)ncc2C(N)=O)cn(-c2ccccc2)c1=O": {
+      "count": 1,
+      "ids": [
+        "CHEMBL5893977"
+      ]
+    },
+    "connectivity\tCC(C)c1cc(Nc2nc(N3CCCC(N)C3)ncc2C(N)=O)cn(-c2ccccc2)c1=O": {
+      "count": 1,
+      "ids": [
+        "CHEMBL5893977"
+      ]
+    }
+  },
+  "errors": [],
+  "normalization_status_counts": {
+    "cached_parent": 25000
+  }
+}
