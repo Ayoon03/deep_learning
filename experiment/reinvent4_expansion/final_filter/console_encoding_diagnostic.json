@@ -1,0 +1,23 @@
+{
+  "checked_utc": "2026-12-07T04:15:30.557112+00:00",
+  "method": "PowerShell here-string piped to C:/Python314/python.exe stdin; compare literal with UTF-8 policy read from file",
+  "stdin_literal_codepoints": [
+    63,
+    63,
+    32,
+    63,
+    63
+  ],
+  "UTF8_file_direction_codepoints": [
+    45458,
+    51020,
+    32,
+    49440,
+    54840
+  ],
+  "literal_matches_policy": false,
+  "all_high_direction_tests_false_in_preliminary_prototype": true,
+  "correct_production_count": 568,
+  "incorrect_all_low_count": 353,
+  "production_and_validation_use_UTF8_files_or_ASCII_operators": true
+}
