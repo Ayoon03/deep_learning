@@ -1,0 +1,12 @@
+﻿figure_file,source_path,used_columns,row_count
+funnel.png,experiment/final_selection/final_funnel.csv,stage_id; parent_stage; stage; n; threshold,21
+ro5_distributions.png,experiment/screen_full/audit_full.csv,MW; cLogP; HBD; HBA,2897819
+activity_model_performance.png,experiment/activity_model/predicted_vs_observed.csv,split; model; observed_pAffinity; predicted_pAffinity,68
+roc_enrichment.png,experiment/activity_model/enhancement/strict_classifier_external_scores.csv,record_key; label; jh2_mixed_classifier_MLP; jh2_wt_classifier_MLP; descriptor_only_score (inferred from model + feature matrix),4521
+roc_enrichment.png,experiment/activity_model/enhancement/screening_scores_all_cohorts.csv,record_key,5891
+roc_enrichment.png,experiment/activity_model/enhancement/screening_evaluation_features.npy,"screening_evaluation_features[:,2048:]",5891
+roc_enrichment.png,experiment/activity_model/enhancement/descriptor_only_baseline.joblib,fitted descriptor-only model,N/A
+funnel_order_comparison.png,experiment/admet_ai_full/funnel_comparison.json,level; activity_first_total_estimated_seconds; ADMET_first_total_estimated_seconds; final_organic_candidates; final_overlap; Jaccard,3
+generated_chemical_space.png,experiment/reinvent4_expansion/analysis/scaffold_summary.csv,population; distinct_scaffolds_including_acyclic_bucket,6
+generated_chemical_space.png,experiment/reinvent4_expansion/final_filter/passed_candidates_report.csv,bm_scaffold_recomputed (unique count),568
+generated_chemical_space.png,experiment/reinvent4_expansion/final_filter/original_final_5_scaffold_context.csv,bemis_murcko_scaffold (unique count),5
