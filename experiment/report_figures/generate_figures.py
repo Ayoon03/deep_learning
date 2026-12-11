@@ -81,35 +81,52 @@ def make_funnel() -> None:
     if "stage_id" not in df or "n" not in df or "threshold" not in df:
         missing.append("funnel.png: 단계 수/임계값 열 없음")
         return
-    # The sensitivity row is a side analysis rather than a step in the primary funnel.
+    # Keep the main 21-step flow through final; strict sensitivity is a separate branch.
     final_i = df.index[df.stage_id.eq("final")]
     if len(final_i):
         df = df.loc[: int(final_i[0])].copy()
-    labels = []
-    for row in df.itertuples():
-        stage = str(row.stage)
-        threshold = str(row.threshold).replace("−", "-")
-        labels.append(textwrap.fill(stage, 22) + "\n" + textwrap.fill(threshold, 36))
-    n = len(df)
-    height = max(7.5, n * 0.52 + 1.0)
-    fig, ax = plt.subplots(figsize=(WIDTH, height))
-    y = np.arange(n)
-    vals = pd.to_numeric(df.n, errors="coerce").to_numpy(dtype=float)
+    selected_ids = ["input", "ro5", "activity", "organic", "docked", "pose_quality", "review20", "pains", "final"]
+    full = df.copy()
+    full["included_in_funnel_figure"] = full.stage_id.isin(selected_ids)
+    full.to_csv(OUT / "funnel_full_stages.csv", index=False, encoding="utf-8-sig")
+    by_id = df.set_index("stage_id")
+    absent = [stage_id for stage_id in selected_ids if stage_id not in by_id.index]
+    if absent:
+        missing.append(f"funnel.png: 주요 단계 자료 없음 ({', '.join(absent)})")
+        return
+    display = [
+        ("ChEMBL 37", "전체 배포 chemreps"),
+        ("Ro5 통과", "MW >500, cLogP >5; HBD >5, HBA >10 중 위반 ≤1"),
+        ("활성 기준 통과", "jh2_mixed_classifier_score ≥0.10"),
+        ("금속·무기 제외", "금속 없음; 유기 구조 기준 통과"),
+        ("대조군 합쳐 도킹", "주 후보 + 유사도 대조군; 준비·도킹 성공"),
+        ("포즈 신뢰도 통과", "CNNscore ≥0.80인 포즈 1개 이상"),
+        ("검토 목록", "A/B 각 상위 10개"),
+        ("용해도·ADMET·PAINS", "배포 용해도 모델 예측 logS ≥-5.407; 백분위 ≤98.3/≥1.745; PAINS 0"),
+        ("최종 후보", "도킹 LE ≥0.300"),
+    ]
+    counts = [int(by_id.loc[sid, "n"]) for sid in selected_ids]
+    labels = [name + "\n" + textwrap.fill(threshold, width=48) for name, threshold in display]
+    fig, ax = plt.subplots(figsize=(WIDTH, 130 / 25.4))
+    y = np.arange(len(selected_ids))
+    vals = np.asarray(counts, dtype=float)
     ax.barh(y, vals, color="#3B6F8F", height=0.68)
     ax.set_xscale("log")
-    ax.set_xlim(max(1, vals[vals > 0].min() * 0.65), vals.max() * 2.0)
+    ax.set_xlim(1, vals.max() * 1.65)
     ax.set_yticks(y, labels)
     ax.invert_yaxis()
     ax.set_xlabel("남은 수 (로그 축)")
-    ax.set_ylabel("단계 및 임계값")
     ax.grid(axis="x", color="#B8B8B8", linewidth=0.45, alpha=0.7)
     for yi, v in zip(y, vals):
-        ax.text(v * 1.08, yi, f"{int(v):,}", va="center", ha="left", fontsize=8)
-    ax.tick_params(axis="y", pad=5, labelsize=7.6)
-    caption(fig, "전체 후보 축소 단계", "experiment/final_selection/final_funnel.csv", 0.12)
-    fig.subplots_adjust(left=0.46, right=0.88, top=0.98, bottom=0.08)
+        ax.text(v * 1.04, yi, f"{int(v):,}", va="center", ha="left", fontsize=7.7)
+    ax.tick_params(axis="y", pad=5, labelsize=7.3)
+    caption(fig, "전체 후보 축소 주 흐름", "experiment/final_selection/final_funnel.csv", 0.20)
+    fig.subplots_adjust(left=0.52, right=0.92, top=0.97, bottom=0.21)
     save(fig, "funnel.png")
-    add_sources("funnel.png", [(path, ["stage_id", "parent_stage", "stage", "n", "threshold"], len(df))])
+    add_sources("funnel.png", [
+        (path, ["stage_id", "parent_stage", "stage", "n", "threshold"], len(df)),
+        (OUT / "funnel_full_stages.csv", ["all stage fields", "included_in_funnel_figure"], len(full)),
+    ])
 
 
 def make_ro5() -> None:
@@ -244,6 +261,10 @@ def make_independent_eval() -> None:
         missing.append("roc_enrichment.png: 독립 평가 label/점수 열 누락")
         return
     y = ext.label.to_numpy(dtype=int)
+    if y.sum() == 0:
+        missing.append("roc_enrichment.png: 독립 평가 양성 행 없음")
+        return
+    ef_ceiling = len(y) / int(y.sum())
     frac = np.r_[np.linspace(0.001, 0.02, 80), np.linspace(0.021, 0.10, 40)]
     fig, axes = plt.subplots(1, 2, figsize=(WIDTH, 4.55))
     metrics = {}
@@ -264,11 +285,19 @@ def make_independent_eval() -> None:
     axes[0].legend(frameon=False, loc="lower right", fontsize=7)
     axes[0].grid(color="#B8B8B8", linewidth=0.4, alpha=0.55)
     axes[1].axvline(1, color="#666666", linestyle="--", linewidth=0.8)
+    axes[1].axhline(ef_ceiling, color="#333333", linestyle="--", linewidth=1.0)
+    axes[1].set_ylim(0, ef_ceiling * 1.35)
+    axes[1].text(0.11, ef_ceiling + ef_ceiling * 0.025,
+                 f"이론 최대 {ef_ceiling:.1f}", ha="left", va="bottom", fontsize=8, color="#222222")
+    mixed_ef1 = metrics["혼합 MLP"][1]
+    axes[1].scatter([1], [mixed_ef1], s=28, color=models[0][2], edgecolors="white",
+                    linewidths=0.5, zorder=5)
     axes[1].set_xscale("log")
     axes[1].set_xticks([0.1, 1, 10], labels=["0.1", "1", "10"])
     axes[1].set_xlabel("상위 선별 비율 (%)")
     axes[1].set_ylabel("Enrichment factor")
-    axes[1].legend(frameon=False, loc="upper right", fontsize=7)
+    axes[1].legend(frameon=True, framealpha=1.0, facecolor="white", edgecolor="white",
+                   loc="upper right", fontsize=7)
     axes[1].grid(color="#B8B8B8", linewidth=0.4, alpha=0.55)
     caption(fig, f"독립 평가 ({int(y.sum())} 양성, {len(y) - int(y.sum()):,}개 미실험 배경은 음성 가정): ROC 및 상위 선별 비율별 enrichment",
             "experiment/activity_model/enhancement/strict_classifier_external_scores.csv; "

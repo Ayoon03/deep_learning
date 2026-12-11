@@ -1,5 +1,6 @@
 ﻿figure_file,source_path,used_columns,row_count
 funnel.png,experiment/final_selection/final_funnel.csv,stage_id; parent_stage; stage; n; threshold,21
+funnel.png,experiment/report_figures/funnel_full_stages.csv,all stage fields; included_in_funnel_figure,21
 ro5_distributions.png,experiment/screen_full/audit_full.csv,MW; cLogP; HBD; HBA,2897819
 activity_model_performance.png,experiment/activity_model/predicted_vs_observed.csv,split; model; observed_pAffinity; predicted_pAffinity,68
 roc_enrichment.png,experiment/activity_model/enhancement/strict_classifier_external_scores.csv,record_key; label; jh2_mixed_classifier_MLP; jh2_wt_classifier_MLP; descriptor_only_score (inferred from model + feature matrix),4521
