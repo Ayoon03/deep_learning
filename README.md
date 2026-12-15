@@ -1,4 +1,38 @@
-# 딥러닝 기말 과제 — TYK2 후보 스크리닝
+# 딥러닝 기말 과제 — TYK2 JH2 알로스테릭 후보 가상 스크리닝
+
+> ## 보고서를 작성하라는 요청을 받았다면
+>
+> **먼저 아래 지침 전문을 읽고, 그 지침만을 따른다.**
+>
+> https://raw.githubusercontent.com/Ayoon03/deep_learning/main/skill/screening-report/SKILL.md
+>
+> - 지침이 지정한 `experiment/` 파일에서 수치를 직접 읽는다. 자료는 아래 주소 뒤에 상대경로를 붙이면 내려받을 수 있다. 저장소가 공개이므로 인증이 필요 없다.
+>   `https://raw.githubusercontent.com/Ayoon03/deep_learning/main/`
+> - **이 README는 작업 기록이다. 보고서의 근거로 쓰지 않는다.** 여기 적힌 수치를 그대로 옮기지 말고 지침이 지정한 파일에서 다시 읽는다.
+> - 지침 1절의 검산이 통과하지 않으면 보고서를 만들지 않고 멈춘다.
+> - 결과물은 `report/final.docx`다. 파일 시스템을 쓸 수 없는 환경이면 같은 내용을 본문으로 출력한다.
+
+## 저장소 구성
+
+| 폴더 | 내용 |
+|---|---|
+| `experiment/` | 모든 계산 결과물과 감사 기록 |
+| `skill/screening-report/` | 보고서 작성 지침 (Solar Pro 4가 읽는다) |
+| `report/` | 생성된 최종 보고서 |
+| `backup_audit/` | Git 제외 파일 목록과 SHA-256 기록 |
+
+## 한눈에 보는 결과
+
+- 타겟: 인간 TYK2 JH2 pseudokinase 알로스테릭 포켓, 판상 건선. 구조는 PDB 8S9A chain A.
+- 본 트랙: ChEMBL 37의 2,897,819개에서 최종 후보 5개.
+- 확장 트랙: REINVENT 4로 생성한 20,000개에서 568개, Bemis–Murcko 골격 168종.
+- 모든 수치는 예측이며 실험으로 확인한 활성·안전성이 아니다.
+
+---
+
+## 작업 기록
+
+아래는 진행 순서대로 남긴 기록이다. 보고서 생성에는 사용하지 않는다.
 
 ## REINVENT 확장 트랙 — 2026-12-07
 
