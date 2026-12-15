@@ -3,9 +3,11 @@ from rdkit.Chem import Descriptors, AllChem, DataStructs, rdMolDescriptors
 from rdkit.Chem.Scaffolds import MurckoScaffold
 from rdkit import RDLogger
 RDLogger.DisableLog('rdApp.*')
-import csv, itertools
+import csv, itertools, os
 
-SRC='/home/claude/ayoon03/deep_learning/experiment/final_selection/final_candidates_5.csv'
+# 이 스크립트가 있는 폴더를 기준으로 한다. 저장소를 어디에 두든 그대로 동작한다.
+HERE = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.join(HERE, 'final_candidates_5.csv')
 GROUPS=[('아제티딘','C1CNC1'),('피롤리딘','C1CCNC1'),('피페리딘','C1CCNCC1'),
         ('피페라진','C1CNCCN1'),('모르폴린','C1COCCN1'),('피리미딘','c1cncnc1'),
         ('피리딘','c1ccncc1'),('벤젠고리','c1ccccc1'),('트리아졸','c1nncn1'),
@@ -43,10 +45,10 @@ for r in rows:
     })
 
 cols=list(out[0])
-with open('structure_features.csv','w',newline='',encoding='utf-8') as f:
+with open(os.path.join(HERE,'structure_features.csv'),'w',newline='',encoding='utf-8') as f:
     w=csv.DictWriter(f,fieldnames=cols); w.writeheader(); w.writerows(out)
 
-with open('pairwise_tanimoto.csv','w',newline='',encoding='utf-8') as f:
+with open(os.path.join(HERE,'pairwise_tanimoto.csv'),'w',newline='',encoding='utf-8') as f:
     w=csv.writer(f); w.writerow(['candidate_a','candidate_b','morgan_r2_2048_tanimoto'])
     for a,b in itertools.combinations(mols,2):
         w.writerow([a,b,round(DataStructs.TanimotoSimilarity(fps[a],fps[b]),4)])
