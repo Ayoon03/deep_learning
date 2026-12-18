@@ -34,6 +34,10 @@ COMPOUNDS = {
 }
 
 
+def write_lf(path: Path, text: str, encoding: str = "utf-8"):
+    path.write_bytes(text.replace("\r\n", "\n").replace("\r", "\n").encode(encoding))
+
+
 def request_json(url: str, **kwargs):
     response = requests.get(url, timeout=90, **kwargs)
     response.raise_for_status()
@@ -162,11 +166,11 @@ def write_structure_files(pdb_id: str, metadata: dict) -> tuple[Path, Path, list
     protein_lines = [line for line in pdb_lines if line.startswith("ATOM  ") and line[21:22] == "A"]
     if not protein_lines:
         raise RuntimeError(f"No protein ATOM records on auth chain A in {pdb_id}")
-    raw_pdb.write_text("\n".join(protein_lines + ["TER", "END"]) + "\n", encoding="ascii")
+    write_lf(raw_pdb, "\n".join(protein_lines + ["TER", "END"]) + "\n", encoding="ascii")
     # PDB2PQR's fixed-column parser rejects Gemmi's multiword CRYST1 space
     # group formatting; crystallographic metadata is not used for docking.
     pdb_lines = [line for line in raw_pdb.read_text(encoding="ascii").splitlines() if not line.startswith("CRYST1")]
-    raw_pdb.write_text("\n".join(pdb_lines) + "\n", encoding="ascii")
+    write_lf(raw_pdb, "\n".join(pdb_lines) + "\n", encoding="ascii")
 
     ligand_meta = {
         "chain": ligand_chain,
@@ -196,21 +200,22 @@ def prepare_receptor(raw_pdb: Path, pdb_id: str) -> tuple[Path, Path, list[str]]
         str(raw_pdb), str(pqr),
     ]
     result = subprocess.run(command, text=True, capture_output=True)
-    (receptor_dir / "pdb2pqr.log").write_text(
+    write_lf(receptor_dir / "pdb2pqr.log",
         "COMMAND: " + subprocess.list2cmdline(command) + "\n\nSTDOUT:\n" + result.stdout
-        + "\nSTDERR:\n" + result.stderr,
-        encoding="utf-8",
+        + "\nSTDERR:\n" + result.stderr
     )
+    generated_log = receptor_dir / f"{pdb_id}_chainA_pH7.4.log"
+    if generated_log.exists():
+        write_lf(generated_log, generated_log.read_text(encoding="utf-8", errors="replace"))
     if result.returncode != 0 or not pdb.exists() or not pqr.exists():
         raise RuntimeError(f"PDB2PQR failed (exit {result.returncode}); see {receptor_dir / 'pdb2pqr.log'}")
     return pqr, pdb, command
 
 
 def write_box(path: Path, center: list[float]):
-    path.write_text(
+    write_lf(path,
         f"center_x = {center[0]:.4f}\ncenter_y = {center[1]:.4f}\ncenter_z = {center[2]:.4f}\n"
         "size_x = 22.0\nsize_y = 22.0\nsize_z = 22.0\n",
-        encoding="utf-8",
     )
 
 
@@ -245,11 +250,16 @@ def dock_one(compound: str, target: str, receptor: Path, ligand: Path, box: Path
         "--log", mounted(log_path),
     ]
     result = subprocess.run(command, text=True, capture_output=True)
-    (output_dir / f"{compound}.docker.txt").write_text(
-        "COMMAND: " + subprocess.list2cmdline(command) + "\n\nSTDOUT:\n" + result.stdout
-        + "\nSTDERR:\n" + result.stderr,
-        encoding="utf-8",
+    execution_record = (
+        "COMMAND: " + subprocess.list2cmdline(command) + "\n"
+        + f"EXIT_CODE: {result.returncode}\nGNINA_LOG: {log_path.relative_to(EXT).as_posix()}\n"
     )
+    if result.returncode != 0:
+        execution_record += "STDOUT:\n" + result.stdout.replace("\r\n", "\n")
+        execution_record += "\nSTDERR:\n" + result.stderr.replace("\r\n", "\n")
+    write_lf(output_dir / f"{compound}.docker.txt", execution_record)
+    if log_path.exists():
+        write_lf(log_path, log_path.read_text(encoding="utf-8", errors="replace"))
     if result.returncode != 0 or not out_sdf.exists():
         raise RuntimeError(f"GNINA failed for {target}/{compound} (exit {result.returncode})")
     supplier = Chem.SDMolSupplier(str(out_sdf), removeHs=False)
@@ -278,9 +288,7 @@ def dock_one(compound: str, target: str, receptor: Path, ligand: Path, box: Path
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     pdb_id, search_metadata = rcsb_search_and_select()
-    (OUT / "rcsb_jak2_jh2_search.json").write_text(
-        json.dumps(search_metadata, indent=2, ensure_ascii=False), encoding="utf-8"
-    )
+    write_lf(OUT / "rcsb_jak2_jh2_search.json", json.dumps(search_metadata, indent=2, ensure_ascii=False))
     cif_path, raw_pdb, jak2_center, structure_details = write_structure_files(pdb_id, search_metadata)
     receptor_pqr, receptor_pdb, prep_command = prepare_receptor(raw_pdb, pdb_id)
     jak2_box = OUT / "box_jak2_jh2.txt"
@@ -321,8 +329,8 @@ def main():
             "delta_CNNaffinity_pK_JAK2_minus_TYK2": jak["CNNaffinity_pK"] - tyk["CNNaffinity_pK"],
         })
     csv_path = OUT / "jak2_crossdock_scores.csv"
-    with csv_path.open("w", newline="", encoding="utf-8-sig") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(compared[0]))
+    with csv_path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=list(compared[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(compared)
 
@@ -361,9 +369,7 @@ def main():
             "The 8S9A and JAK2 pockets are centered on their own co-crystallized ligands; scores are not a calibrated cross-target free-energy scale.",
         ],
     }
-    (OUT / "jak2_crossdock_run.json").write_text(
-        json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8"
-    )
+    write_lf(OUT / "jak2_crossdock_run.json", json.dumps(manifest, indent=2, ensure_ascii=False))
     print(json.dumps({"selected": manifest["selected_structure"], "runs": len(run_records), "scores": compared}, indent=2))
 
 
