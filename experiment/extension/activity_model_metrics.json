@@ -1,0 +1,72 @@
+{
+  "RandomForest_classifier": {
+    "test_n": 68,
+    "positives": 65,
+    "activity_definition": "pAffinity >= 6.0 (1 uM)",
+    "ROC_AUC": 0.9025641025641027,
+    "EF10": {
+      "k": 7,
+      "hits": 7,
+      "prevalence": 0.9558823529411765,
+      "enrichment_factor": 1.0461538461538462
+    }
+  },
+  "Existing_gradient_boosting_regressor": {
+    "test_n": 68,
+    "positives": 65,
+    "activity_definition": "pAffinity >= 6.0 (1 uM)",
+    "ROC_AUC": 0.9025641025641027,
+    "EF10": {
+      "k": 7,
+      "hits": 7,
+      "prevalence": 0.9558823529411765,
+      "enrichment_factor": 1.0461538461538462
+    }
+  },
+  "Existing_CUDA_MLP_regressor": {
+    "test_n": 68,
+    "positives": 65,
+    "activity_definition": "pAffinity >= 6.0 (1 uM)",
+    "ROC_AUC": 0.9333333333333333,
+    "EF10": {
+      "k": 7,
+      "hits": 7,
+      "prevalence": 0.9558823529411765,
+      "enrichment_factor": 1.0461538461538462
+    }
+  },
+  "design": {
+    "split_file": "experiment/activity_model/jh2_scaffold_split.csv",
+    "split_counts": {
+      "train": 312,
+      "test": 68,
+      "validation": 67
+    },
+    "train_n": 312,
+    "test_n": 68,
+    "scaffold_overlap": 0,
+    "features": "existing 2064 features (2048-bit chiral Morgan radius=2 + 16 descriptors)",
+    "seed": 20261130,
+    "RF_parameters": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "class_weight": "balanced_subsample",
+      "criterion": "gini",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 2,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 500,
+      "n_jobs": -1,
+      "oob_score": false,
+      "random_state": 20261130,
+      "verbose": 0,
+      "warm_start": false
+    }
+  }
+}
