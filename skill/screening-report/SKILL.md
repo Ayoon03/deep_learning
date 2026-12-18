@@ -45,7 +45,7 @@ https://raw.githubusercontent.com/Ayoon03/deep_learning/main/
 | 파일 | 읽을 값 | 기대값 |
 |---|---|---|
 | `experiment/screen_full/counts_full.csv` | 입력 행 수 | 2,897,819 |
-| `experiment/final_selection/final_funnel.csv` | 단계 수, 마지막 단계 n | 21단계, 5 |
+| `experiment/final_selection/final_funnel.csv` | 행 수와 후보 수 | 22행, 21번째 행 n=5(최종 후보 확정), 22번째 행은 민감도 분석이라 깔때기에서 제외 |
 | `experiment/final_selection/final_candidates_5.csv` | 행 수, `candidate_label` | 5행, A01 A07 A09 A10 B10 |
 | `experiment/redocking/all_pose_metrics.tsv` | `8S9A_A_receptor.pdb`의 rank 1 `RMSD_A` | 0.771 |
 | `experiment/admet_ai_full/funnel_comparison.json` | `final_overlap`, `Jaccard` | 두 순서의 최종 집합 동일 |
@@ -130,7 +130,7 @@ https://raw.githubusercontent.com/Ayoon03/deep_learning/main/
      - 이어서 이 분자가 배포 용해도 기준 logS ≥ −4에서는 탈락하고(−4.324) 교체한 P25 기준에서는 통과한다는 점을 연결해 적는다. 용해도와 LE 두 군데에서 같은 성격의 발견이 나왔다는 점을 한 문장으로 묶는다.
    - **그림 1은 분류 모델이 아니라 회귀 모델의 결과다**(예측 pAffinity 대 관측 pAffinity, MAE·R²·Spearman). 이 회귀 모델이 무엇이고 후보 선정에 쓰였는지 아니면 참고용인지 한 줄로 밝힌다. 밝히지 않으면 주 점수 모델의 성능으로 오독된다.
 4. **후보를 좁힌 과정** (3)
-   - **맨 앞에 환경 검증을 한 문단으로 적는다.** 본격적인 스크리닝에 앞서 배포된 `screen.py`를 수정 없이 실행해 기준선을 재현했다. 실행 전후 SHA-256이 일치했고, 결과는 배포 파일 전체 2,897,819행에서 고정 해시 표본 512개, Ro5 위반 1개 이하 453개, 골격별 대표 542개였다(근거: `experiment/counts.csv`, `experiment/audit.csv`, `screen_original_hashes.json`). 같은 입력에서 같은 수가 나오는 것을 확인한 뒤 전체 스크리닝으로 넘어갔다는 점을 적는다.
+   - **맨 앞에 환경 검증을 한 문단으로 적는다.** 본격적인 스크리닝에 앞서 배포된 `screen.py`를 수정 없이 실행해 기준선을 재현했다. 실행 전후 SHA-256이 일치했고, 결과는 배포 파일 전체 2,897,819행에서 고정 해시 표본 512개, Ro5 위반 1개 이하 453개, 골격별 대표 442개였다(근거: `experiment/counts.csv`, `experiment/audit.csv`, `screen_original_hashes.json`). 같은 입력에서 같은 수가 나오는 것을 확인한 뒤 전체 스크리닝으로 넘어갔다는 점을 적는다.
    - 그림 4(깔때기)를 삽입하고, 21단계 전체는 `experiment/report_figures/funnel_full_stages.csv`를 표로 옮긴다. 각 단계마다 임계값과 제외 수를 적는다.
    - 깔때기 표는 위 4절의 세 열 규칙(`단계 이름`, `남은 수`, `문턱값·기준`)을 따른다. 내부 식별자 열을 만들지 않는다.
    - 출발 수를 처음 쓸 때, 과제 공지의 2,921,148개와 본 작업의 2,897,819개가 다른 이유를 한 줄로 밝힌다. 사용한 판은 ChEMBL 37이고 내려받은 날짜는 `experiment/screen_full/`의 기록에 있다. 차이는 구조가 없는 항목을 제외한 결과다.
