@@ -1,0 +1,8 @@
+id,vina_affinity_kcal_mol,gnina_CNNscore,gnina_affinity,poses_returned,ZSB_heavy_atom_RMSD_no_alignment_A
+A01,-10.51,0.8113964796,-11.54699,9,
+A07,-10.61,0.9265688658,-11.07611,9,
+A09,-10.21,0.877276957,-10.98238,9,
+A10,-11.04,0.9457778335,-10.95314,9,
+B10,-10.81,0.8802233338,-11.55223,9,
+CHEMBL4435170_deucravacitinib,-9.99,,,9,
+ZSB_cocrystal,-9.718,0.8408734202,-8.64687,9,0.33369993565900335

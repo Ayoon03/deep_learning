@@ -1,0 +1,795 @@
+{
+  "target": "TYK2 JH2, 8S9A chain A",
+  "receptor": {
+    "path": "experiment/extension/8S9A_A.pdbqt",
+    "source": "experiment/receptor/8S9A_A_receptor.pdb",
+    "deleted_residue": "A:791",
+    "reason": "Meeko residue template mismatch caused by zero-occupancy terminal side-chain atoms; residue is outside the 22 A search box."
+  },
+  "box": {
+    "center_A": [
+      9.3595,
+      -36.2905,
+      26.556
+    ],
+    "size_A": [
+      22.0,
+      22.0,
+      22.0
+    ]
+  },
+  "settings": {
+    "scoring": "vina",
+    "seed": 20261130,
+    "exhaustiveness": 16,
+    "num_modes": 9,
+    "cpu": 8
+  },
+  "versions": {
+    "AutoDock_Vina": "1.2.7",
+    "Meeko": "0.9.0",
+    "RDKit": "2026.03.6",
+    "Python": "3.14.7"
+  },
+  "ZSB_redocking_RMSD_A": 0.33369993565900335,
+  "rank_correlations": {
+    "n_common": 6,
+    "compounds": [
+      "A01",
+      "A07",
+      "A09",
+      "A10",
+      "B10",
+      "ZSB_cocrystal"
+    ],
+    "spearman_vina_affinity_vs_gnina_CNNscore": 0.7714285714285715,
+    "spearman_vina_affinity_vs_gnina_affinity": 0.3714285714285715,
+    "limitation": "Only existing GNINA scores are available for the five final candidates and archived ZSB redocking; CHEMBL4435170 has no matching GNINA score. The historical final-candidate GNINA results were not newly run with this batch."
+  },
+  "compounds": [
+    {
+      "id": "A01",
+      "smiles": "CC(C)(O)C1CN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)C1",
+      "gnina_CNNscore": 0.8113964796,
+      "gnina_affinity": -11.54699,
+      "sdf_input": "vina/inputs/A01.sdf",
+      "pdbqt_input": "vina/inputs/A01.pdbqt",
+      "input_sha256": "9af1abe3228ebcd46cdf49040adab44a9f5cc817c78b6c7b1d395a557eb28815",
+      "prepared_pdbqt_sha256": "b6be02e4a2b486c5247cba90aa0803878f39a6e252918ef39cf97d2a2395a838",
+      "vina_affinity_kcal_mol": -10.51,
+      "poses_returned": 9,
+      "pose_table": [
+        {
+          "mode": 1,
+          "affinity_kcal_mol": -10.51,
+          "rmsd_lb": 0.0,
+          "rmsd_ub": 0.0
+        },
+        {
+          "mode": 2,
+          "affinity_kcal_mol": -10.49,
+          "rmsd_lb": 2.336,
+          "rmsd_ub": 10.03
+        },
+        {
+          "mode": 3,
+          "affinity_kcal_mol": -10.07,
+          "rmsd_lb": 3.223,
+          "rmsd_ub": 9.913
+        },
+        {
+          "mode": 4,
+          "affinity_kcal_mol": -9.741,
+          "rmsd_lb": 2.122,
+          "rmsd_ub": 3.902
+        },
+        {
+          "mode": 5,
+          "affinity_kcal_mol": -9.626,
+          "rmsd_lb": 3.078,
+          "rmsd_ub": 6.341
+        },
+        {
+          "mode": 6,
+          "affinity_kcal_mol": -9.582,
+          "rmsd_lb": 2.867,
+          "rmsd_ub": 4.966
+        },
+        {
+          "mode": 7,
+          "affinity_kcal_mol": -9.484,
+          "rmsd_lb": 1.532,
+          "rmsd_ub": 2.072
+        },
+        {
+          "mode": 8,
+          "affinity_kcal_mol": -9.296,
+          "rmsd_lb": 3.418,
+          "rmsd_ub": 9.09
+        },
+        {
+          "mode": 9,
+          "affinity_kcal_mol": -9.132,
+          "rmsd_lb": 3.204,
+          "rmsd_ub": 6.16
+        }
+      ],
+      "pose_file": "vina/poses/A01.pdbqt",
+      "pose_sha256": "c443e327f4fad685f51fc4ccc4f299df8664ac4adb77ee489f668f96523b775b"
+    },
+    {
+      "id": "A07",
+      "smiles": "NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(-c2ccccc2)c(=O)n(-c2ccccc2)c1",
+      "gnina_CNNscore": 0.9265688658,
+      "gnina_affinity": -11.07611,
+      "sdf_input": "vina/inputs/A07.sdf",
+      "pdbqt_input": "vina/inputs/A07.pdbqt",
+      "input_sha256": "36f7f04ac80bac877ee11eb80b856cbabd0687df16f32fdd4170537ce8e517e3",
+      "prepared_pdbqt_sha256": "a9aa73464d652b6b684da4f720381e0bd9bc8ae679a4fda352e7bb5b05b59933",
+      "vina_affinity_kcal_mol": -10.61,
+      "poses_returned": 9,
+      "pose_table": [
+        {
+          "mode": 1,
+          "affinity_kcal_mol": -10.61,
+          "rmsd_lb": 0.0,
+          "rmsd_ub": 0.0
+        },
+        {
+          "mode": 2,
+          "affinity_kcal_mol": -10.41,
+          "rmsd_lb": 0.503,
+          "rmsd_ub": 4.602
+        },
+        {
+          "mode": 3,
+          "affinity_kcal_mol": -10.41,
+          "rmsd_lb": 2.353,
+          "rmsd_ub": 5.851
+        },
+        {
+          "mode": 4,
+          "affinity_kcal_mol": -10.26,
+          "rmsd_lb": 3.47,
+          "rmsd_ub": 8.281
+        },
+        {
+          "mode": 5,
+          "affinity_kcal_mol": -10.05,
+          "rmsd_lb": 3.74,
+          "rmsd_ub": 8.88
+        },
+        {
+          "mode": 6,
+          "affinity_kcal_mol": -10.04,
+          "rmsd_lb": 1.144,
+          "rmsd_ub": 1.798
+        },
+        {
+          "mode": 7,
+          "affinity_kcal_mol": -9.95,
+          "rmsd_lb": 2.336,
+          "rmsd_ub": 7.518
+        },
+        {
+          "mode": 8,
+          "affinity_kcal_mol": -9.608,
+          "rmsd_lb": 2.412,
+          "rmsd_ub": 6.692
+        },
+        {
+          "mode": 9,
+          "affinity_kcal_mol": -9.288,
+          "rmsd_lb": 2.442,
+          "rmsd_ub": 8.289
+        }
+      ],
+      "pose_file": "vina/poses/A07.pdbqt",
+      "pose_sha256": "3f0d9de008c113b5c6c08939adfe77613fc93b33d0dcfea8e23fcd6bdce344a7"
+    },
+    {
+      "id": "A09",
+      "smiles": "CN1CCN(C(=O)c2cccc(Nc3nc(N4CCC[C@H](N)C4)ncc3C(N)=O)c2)CC1=O",
+      "gnina_CNNscore": 0.877276957,
+      "gnina_affinity": -10.98238,
+      "sdf_input": "vina/inputs/A09.sdf",
+      "pdbqt_input": "vina/inputs/A09.pdbqt",
+      "input_sha256": "b1c9785d3a0c0c3daf7ba47400b37ce03bf83e70c5e7e6fa2bc0464bd93ee97d",
+      "prepared_pdbqt_sha256": "8a1a164b85ab3131a7cfb840707a6e6cb5f51ebeeaa35aa212e837ed8d1e0d8c",
+      "vina_affinity_kcal_mol": -10.21,
+      "poses_returned": 9,
+      "pose_table": [
+        {
+          "mode": 1,
+          "affinity_kcal_mol": -10.21,
+          "rmsd_lb": 0.0,
+          "rmsd_ub": 0.0
+        },
+        {
+          "mode": 2,
+          "affinity_kcal_mol": -10.08,
+          "rmsd_lb": 2.66,
+          "rmsd_ub": 9.774
+        },
+        {
+          "mode": 3,
+          "affinity_kcal_mol": -9.851,
+          "rmsd_lb": 2.421,
+          "rmsd_ub": 10.0
+        },
+        {
+          "mode": 4,
+          "affinity_kcal_mol": -9.846,
+          "rmsd_lb": 2.301,
+          "rmsd_ub": 3.544
+        },
+        {
+          "mode": 5,
+          "affinity_kcal_mol": -9.806,
+          "rmsd_lb": 1.679,
+          "rmsd_ub": 2.374
+        },
+        {
+          "mode": 6,
+          "affinity_kcal_mol": -9.338,
+          "rmsd_lb": 2.637,
+          "rmsd_ub": 9.726
+        },
+        {
+          "mode": 7,
+          "affinity_kcal_mol": -9.197,
+          "rmsd_lb": 2.673,
+          "rmsd_ub": 9.975
+        },
+        {
+          "mode": 8,
+          "affinity_kcal_mol": -9.146,
+          "rmsd_lb": 2.718,
+          "rmsd_ub": 9.426
+        },
+        {
+          "mode": 9,
+          "affinity_kcal_mol": -9.113,
+          "rmsd_lb": 2.833,
+          "rmsd_ub": 5.219
+        }
+      ],
+      "pose_file": "vina/poses/A09.pdbqt",
+      "pose_sha256": "919b31df97940eb0d22d11dae735bdb1c3d2e5f68ff792c870b56c7b84a99259"
+    },
+    {
+      "id": "A10",
+      "smiles": "NC(=O)c1cnc(N2CCC[C@H](N)C2)nc1Nc1cc(C(=O)N2CCOCC2)cc(C(F)(F)F)c1",
+      "gnina_CNNscore": 0.9457778335,
+      "gnina_affinity": -10.95314,
+      "sdf_input": "vina/inputs/A10.sdf",
+      "pdbqt_input": "vina/inputs/A10.pdbqt",
+      "input_sha256": "21246002723af9d074ee35755b29cd9d263b3dfdadce69c0c6df5701a90d6f7d",
+      "prepared_pdbqt_sha256": "a09d18656ff91da562658b8ada5ade298b784b4ea596694ccb2bad44e5e8c5a8",
+      "vina_affinity_kcal_mol": -11.04,
+      "poses_returned": 9,
+      "pose_table": [
+        {
+          "mode": 1,
+          "affinity_kcal_mol": -11.04,
+          "rmsd_lb": 0.0,
+          "rmsd_ub": 0.0
+        },
+        {
+          "mode": 2,
+          "affinity_kcal_mol": -10.91,
+          "rmsd_lb": 2.94,
+          "rmsd_ub": 9.112
+        },
+        {
+          "mode": 3,
+          "affinity_kcal_mol": -10.15,
+          "rmsd_lb": 4.797,
+          "rmsd_ub": 8.159
+        },
+        {
+          "mode": 4,
+          "affinity_kcal_mol": -9.859,
+          "rmsd_lb": 4.03,
+          "rmsd_ub": 9.952
+        },
+        {
+          "mode": 5,
+          "affinity_kcal_mol": -9.761,
+          "rmsd_lb": 4.493,
+          "rmsd_ub": 10.14
+        },
+        {
+          "mode": 6,
+          "affinity_kcal_mol": -9.75,
+          "rmsd_lb": 5.109,
+          "rmsd_ub": 10.1
+        },
+        {
+          "mode": 7,
+          "affinity_kcal_mol": -9.605,
+          "rmsd_lb": 3.643,
+          "rmsd_ub": 6.899
+        },
+        {
+          "mode": 8,
+          "affinity_kcal_mol": -9.472,
+          "rmsd_lb": 5.597,
+          "rmsd_ub": 9.492
+        },
+        {
+          "mode": 9,
+          "affinity_kcal_mol": -9.461,
+          "rmsd_lb": 4.387,
+          "rmsd_ub": 9.249
+        }
+      ],
+      "pose_file": "vina/poses/A10.pdbqt",
+      "pose_sha256": "1fca52fcf455191ae52c2df45ef6e26c1280af64137b988a97c209552dbfd35b"
+    },
+    {
+      "id": "B10",
+      "smiles": "Cc1nnc2ccc(-c3cccc(NC(=O)C4CCN(S(C)(=O)=O)CC4)c3)nn12",
+      "gnina_CNNscore": 0.8802233338,
+      "gnina_affinity": -11.55223,
+      "sdf_input": "vina/inputs/B10.sdf",
+      "pdbqt_input": "vina/inputs/B10.pdbqt",
+      "input_sha256": "28b58d201c43cbcc204be75a8b76cf2315940ad123af8dd61907c16a6aea2281",
+      "prepared_pdbqt_sha256": "aab4fc90dfd46f38648c31c161bb2f07620c0571b1c770289d9b1f9cc288b3cd",
+      "vina_affinity_kcal_mol": -10.81,
+      "poses_returned": 9,
+      "pose_table": [
+        {
+          "mode": 1,
+          "affinity_kcal_mol": -10.81,
+          "rmsd_lb": 0.0,
+          "rmsd_ub": 0.0
+        },
+        {
+          "mode": 2,
+          "affinity_kcal_mol": -10.61,
+          "rmsd_lb": 1.468,
+          "rmsd_ub": 2.368
+        },
+        {
+          "mode": 3,
+          "affinity_kcal_mol": -10.11,
+          "rmsd_lb": 1.655,
+          "rmsd_ub": 2.032
+        },
+        {
+          "mode": 4,
+          "affinity_kcal_mol": -9.595,
+          "rmsd_lb": 4.857,
+          "rmsd_ub": 6.939
+        },
+        {
+          "mode": 5,
+          "affinity_kcal_mol": -9.585,
+          "rmsd_lb": 2.34,
+          "rmsd_ub": 3.525
+        },
+        {
+          "mode": 6,
+          "affinity_kcal_mol": -9.583,
+          "rmsd_lb": 4.871,
+          "rmsd_ub": 9.943
+        },
+        {
+          "mode": 7,
+          "affinity_kcal_mol": -9.385,
+          "rmsd_lb": 5.283,
+          "rmsd_ub": 9.644
+        },
+        {
+          "mode": 8,
+          "affinity_kcal_mol": -9.344,
+          "rmsd_lb": 5.338,
+          "rmsd_ub": 9.886
+        },
+        {
+          "mode": 9,
+          "affinity_kcal_mol": -9.28,
+          "rmsd_lb": 4.098,
+          "rmsd_ub": 10.06
+        }
+      ],
+      "pose_file": "vina/poses/B10.pdbqt",
+      "pose_sha256": "8708674f28366f174f86da2679fd20e11cd468605f5919f7552970425e2ac8f2"
+    },
+    {
+      "id": "CHEMBL4435170_deucravacitinib",
+      "smiles": "[2H]C([2H])([2H])NC(=O)c1nnc(NC(=O)C2CC2)cc1Nc1cccc(-c2ncn(C)n2)c1OC",
+      "sdf_input": "vina/inputs/CHEMBL4435170_deucravacitinib.sdf",
+      "pdbqt_input": "vina/inputs/CHEMBL4435170_deucravacitinib.pdbqt",
+      "input_sha256": "6e013a2c369d7bd9f2554377ff53323df0bac84a0d00bdc1d422d435baa2e9ad",
+      "prepared_pdbqt_sha256": "cba5b08ec8cce0f8abc07bd101f5b1d9c771553ca01deb61e393468e0928692d",
+      "vina_affinity_kcal_mol": -9.99,
+      "poses_returned": 9,
+      "pose_table": [
+        {
+          "mode": 1,
+          "affinity_kcal_mol": -9.99,
+          "rmsd_lb": 0.0,
+          "rmsd_ub": 0.0
+        },
+        {
+          "mode": 2,
+          "affinity_kcal_mol": -8.365,
+          "rmsd_lb": 3.368,
+          "rmsd_ub": 9.45
+        },
+        {
+          "mode": 3,
+          "affinity_kcal_mol": -8.14,
+          "rmsd_lb": 5.075,
+          "rmsd_ub": 9.422
+        },
+        {
+          "mode": 4,
+          "affinity_kcal_mol": -8.09,
+          "rmsd_lb": 3.989,
+          "rmsd_ub": 8.957
+        },
+        {
+          "mode": 5,
+          "affinity_kcal_mol": -8.09,
+          "rmsd_lb": 3.587,
+          "rmsd_ub": 6.667
+        },
+        {
+          "mode": 6,
+          "affinity_kcal_mol": -8.0,
+          "rmsd_lb": 4.61,
+          "rmsd_ub": 7.956
+        },
+        {
+          "mode": 7,
+          "affinity_kcal_mol": -7.969,
+          "rmsd_lb": 5.251,
+          "rmsd_ub": 10.59
+        },
+        {
+          "mode": 8,
+          "affinity_kcal_mol": -7.511,
+          "rmsd_lb": 5.979,
+          "rmsd_ub": 11.71
+        },
+        {
+          "mode": 9,
+          "affinity_kcal_mol": -7.421,
+          "rmsd_lb": 5.786,
+          "rmsd_ub": 7.849
+        }
+      ],
+      "pose_file": "vina/poses/CHEMBL4435170_deucravacitinib.pdbqt",
+      "pose_sha256": "45e0b9f2b68f392f1915590187b9e26b855b2b90cea0b23d487e8f97bb7a4ecb"
+    },
+    {
+      "id": "ZSB_cocrystal",
+      "smiles": "CNc1cc(Nc2cccn(-c3ccccn3)c2=O)nc2c(C(=O)N[C@@H]3CC[C@H]3OC)cnn12",
+      "reference_ZSB": true,
+      "gnina_CNNscore": 0.8408734202,
+      "gnina_affinity": -8.64687,
+      "sdf_input": "vina/inputs/ZSB_cocrystal.sdf",
+      "pdbqt_input": "vina/inputs/ZSB_cocrystal.pdbqt",
+      "input_sha256": "4f3e5e1ad7d7c71e599d73487e4b5514ed6dbcd1027466da5c871f3b76971e1c",
+      "prepared_pdbqt_sha256": "fda5d934f0d6fd3c223bf36d6682e7709f06a4201c7123fd1ea9ca177ad0ed43",
+      "vina_affinity_kcal_mol": -9.718,
+      "poses_returned": 9,
+      "pose_table": [
+        {
+          "mode": 1,
+          "affinity_kcal_mol": -9.718,
+          "rmsd_lb": 0.0,
+          "rmsd_ub": 0.0
+        },
+        {
+          "mode": 2,
+          "affinity_kcal_mol": -8.992,
+          "rmsd_lb": 2.916,
+          "rmsd_ub": 6.141
+        },
+        {
+          "mode": 3,
+          "affinity_kcal_mol": -8.942,
+          "rmsd_lb": 3.082,
+          "rmsd_ub": 7.183
+        },
+        {
+          "mode": 4,
+          "affinity_kcal_mol": -8.908,
+          "rmsd_lb": 2.24,
+          "rmsd_ub": 2.511
+        },
+        {
+          "mode": 5,
+          "affinity_kcal_mol": -8.871,
+          "rmsd_lb": 2.142,
+          "rmsd_ub": 5.575
+        },
+        {
+          "mode": 6,
+          "affinity_kcal_mol": -8.732,
+          "rmsd_lb": 3.014,
+          "rmsd_ub": 7.318
+        },
+        {
+          "mode": 7,
+          "affinity_kcal_mol": -8.648,
+          "rmsd_lb": 2.332,
+          "rmsd_ub": 7.915
+        },
+        {
+          "mode": 8,
+          "affinity_kcal_mol": -8.624,
+          "rmsd_lb": 1.571,
+          "rmsd_ub": 2.348
+        },
+        {
+          "mode": 9,
+          "affinity_kcal_mol": -8.423,
+          "rmsd_lb": 2.376,
+          "rmsd_ub": 6.692
+        }
+      ],
+      "pose_file": "vina/poses/ZSB_cocrystal.pdbqt",
+      "pose_sha256": "20aa4305c5297ab7578ccc37abce8a24f7815807ecbb64aada9f4f7cde9c2623",
+      "ZSB_heavy_atom_RMSD_no_alignment_A": 0.33369993565900335
+    }
+  ],
+  "commands": [
+    {
+      "compound": "A01",
+      "command": [
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\tools\\vina_1.2.7_win.exe",
+        "--receptor",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\8S9A_A.pdbqt",
+        "--ligand",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\inputs\\A01.pdbqt",
+        "--center_x",
+        "9.3595",
+        "--center_y",
+        "-36.2905",
+        "--center_z",
+        "26.556",
+        "--size_x",
+        "22.0",
+        "--size_y",
+        "22.0",
+        "--size_z",
+        "22.0",
+        "--scoring",
+        "vina",
+        "--exhaustiveness",
+        "16",
+        "--num_modes",
+        "9",
+        "--seed",
+        "20261130",
+        "--cpu",
+        "8",
+        "--out",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\poses\\A01.pdbqt"
+      ],
+      "returncode": 0,
+      "stdout_tail": "AutoDock Vina v1.2.7\n#################################################################\n# If you used AutoDock Vina in your work, please cite:          #\n#                                                               #\n# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #\n# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #\n# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #\n# DOI 10.1021/acs.jcim.1c00203                                  #\n#                                                               #\n# O. Trott, A. J. Olson,                                        #\n# AutoDock Vina: improving the speed and accuracy of docking    #\n# with a new scoring function, efficient optimization and       #\n# multithreading, J. Comp. Chem. (2010)                         #\n# DOI 10.1002/jcc.21334                                         #\n#                                                               #\n# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #\n# more information.                                             #\n#################################################################\n\nScoring function : vina\nRigid receptor: C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\8S9A_A.pdbqt\nLigand: C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\inputs\\A01.pdbqt\nGrid center: X 9.3595 Y -36.2905 Z 26.556\nGrid size  : X 22 Y 22 Z 22\nGrid space : 0.375\nExhaustiveness: 16\nCPU: 8\nVerbosity: 1\n\nComputing Vina grid ... done.\nPerforming docking (random seed: 20261130) ... \n0%   10   20   30   40   50   60   70   80   90   100%\n|----|----|----|----|----|----|----|----|----|----|\n***************************************************\n\nmode |   affinity | dist from best mode\n     | (kcal/mol) | rmsd l.b.| rmsd u.b.\n-----+------------+----------+----------\n   1       -10.51          0          0\n   2       -10.49      2.336      10.03\n   3       -10.07      3.223      9.913\n   4       -9.741      2.122      3.902\n   5       -9.626      3.078      6.341\n   6       -9.582      2.867      4.966\n   7       -9.484      1.532      2.072\n   8       -9.296      3.418       9.09\n   9       -9.132      3.204       6.16\n\n"
+    },
+    {
+      "compound": "A07",
+      "command": [
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\tools\\vina_1.2.7_win.exe",
+        "--receptor",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\8S9A_A.pdbqt",
+        "--ligand",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\inputs\\A07.pdbqt",
+        "--center_x",
+        "9.3595",
+        "--center_y",
+        "-36.2905",
+        "--center_z",
+        "26.556",
+        "--size_x",
+        "22.0",
+        "--size_y",
+        "22.0",
+        "--size_z",
+        "22.0",
+        "--scoring",
+        "vina",
+        "--exhaustiveness",
+        "16",
+        "--num_modes",
+        "9",
+        "--seed",
+        "20261130",
+        "--cpu",
+        "8",
+        "--out",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\poses\\A07.pdbqt"
+      ],
+      "returncode": 0,
+      "stdout_tail": "AutoDock Vina v1.2.7\n#################################################################\n# If you used AutoDock Vina in your work, please cite:          #\n#                                                               #\n# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #\n# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #\n# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #\n# DOI 10.1021/acs.jcim.1c00203                                  #\n#                                                               #\n# O. Trott, A. J. Olson,                                        #\n# AutoDock Vina: improving the speed and accuracy of docking    #\n# with a new scoring function, efficient optimization and       #\n# multithreading, J. Comp. Chem. (2010)                         #\n# DOI 10.1002/jcc.21334                                         #\n#                                                               #\n# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #\n# more information.                                             #\n#################################################################\n\nScoring function : vina\nRigid receptor: C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\8S9A_A.pdbqt\nLigand: C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\inputs\\A07.pdbqt\nGrid center: X 9.3595 Y -36.2905 Z 26.556\nGrid size  : X 22 Y 22 Z 22\nGrid space : 0.375\nExhaustiveness: 16\nCPU: 8\nVerbosity: 1\n\nComputing Vina grid ... done.\nPerforming docking (random seed: 20261130) ... \n0%   10   20   30   40   50   60   70   80   90   100%\n|----|----|----|----|----|----|----|----|----|----|\n***************************************************\n\nmode |   affinity | dist from best mode\n     | (kcal/mol) | rmsd l.b.| rmsd u.b.\n-----+------------+----------+----------\n   1       -10.61          0          0\n   2       -10.41      0.503      4.602\n   3       -10.41      2.353      5.851\n   4       -10.26       3.47      8.281\n   5       -10.05       3.74       8.88\n   6       -10.04      1.144      1.798\n   7        -9.95      2.336      7.518\n   8       -9.608      2.412      6.692\n   9       -9.288      2.442      8.289\n\n"
+    },
+    {
+      "compound": "A09",
+      "command": [
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\tools\\vina_1.2.7_win.exe",
+        "--receptor",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\8S9A_A.pdbqt",
+        "--ligand",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\inputs\\A09.pdbqt",
+        "--center_x",
+        "9.3595",
+        "--center_y",
+        "-36.2905",
+        "--center_z",
+        "26.556",
+        "--size_x",
+        "22.0",
+        "--size_y",
+        "22.0",
+        "--size_z",
+        "22.0",
+        "--scoring",
+        "vina",
+        "--exhaustiveness",
+        "16",
+        "--num_modes",
+        "9",
+        "--seed",
+        "20261130",
+        "--cpu",
+        "8",
+        "--out",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\poses\\A09.pdbqt"
+      ],
+      "returncode": 0,
+      "stdout_tail": "AutoDock Vina v1.2.7\n#################################################################\n# If you used AutoDock Vina in your work, please cite:          #\n#                                                               #\n# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #\n# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #\n# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #\n# DOI 10.1021/acs.jcim.1c00203                                  #\n#                                                               #\n# O. Trott, A. J. Olson,                                        #\n# AutoDock Vina: improving the speed and accuracy of docking    #\n# with a new scoring function, efficient optimization and       #\n# multithreading, J. Comp. Chem. (2010)                         #\n# DOI 10.1002/jcc.21334                                         #\n#                                                               #\n# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #\n# more information.                                             #\n#################################################################\n\nScoring function : vina\nRigid receptor: C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\8S9A_A.pdbqt\nLigand: C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\inputs\\A09.pdbqt\nGrid center: X 9.3595 Y -36.2905 Z 26.556\nGrid size  : X 22 Y 22 Z 22\nGrid space : 0.375\nExhaustiveness: 16\nCPU: 8\nVerbosity: 1\n\nComputing Vina grid ... done.\nPerforming docking (random seed: 20261130) ... \n0%   10   20   30   40   50   60   70   80   90   100%\n|----|----|----|----|----|----|----|----|----|----|\n***************************************************\n\nmode |   affinity | dist from best mode\n     | (kcal/mol) | rmsd l.b.| rmsd u.b.\n-----+------------+----------+----------\n   1       -10.21          0          0\n   2       -10.08       2.66      9.774\n   3       -9.851      2.421         10\n   4       -9.846      2.301      3.544\n   5       -9.806      1.679      2.374\n   6       -9.338      2.637      9.726\n   7       -9.197      2.673      9.975\n   8       -9.146      2.718      9.426\n   9       -9.113      2.833      5.219\n\n"
+    },
+    {
+      "compound": "A10",
+      "command": [
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\tools\\vina_1.2.7_win.exe",
+        "--receptor",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\8S9A_A.pdbqt",
+        "--ligand",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\inputs\\A10.pdbqt",
+        "--center_x",
+        "9.3595",
+        "--center_y",
+        "-36.2905",
+        "--center_z",
+        "26.556",
+        "--size_x",
+        "22.0",
+        "--size_y",
+        "22.0",
+        "--size_z",
+        "22.0",
+        "--scoring",
+        "vina",
+        "--exhaustiveness",
+        "16",
+        "--num_modes",
+        "9",
+        "--seed",
+        "20261130",
+        "--cpu",
+        "8",
+        "--out",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\poses\\A10.pdbqt"
+      ],
+      "returncode": 0,
+      "stdout_tail": "AutoDock Vina v1.2.7\n#################################################################\n# If you used AutoDock Vina in your work, please cite:          #\n#                                                               #\n# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #\n# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #\n# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #\n# DOI 10.1021/acs.jcim.1c00203                                  #\n#                                                               #\n# O. Trott, A. J. Olson,                                        #\n# AutoDock Vina: improving the speed and accuracy of docking    #\n# with a new scoring function, efficient optimization and       #\n# multithreading, J. Comp. Chem. (2010)                         #\n# DOI 10.1002/jcc.21334                                         #\n#                                                               #\n# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #\n# more information.                                             #\n#################################################################\n\nScoring function : vina\nRigid receptor: C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\8S9A_A.pdbqt\nLigand: C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\inputs\\A10.pdbqt\nGrid center: X 9.3595 Y -36.2905 Z 26.556\nGrid size  : X 22 Y 22 Z 22\nGrid space : 0.375\nExhaustiveness: 16\nCPU: 8\nVerbosity: 1\n\nComputing Vina grid ... done.\nPerforming docking (random seed: 20261130) ... \n0%   10   20   30   40   50   60   70   80   90   100%\n|----|----|----|----|----|----|----|----|----|----|\n***************************************************\n\nmode |   affinity | dist from best mode\n     | (kcal/mol) | rmsd l.b.| rmsd u.b.\n-----+------------+----------+----------\n   1       -11.04          0          0\n   2       -10.91       2.94      9.112\n   3       -10.15      4.797      8.159\n   4       -9.859       4.03      9.952\n   5       -9.761      4.493      10.14\n   6        -9.75      5.109       10.1\n   7       -9.605      3.643      6.899\n   8       -9.472      5.597      9.492\n   9       -9.461      4.387      9.249\n\n"
+    },
+    {
+      "compound": "B10",
+      "command": [
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\tools\\vina_1.2.7_win.exe",
+        "--receptor",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\8S9A_A.pdbqt",
+        "--ligand",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\inputs\\B10.pdbqt",
+        "--center_x",
+        "9.3595",
+        "--center_y",
+        "-36.2905",
+        "--center_z",
+        "26.556",
+        "--size_x",
+        "22.0",
+        "--size_y",
+        "22.0",
+        "--size_z",
+        "22.0",
+        "--scoring",
+        "vina",
+        "--exhaustiveness",
+        "16",
+        "--num_modes",
+        "9",
+        "--seed",
+        "20261130",
+        "--cpu",
+        "8",
+        "--out",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\poses\\B10.pdbqt"
+      ],
+      "returncode": 0,
+      "stdout_tail": "AutoDock Vina v1.2.7\n#################################################################\n# If you used AutoDock Vina in your work, please cite:          #\n#                                                               #\n# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #\n# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #\n# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #\n# DOI 10.1021/acs.jcim.1c00203                                  #\n#                                                               #\n# O. Trott, A. J. Olson,                                        #\n# AutoDock Vina: improving the speed and accuracy of docking    #\n# with a new scoring function, efficient optimization and       #\n# multithreading, J. Comp. Chem. (2010)                         #\n# DOI 10.1002/jcc.21334                                         #\n#                                                               #\n# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #\n# more information.                                             #\n#################################################################\n\nScoring function : vina\nRigid receptor: C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\8S9A_A.pdbqt\nLigand: C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\inputs\\B10.pdbqt\nGrid center: X 9.3595 Y -36.2905 Z 26.556\nGrid size  : X 22 Y 22 Z 22\nGrid space : 0.375\nExhaustiveness: 16\nCPU: 8\nVerbosity: 1\n\nComputing Vina grid ... done.\nPerforming docking (random seed: 20261130) ... \n0%   10   20   30   40   50   60   70   80   90   100%\n|----|----|----|----|----|----|----|----|----|----|\n***************************************************\n\nmode |   affinity | dist from best mode\n     | (kcal/mol) | rmsd l.b.| rmsd u.b.\n-----+------------+----------+----------\n   1       -10.81          0          0\n   2       -10.61      1.468      2.368\n   3       -10.11      1.655      2.032\n   4       -9.595      4.857      6.939\n   5       -9.585       2.34      3.525\n   6       -9.583      4.871      9.943\n   7       -9.385      5.283      9.644\n   8       -9.344      5.338      9.886\n   9        -9.28      4.098      10.06\n\n"
+    },
+    {
+      "compound": "CHEMBL4435170_deucravacitinib",
+      "command": [
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\tools\\vina_1.2.7_win.exe",
+        "--receptor",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\8S9A_A.pdbqt",
+        "--ligand",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\inputs\\CHEMBL4435170_deucravacitinib.pdbqt",
+        "--center_x",
+        "9.3595",
+        "--center_y",
+        "-36.2905",
+        "--center_z",
+        "26.556",
+        "--size_x",
+        "22.0",
+        "--size_y",
+        "22.0",
+        "--size_z",
+        "22.0",
+        "--scoring",
+        "vina",
+        "--exhaustiveness",
+        "16",
+        "--num_modes",
+        "9",
+        "--seed",
+        "20261130",
+        "--cpu",
+        "8",
+        "--out",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\poses\\CHEMBL4435170_deucravacitinib.pdbqt"
+      ],
+      "returncode": 0,
+      "stdout_tail": "AutoDock Vina v1.2.7\n#################################################################\n# If you used AutoDock Vina in your work, please cite:          #\n#                                                               #\n# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #\n# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #\n# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #\n# DOI 10.1021/acs.jcim.1c00203                                  #\n#                                                               #\n# O. Trott, A. J. Olson,                                        #\n# AutoDock Vina: improving the speed and accuracy of docking    #\n# with a new scoring function, efficient optimization and       #\n# multithreading, J. Comp. Chem. (2010)                         #\n# DOI 10.1002/jcc.21334                                         #\n#                                                               #\n# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #\n# more information.                                             #\n#################################################################\n\nScoring function : vina\nRigid receptor: C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\8S9A_A.pdbqt\nLigand: C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\inputs\\CHEMBL4435170_deucravacitinib.pdbqt\nGrid center: X 9.3595 Y -36.2905 Z 26.556\nGrid size  : X 22 Y 22 Z 22\nGrid space : 0.375\nExhaustiveness: 16\nCPU: 8\nVerbosity: 1\n\nComputing Vina grid ... done.\nPerforming docking (random seed: 20261130) ... \n0%   10   20   30   40   50   60   70   80   90   100%\n|----|----|----|----|----|----|----|----|----|----|\n***************************************************\n\nmode |   affinity | dist from best mode\n     | (kcal/mol) | rmsd l.b.| rmsd u.b.\n-----+------------+----------+----------\n   1        -9.99          0          0\n   2       -8.365      3.368       9.45\n   3        -8.14      5.075      9.422\n   4        -8.09      3.989      8.957\n   5        -8.09      3.587      6.667\n   6           -8       4.61      7.956\n   7       -7.969      5.251      10.59\n   8       -7.511      5.979      11.71\n   9       -7.421      5.786      7.849\n\n"
+    },
+    {
+      "compound": "ZSB_cocrystal",
+      "command": [
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\tools\\vina_1.2.7_win.exe",
+        "--receptor",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\8S9A_A.pdbqt",
+        "--ligand",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\inputs\\ZSB_cocrystal.pdbqt",
+        "--center_x",
+        "9.3595",
+        "--center_y",
+        "-36.2905",
+        "--center_z",
+        "26.556",
+        "--size_x",
+        "22.0",
+        "--size_y",
+        "22.0",
+        "--size_z",
+        "22.0",
+        "--scoring",
+        "vina",
+        "--exhaustiveness",
+        "16",
+        "--num_modes",
+        "9",
+        "--seed",
+        "20261130",
+        "--cpu",
+        "8",
+        "--out",
+        "C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\poses\\ZSB_cocrystal.pdbqt"
+      ],
+      "returncode": 0,
+      "stdout_tail": "AutoDock Vina v1.2.7\n#################################################################\n# If you used AutoDock Vina in your work, please cite:          #\n#                                                               #\n# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #\n# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #\n# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #\n# DOI 10.1021/acs.jcim.1c00203                                  #\n#                                                               #\n# O. Trott, A. J. Olson,                                        #\n# AutoDock Vina: improving the speed and accuracy of docking    #\n# with a new scoring function, efficient optimization and       #\n# multithreading, J. Comp. Chem. (2010)                         #\n# DOI 10.1002/jcc.21334                                         #\n#                                                               #\n# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #\n# more information.                                             #\n#################################################################\n\nScoring function : vina\nRigid receptor: C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\8S9A_A.pdbqt\nLigand: C:\\Users\\DS\\_work_deep_learning\\experiment\\extension\\vina\\inputs\\ZSB_cocrystal.pdbqt\nGrid center: X 9.3595 Y -36.2905 Z 26.556\nGrid size  : X 22 Y 22 Z 22\nGrid space : 0.375\nExhaustiveness: 16\nCPU: 8\nVerbosity: 1\n\nComputing Vina grid ... done.\nPerforming docking (random seed: 20261130) ... \n0%   10   20   30   40   50   60   70   80   90   100%\n|----|----|----|----|----|----|----|----|----|----|\n***************************************************\n\nmode |   affinity | dist from best mode\n     | (kcal/mol) | rmsd l.b.| rmsd u.b.\n-----+------------+----------+----------\n   1       -9.718          0          0\n   2       -8.992      2.916      6.141\n   3       -8.942      3.082      7.183\n   4       -8.908       2.24      2.511\n   5       -8.871      2.142      5.575\n   6       -8.732      3.014      7.318\n   7       -8.648      2.332      7.915\n   8       -8.624      1.571      2.348\n   9       -8.423      2.376      6.692\n\n"
+    }
+  ]
+}
