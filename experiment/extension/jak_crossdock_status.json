@@ -1,0 +1,15 @@
+{
+  "status": "not_run",
+  "reason": "GNINA was unavailable in this environment: `where.exe gnina` returned no executable, and `docker images` could not connect to the Docker Desktop Linux engine named pipe. Therefore no GNINA cross-docking score was generated.",
+  "search_and_structure_selection": "RCSB Search API full-text queries and metadata verification are saved in jak_structure_search.json. Selected matched-ligand entries: JAK1 6AAH, JAK2 6AAJ, JAK3 6AAK; all are peficitinib-bound JH1 kinase-domain structures.",
+  "domain_limitation": "The target comparator is TYK2 JH2 (8S9A). JAK1/JAK3 JH2 structures were not found by the direct RCSB JH2 queries; the JAK1 JH2 full-text results checked (7K7O, 7K7Q, 6NSL, 5C01, 5C03) identify TYK2 P29597. RCSB returned no entries for the JAK3 JH2 query. JAK2 JH2 entries exist, but no matched JH2 trio was found. JH1 docking scores cannot be interpreted as selectivity for the TYK2 JH2 allosteric pocket.",
+  "commands_checked": [
+    "where.exe gnina",
+    "docker images"
+  ],
+  "selected_pdb_ids": [
+    "6AAH",
+    "6AAJ",
+    "6AAK"
+  ]
+}

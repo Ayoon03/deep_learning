@@ -1,0 +1,258 @@
+{
+  "queried_utc": "2026-12-18T10:56:25.284782+00:00",
+  "search_api": "https://search.rcsb.org/rcsbsearch/v2/query",
+  "data_api": "https://data.rcsb.org/rest/v1/core",
+  "queries": {
+    "JAK1_JH2": {
+      "term": "JAK1 JH2",
+      "url": "https://search.rcsb.org/rcsbsearch/v2/query",
+      "http_status": 200,
+      "response_text": "{\n  \"query_id\" : \"ba359bc1-355c-4081-b8d3-9e5199da8ff6\",\n  \"result_type\" : \"entry\",\n  \"total_count\" : 60,\n  \"result_set\" : [ {\n    \"identifier\" : \"7K7O\",\n    \"score\" : 1.0\n  }, {\n    \"identifier\" : \"7K7Q\",\n    \"score\" : 1.0\n  }, {\n    \"identifier\" : \"6NSL\",\n    \"score\" : 0.9649283174384545\n  }, {\n    \"identifier\" : \"5C01\",\n    \"score\" : 0.8522286558024083\n  }, {\n    \"identifier\" : \"5C03\",\n    \"score\" : 0.8200672077705293\n  }, {\n    \"identifier\" : \"4WOV\",\n    \"score\" : 0.7102410780156845\n  }, {\n    \"identifier\" : \"6NZH\",\n    \"score\" : 0.7102410780156845\n  }, {\n    \"identifier\" : \"8S98\",\n    \"score\" : 0.7102410780156845\n  }, {\n    \"identifier\" : \"8TB5\",\n    \"score\" : 0.7102410780156845\n  }, {\n    \"identifier\" : \"8TB6\",\n    \"score\" : 0.7102410780156845\n  }, {\n    \"identifier\" : \"5TKD\",\n    \"score\" : 0.6790639656946749\n  }, {\n    \"identifier\" : \"6NZE\",\n    \"score\" : 0.6790639656946749\n  }, {\n    \"identifier\" : \"6NZF\",\n    \"score\" : 0.6790639656946749\n  }, {\n    \"identifier\" : \"6NZP\",\n    \"score\" : 0.6790639656946749\n  }, {\n    \"identifier\" : \"6NZQ\",\n    \"score\" : 0.6790639656946749\n  }, {\n    \"identifier\" : \"6NZR\",\n    \"score\" : 0.6790639656946749\n  }, {\n    \"identifier\" : \"8S99\",\n    \"score\" : 0.6505429985801451\n  }, {\n    \"identifier\" : \"8S9A\",\n    \"score\" : 0.6505429985801451\n  }, {\n    \"identifier\" : \"5UT5\",\n    \"score\" : 0.4946859606171065\n  }, {\n    \"identifier\" : \"5UT4\",\n    \"score\" : 0.46350223821855274\n  }, {\n    \"identifier\" : \"5UT6\",\n    \"score\" : 0.46350223821855274\n  }, {\n    \"identifier\" : \"6BRW\",\n    \"score\" : 0.46350223821855274\n  }, {\n    \"identifier\" : \"6BS0\",\n    \"score\" : 0.46350223821855274\n  }, {\n    \"identifier\" : \"6BSS\",\n    \"score\" : 0.46350223821855274\n  }, {\n    \"identifier\" : \"6M9H\",\n    \"score\" : 0.46350223821855274\n  }, {\n    \"identifier\" : \"7JYO\",\n    \"score\" : 0.46350223821855274\n  }, {\n    \"identifier\" : \"7JYQ\",\n    \"score\" : 0.46350223821855274\n  }, {\n    \"identifier\" : \"7T1T\",\n    \"score\" : 0.46350223821855274\n  }, {\n    \"identifier\" : \"5I4N\",\n    \"score\" : 0.3846211839147852\n  }, {\n    \"identifier\" : \"6DRW\",\n    \"score\" : 0.3846211839147852\n  }, {\n    \"identifier\" : \"7F7W\",\n    \"score\" : 0.3846211839147852\n  }, {\n    \"identifier\" : \"8B8N\",\n    \"score\" : 0.3846211839147852\n  }, {\n    \"identifier\" : \"8B8U\",\n    \"score\" : 0.3846211839147852\n  }, {\n    \"identifier\" : \"8B99\",\n    \"score\" : 0.3846211839147852\n  }, {\n    \"identifier\" : \"8B9E\",\n    \"score\" : 0.3846211839147852\n  }, {\n    \"identifier\" : \"8B9H\",\n    \"score\" : 0.3846211839147852\n  }, {\n    \"identifier\" : \"8BA2\",\n    \"score\" : 0.3846211839147852\n  }, {\n    \"identifier\" : \"8BA3\",\n    \"score\" : 0.3846211839147852\n  }, {\n    \"identifier\" : \"8BA4\",\n    \"score\" : 0.3846211839147852\n  }, {\n    \"identifier\" : \"8BAB\",\n    \"score\" : 0.3846211839147852\n  }, {\n    \"identifier\" : \"8BAK\",\n    \"score\" : 0.3846211839147852\n  }, {\n    \"identifier\" : \"8C08\",\n    \"score\" : 0.3846211839147852\n  }, {\n    \"identifier\" : \"8C09\",\n    \"score\" : 0.3846211839147852\n  }, {\n    \"identifier\" : \"8C0A\",\n    \"score\" : 0.3846211839147852\n  }, {\n    \"identifier\" : \"5USZ\",\n    \"score\" : 0.2890906611487008\n  }, {\n    \"identifier\" : \"5UT0\",\n    \"score\" : 0.2890906611487008\n  }, {\n    \"identifier\" : \"5UT1\",\n    \"score\" : 0.2890906611487008\n  }, {\n    \"identifier\" : \"5UT2\",\n    \"score\" : 0.2890906611487008\n  }, {\n    \"identifier\" : \"5UT3\",\n    \"score\" : 0.2890906611487008\n  }, {\n    \"identifier\" : \"6OAV\",\n    \"score\" : 0.2890906611487008\n  }, {\n    \"identifier\" : \"6OBB\",\n    \"score\" : 0.2890906611487008\n  }, {\n    \"identifier\" : \"6OBF\",\n    \"score\" : 0.2890906611487008\n  }, {\n    \"identifier\" : \"6OBL\",\n    \"score\" : 0.2890906611487008\n  }, {\n    \"identifier\" : \"6OCC\",\n    \"score\" : 0.2890906611487008\n  }, {\n    \"identifier\" : \"6XJK\",\n    \"score\" : 0.2890906611487008\n  }, {\n    \"identifier\" : \"7SZW\",\n    \"score\" : 0.2890906611487008\n  }, {\n    \"identifier\" : \"7T0P\",\n    \"score\" : 0.2890906611487008\n  }, {\n    \"identifier\" : \"8EX0\",\n    \"score\" : 0.2890906611487008\n  }, {\n    \"identifier\" : \"8EX1\",\n    \"score\" : 0.2890906611487008\n  }, {\n    \"identifier\" : \"8EX2\",\n    \"score\" : 0.2890906611487008\n  } ]\n}",
+      "ids": [
+        "7K7O",
+        "7K7Q",
+        "6NSL",
+        "5C01",
+        "5C03",
+        "4WOV",
+        "6NZH",
+        "8S98",
+        "8TB5",
+        "8TB6",
+        "5TKD",
+        "6NZE",
+        "6NZF",
+        "6NZP",
+        "6NZQ",
+        "6NZR",
+        "8S99",
+        "8S9A",
+        "5UT5",
+        "5UT4",
+        "5UT6",
+        "6BRW",
+        "6BS0",
+        "6BSS",
+        "6M9H",
+        "7JYO",
+        "7JYQ",
+        "7T1T",
+        "5I4N",
+        "6DRW",
+        "7F7W",
+        "8B8N",
+        "8B8U",
+        "8B99",
+        "8B9E",
+        "8B9H",
+        "8BA2",
+        "8BA3",
+        "8BA4",
+        "8BAB",
+        "8BAK",
+        "8C08",
+        "8C09",
+        "8C0A",
+        "5USZ",
+        "5UT0",
+        "5UT1",
+        "5UT2",
+        "5UT3",
+        "6OAV",
+        "6OBB",
+        "6OBF",
+        "6OBL",
+        "6OCC",
+        "6XJK",
+        "7SZW",
+        "7T0P",
+        "8EX0",
+        "8EX1",
+        "8EX2"
+      ]
+    },
+    "JAK1_peficitinib": {
+      "term": "JAK1 peficitinib",
+      "url": "https://search.rcsb.org/rcsbsearch/v2/query",
+      "http_status": 200,
+      "response_text": "{\n  \"query_id\" : \"e16068f6-796d-476b-9c02-d85798991585\",\n  \"result_type\" : \"entry\",\n  \"total_count\" : 4,\n  \"result_set\" : [ {\n    \"identifier\" : \"6AAH\",\n    \"score\" : 1.0\n  }, {\n    \"identifier\" : \"6AAM\",\n    \"score\" : 0.9111551815159122\n  }, {\n    \"identifier\" : \"6AAK\",\n    \"score\" : 0.6371054226510928\n  }, {\n    \"identifier\" : \"6AAJ\",\n    \"score\" : 0.42484616184929647\n  } ]\n}",
+      "ids": [
+        "6AAH",
+        "6AAM",
+        "6AAK",
+        "6AAJ"
+      ]
+    },
+    "JAK2_JH2": {
+      "term": "JAK2 JH2",
+      "url": "https://search.rcsb.org/rcsbsearch/v2/query",
+      "http_status": 200,
+      "response_text": "{\n  \"query_id\" : \"4126d4ac-a2c3-4ae7-b393-9cff6403f69f\",\n  \"result_type\" : \"entry\",\n  \"total_count\" : 42,\n  \"result_set\" : [ {\n    \"identifier\" : \"5UT4\",\n    \"score\" : 1.0\n  }, {\n    \"identifier\" : \"5UT6\",\n    \"score\" : 1.0\n  }, {\n    \"identifier\" : \"6BRW\",\n    \"score\" : 1.0\n  }, {\n    \"identifier\" : \"6BS0\",\n    \"score\" : 1.0\n  }, {\n    \"identifier\" : \"6BSS\",\n    \"score\" : 1.0\n  }, {\n    \"identifier\" : \"6M9H\",\n    \"score\" : 1.0\n  }, {\n    \"identifier\" : \"7JYO\",\n    \"score\" : 1.0\n  }, {\n    \"identifier\" : \"7JYQ\",\n    \"score\" : 1.0\n  }, {\n    \"identifier\" : \"7T1T\",\n    \"score\" : 1.0\n  }, {\n    \"identifier\" : \"7F7W\",\n    \"score\" : 0.9642969353884665\n  }, {\n    \"identifier\" : \"8C08\",\n    \"score\" : 0.9642969353884665\n  }, {\n    \"identifier\" : \"8C09\",\n    \"score\" : 0.9642969353884665\n  }, {\n    \"identifier\" : \"8C0A\",\n    \"score\" : 0.9642969353884665\n  }, {\n    \"identifier\" : \"5UT5\",\n    \"score\" : 0.9575820214419859\n  }, {\n    \"identifier\" : \"8B8N\",\n    \"score\" : 0.930226534995757\n  }, {\n    \"identifier\" : \"8B8U\",\n    \"score\" : 0.930226534995757\n  }, {\n    \"identifier\" : \"8B99\",\n    \"score\" : 0.930226534995757\n  }, {\n    \"identifier\" : \"8B9E\",\n    \"score\" : 0.930226534995757\n  }, {\n    \"identifier\" : \"8B9H\",\n    \"score\" : 0.930226534995757\n  }, {\n    \"identifier\" : \"8BA2\",\n    \"score\" : 0.930226534995757\n  }, {\n    \"identifier\" : \"8BA3\",\n    \"score\" : 0.930226534995757\n  }, {\n    \"identifier\" : \"8BA4\",\n    \"score\" : 0.930226534995757\n  }, {\n    \"identifier\" : \"8BAB\",\n    \"score\" : 0.930226534995757\n  }, {\n    \"identifier\" : \"8BAK\",\n    \"score\" : 0.930226534995757\n  }, {\n    \"identifier\" : \"5I4N\",\n    \"score\" : 0.910811667520678\n  }, {\n    \"identifier\" : \"6DRW\",\n    \"score\" : 0.910811667520678\n  }, {\n    \"identifier\" : \"8EX0\",\n    \"score\" : 0.8222130972578382\n  }, {\n    \"identifier\" : \"8EX1\",\n    \"score\" : 0.8222130972578382\n  }, {\n    \"identifier\" : \"8EX2\",\n    \"score\" : 0.8222130972578382\n  }, {\n    \"identifier\" : \"5USZ\",\n    \"score\" : 0.8027982297827592\n  }, {\n    \"identifier\" : \"5UT0\",\n    \"score\" : 0.8027982297827592\n  }, {\n    \"identifier\" : \"5UT1\",\n    \"score\" : 0.8027982297827592\n  }, {\n    \"identifier\" : \"5UT2\",\n    \"score\" : 0.8027982297827592\n  }, {\n    \"identifier\" : \"5UT3\",\n    \"score\" : 0.8027982297827592\n  }, {\n    \"identifier\" : \"6OAV\",\n    \"score\" : 0.8027982297827592\n  }, {\n    \"identifier\" : \"6OBB\",\n    \"score\" : 0.8027982297827592\n  }, {\n    \"identifier\" : \"6OBF\",\n    \"score\" : 0.8027982297827592\n  }, {\n    \"identifier\" : \"6OBL\",\n    \"score\" : 0.8027982297827592\n  }, {\n    \"identifier\" : \"6OCC\",\n    \"score\" : 0.8027982297827592\n  }, {\n    \"identifier\" : \"7SZW\",\n    \"score\" : 0.8027982297827592\n  }, {\n    \"identifier\" : \"7T0P\",\n    \"score\" : 0.8027982297827592\n  }, {\n    \"identifier\" : \"6XJK\",\n    \"score\" : 0.7579871776155576\n  } ]\n}",
+      "ids": [
+        "5UT4",
+        "5UT6",
+        "6BRW",
+        "6BS0",
+        "6BSS",
+        "6M9H",
+        "7JYO",
+        "7JYQ",
+        "7T1T",
+        "7F7W",
+        "8C08",
+        "8C09",
+        "8C0A",
+        "5UT5",
+        "8B8N",
+        "8B8U",
+        "8B99",
+        "8B9E",
+        "8B9H",
+        "8BA2",
+        "8BA3",
+        "8BA4",
+        "8BAB",
+        "8BAK",
+        "5I4N",
+        "6DRW",
+        "8EX0",
+        "8EX1",
+        "8EX2",
+        "5USZ",
+        "5UT0",
+        "5UT1",
+        "5UT2",
+        "5UT3",
+        "6OAV",
+        "6OBB",
+        "6OBF",
+        "6OBL",
+        "6OCC",
+        "7SZW",
+        "7T0P",
+        "6XJK"
+      ]
+    },
+    "JAK2_peficitinib": {
+      "term": "JAK2 peficitinib",
+      "url": "https://search.rcsb.org/rcsbsearch/v2/query",
+      "http_status": 200,
+      "response_text": "{\n  \"query_id\" : \"e7d88957-8cc7-464f-8eda-834e316f14f6\",\n  \"result_type\" : \"entry\",\n  \"total_count\" : 1,\n  \"result_set\" : [ {\n    \"identifier\" : \"6AAJ\",\n    \"score\" : 1.0\n  } ]\n}",
+      "ids": [
+        "6AAJ"
+      ]
+    },
+    "JAK3_JH2": {
+      "term": "JAK3 JH2",
+      "url": "https://search.rcsb.org/rcsbsearch/v2/query",
+      "http_status": 204,
+      "response_text": ""
+    },
+    "JAK3_peficitinib": {
+      "term": "JAK3 peficitinib",
+      "url": "https://search.rcsb.org/rcsbsearch/v2/query",
+      "http_status": 200,
+      "response_text": "{\n  \"query_id\" : \"651d3cb9-d669-4818-9200-6342f276c820\",\n  \"result_type\" : \"entry\",\n  \"total_count\" : 1,\n  \"result_set\" : [ {\n    \"identifier\" : \"6AAK\",\n    \"score\" : 1.0\n  } ]\n}",
+      "ids": [
+        "6AAK"
+      ]
+    }
+  },
+  "selected_structures": [
+    {
+      "isoform": "JAK1",
+      "pdb_id": "6AAH",
+      "RCSB_title": "Crystal structure of JAK1 in complex with peficitinib",
+      "resolution_A": [
+        1.83
+      ],
+      "sequence_length": 290,
+      "uniprot_accessions": [
+        "P23458"
+      ],
+      "pdb_entity_description": "Tyrosine-protein kinase JAK1",
+      "selected_search_term": "JAK1_peficitinib",
+      "selected_term_found_id": true,
+      "coordinate_url": "https://files.rcsb.org/download/6AAH.cif",
+      "coordinate_sha256": "6a9da793e0960db249970e5b6c1478edba84da0f8d809d6f1fd78fdfe3eaed8b",
+      "coordinate_path": "structures/6AAH.cif",
+      "domain_classification": "JH1 kinase domain; peficitinib-bound"
+    },
+    {
+      "isoform": "JAK2",
+      "pdb_id": "6AAJ",
+      "RCSB_title": "Crystal structure of JAK2 in complex with peficitinib",
+      "resolution_A": [
+        2.37
+      ],
+      "sequence_length": 299,
+      "uniprot_accessions": [
+        "O60674"
+      ],
+      "pdb_entity_description": "Tyrosine-protein kinase JAK2",
+      "selected_search_term": "JAK2_peficitinib",
+      "selected_term_found_id": true,
+      "coordinate_url": "https://files.rcsb.org/download/6AAJ.cif",
+      "coordinate_sha256": "35944429415b0d3d9a8912bc3d617bec0249667b255b33d03f108cb1ced7f261",
+      "coordinate_path": "structures/6AAJ.cif",
+      "domain_classification": "JH1 kinase domain; peficitinib-bound"
+    },
+    {
+      "isoform": "JAK3",
+      "pdb_id": "6AAK",
+      "RCSB_title": "Crystal structure of JAK3 in complex with peficitinib",
+      "resolution_A": [
+        2.67
+      ],
+      "sequence_length": 287,
+      "uniprot_accessions": [
+        "P52333"
+      ],
+      "pdb_entity_description": "Tyrosine-protein kinase JAK3",
+      "selected_search_term": "JAK3_peficitinib",
+      "selected_term_found_id": true,
+      "coordinate_url": "https://files.rcsb.org/download/6AAK.cif",
+      "coordinate_sha256": "35ef95c3f1d347f16fca4f5e9064c82eb4203e37f941b6a6f895abdb695c13b9",
+      "coordinate_path": "structures/6AAK.cif",
+      "domain_classification": "JH1 kinase domain; peficitinib-bound"
+    }
+  ],
+  "misleading_JAK1_JH2_full_text_hits_checked": [
+    {
+      "pdb_id": "7K7O",
+      "title": "CRYSTAL STRUCTURE OF TYROSINE KINASE 2 JH2 (PSEUDO KINASE DOMAIN) COMPLEXED WITH COMPOUND-12 AKA:6-[(cyclopropanecarbonyl)amino]-4-{[2-methoxy-3-(pyrimidin-2-yl)phenyl]amino}-N-methylpyridazine-3-carboxamide",
+      "polymer_entity_1_uniprot_ids": [
+        "P29597"
+      ]
+    },
+    {
+      "pdb_id": "7K7Q",
+      "title": "CRYSTAL STRUCTURE OF TYROSINE KINASE 2 JH2 (PSEUDO KINASE DOMAIN) COMPLEXED WITH COMPOUND-12 AKA:6-[(cyclopropanecarbonyl)amino]-4-({3-[6-(dimethylcarbamoyl)pyridazin-3-yl]-2-methoxyphenyl}amino)-N-methylpyridazine-3-carboxamide",
+      "polymer_entity_1_uniprot_ids": [
+        "P29597"
+      ]
+    },
+    {
+      "pdb_id": "6NSL",
+      "title": "CRYSTAL STRUCTURE OF TYROSINE KINASE 2 JH2 (PSEUDO KINASE DOMAIN) COMPLEXED WITH Compound-6c AKA 6-((1-(4-CYANOPHENY L)-2-OXO-1,2-DIHYDRO-3-PYRIDINYL)AMINO)-N-CYCLOPROPYL-8-(M ETHYLAMINO)IMIDAZO[1,2-B]PYRIDAZINE-3-CARBOXAMIDE",
+      "polymer_entity_1_uniprot_ids": [
+        "P29597"
+      ]
+    },
+    {
+      "pdb_id": "5C01",
+      "title": "Crystal Structure of kinase",
+      "polymer_entity_1_uniprot_ids": [
+        "P29597"
+      ]
+    },
+    {
+      "pdb_id": "5C03",
+      "title": "Crystal Structure of kinase",
+      "polymer_entity_1_uniprot_ids": [
+        "P29597"
+      ]
+    }
+  ],
+  "interpretation": "The three selected entries are matched human JAK1/2/3 peficitinib-bound JH1 kinase-domain structures, not JH2. RCSB full-text JH2 queries did not yield an experimentally solved JAK1/JAK3 JH2 pair; JAK1 query hits include entries whose metadata identify TYK2. Docking these JH1 structures cannot establish selectivity for the 8S9A TYK2 JH2 allosteric site."
+}
