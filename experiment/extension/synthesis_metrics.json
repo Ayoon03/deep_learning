@@ -1,0 +1,42 @@
+{
+  "n": 573,
+  "pool_summary": {
+    "REINVENT_passed568": {
+      "n": 568,
+      "SCScore_mean": 4.721839499011533,
+      "SCScore_sd": 0.23345975920761006,
+      "SCScore_min": 3.625867027390649,
+      "SCScore_max": 4.999999843907889,
+      "SA_score_RDKit2026_mean": 2.716348501162355,
+      "SA_score_RDKit2026_sd": 0.22511898142186526,
+      "SA_score_RDKit2026_min": 2.171422200423663,
+      "SA_score_RDKit2026_max": 3.1521418556500667
+    },
+    "final5": {
+      "n": 5,
+      "SCScore_mean": 4.949685593398932,
+      "SCScore_sd": 0.07886839148723476,
+      "SCScore_min": 4.809696183001247,
+      "SCScore_max": 4.9999925242054815,
+      "SA_score_RDKit2026_mean": 2.9864827535382803,
+      "SA_score_RDKit2026_sd": 0.3396311445752378,
+      "SA_score_RDKit2026_min": 2.383315390564377,
+      "SA_score_RDKit2026_max": 3.1905226454806224
+    }
+  },
+  "spearman_SCScore_vs_SA_score_RDKit2026": {
+    "rho": -0.0017663046273194895,
+    "pvalue": 0.9663484479735119
+  },
+  "expansion_reported_vs_recomputed_SA_score": {
+    "max_abs_delta": 0.0,
+    "mean_abs_delta": 0.0
+  },
+  "SCScore_model": "Coley et al. SCScore, full_reaxys_model_1024bool, radius-2 1024-bit Morgan; source commit 37090a6aa8220408f572de20224c33c221312d16",
+  "Scorer_versions": {
+    "Python": "3.14.7",
+    "RDKit": "2026.03.6",
+    "NumPy": "2.5.3",
+    "scikit_learn": "1.9.1"
+  }
+}
