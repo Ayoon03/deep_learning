@@ -53,9 +53,11 @@ https://raw.githubusercontent.com/Ayoon03/deep_learning/main/
 | `experiment/report_figures/sources.csv` | 기재된 그림 파일명 | 아래 4절 표의 `report_figures/` 그림 6개가 모두 있을 것 |
 | `experiment/final_selection/structure_features.csv` | A01 행의 `molecular_weight`와 `functional_groups_detected` | 453.55 / 목록에 `아제티딘`과 `피페리딘`이 있고 `피페라진`은 없음 |
 | `experiment/extension/vina_results.json` | 대상 수, ZSB 재도킹 RMSD | 7개, 0.3337 Å |
-| `experiment/extension/activity_model_metrics.json` | 독립 평가 AUC와 EF10 | Random Forest AUC 0.9026, EF10 1.046 |
+| `experiment/extension/activity_model_metrics.json` | scaffold split 시험 집합(68개 중 양성 65개) AUC와 EF10 | Random Forest AUC 0.9026, EF10 1.046 |
 | `experiment/extension/synthesis_metrics.json` | SCScore–SA score 상관, 표본 수 | n=573, Spearman ρ=−0.0018 |
 | `experiment/extension/boltz_metrics.json` | 최종 후보 예측 수 | 5개 성공, 실패 0개 |
+| `experiment/extension/jak2_crossdock/jak2_crossdock_scores.csv` | GNINA 비교 대상과 성공 횟수 | 8S9A·8B9H에 6개 분자씩, 12회 성공 |
+| `experiment/extension/boltz_pocket_check.csv` | ZSB 중심 거리와 GNINA 포즈 대비 RMSD | 2.25–3.29 Å / 8.47–9.96 Å |
 | `experiment/final_selection/pairwise_tanimoto.csv` | A01–B10 값 | 0.19 |
 
 **위 두 파일은 5절 구조 서술의 유일한 근거다. 1절에서 읽은 내용을 그대로 들고 가서 쓴다.** 여기서 확인한 뒤에도 SMILES를 보고 고리 이름을 다시 추측하면 안 된다.
@@ -281,11 +283,11 @@ https://raw.githubusercontent.com/Ayoon03/deep_learning/main/
 4. 도킹 점수를 생성 모델의 점수 함수에 넣지 않았으므로 확장 트랙에서 도킹 지표 개선은 기대 대상이 아니었고, 실제로 세 지표를 모두 넘은 분자는 없다.
 5. 재도킹에서 수소를 추가한 수용체 2종은 rank 1 RMSD가 7.451 Å였다. 더 가까운 포즈(0.722 Å)는 2순위에 있었다. 탐색이 아니라 순위 매기기가 틀린 사례다.
 6. 배경 분자는 미실험 화합물을 음성으로 가정한 것이며 실험으로 확인된 음성이 아니다.
-7. **도킹 엔진 비교와 결합 예측의 한계.** AutoDock Vina 1.2.7에서 ZSB 재도킹 heavy-atom RMSD는 0.3337 Å였고, 기존 GNINA 점수와의 순위 상관은 공통 6개 분자에서 CNNscore 기준 ρ=0.7714, affinity 기준 ρ=0.3714였다. GNINA와 Vina 점수의 정의와 스케일이 달라 합의 점수로 간주하지 않는다. JAK 교차 도킹은 수행하지 못했고, 직접 검색한 비교 구조 세 개는 모두 JH1 도메인이므로 TYK2 JH2 선택성의 근거가 되지 않는다.
-8. **공접힘 결과의 한계.** Boltz-2 2.2.1은 RTX 4060 GPU에서 최종 후보 5개 모두 예측을 마쳤다. 입력에 MSA를 제공하지 않은 단일 서열 조건이며 confidence score와 ligand ipTM은 구조 예측 confidence이지 실험적 결합이나 친화도의 증거가 아니다.
-9. **합성 가능성 지표의 한계.** SCScore는 계산했으나 이 자료에서 SA score와 상관이 거의 없었다(Spearman ρ=−0.0018, n=573). SCScore는 합성 복잡도 계열의 학습 지표이고 SA score는 조각 기여도 기반 휴리스틱이므로 같은 속성을 측정한다고 해석하지 않는다.
-10. **활성 모델 비교의 한계.** scaffold split 독립 시험 집합은 68개 중 65개가 양성이어서 EF10=1.046은 순위 선별력을 거의 구분하지 못한다. Random Forest의 AUC 0.9026은 비교 모델과 유사했으며, 이 작은 불균형 시험 집합만으로 일반화 우위를 주장하지 않는다.
-11. **JAK 패밀리 선택성의 한계.** RCSB 직접 검색에서 확인한 JAK1 6AAH, JAK2 6AAJ, JAK3 6AAK는 모두 peficitinib 결합 JH1 구조였다. JH2 비교 구조 세트가 아니며 GNINA가 설치되지 않고 Docker Linux engine도 사용할 수 없어 GNINA 교차 도킹은 수행하지 못했다. 따라서 TYK2 JH2 후보의 JAK 선택성은 미평가다.
+7. **도킹 엔진 비교와 결합 예측의 한계.** AutoDock Vina 1.2.7에서 ZSB 재도킹 heavy-atom RMSD는 0.3337 Å였고, 기존 GNINA 점수와의 순위 상관은 공통 6개 분자(ZSB 포함)에서 CNNscore 기준 ρ=0.7714, affinity 기준 ρ=0.3714였다. 최종 후보 5개만 비교하면 Vina 선호 순위와 GNINA CNNscore의 ρ=0.80, raw affinity 간 ρ=−0.10이다. GNINA와 Vina 점수의 정의와 스케일이 달라 합의 점수로 간주하지 않는다.
+8. **공접힘 결과의 한계.** Boltz-2 2.2.1은 RTX 4060 GPU에서 최종 후보 5개 모두 예측을 마쳤고, MSA 없는 단일 서열 조건으로 실행했다. 단백질을 8S9A에 정렬했을 때 Boltz 리간드 중심은 ZSB 중심에서 2.25–3.29 Å였지만 GNINA 선정 포즈와 중심 거리는 3.57–6.99 Å, symmetry-corrected heavy-atom RMSD는 8.47–9.96 Å였다. 위치는 ZSB 주변이지만 기존 GNINA 포즈를 재현하지 않았으며 confidence score와 ligand ipTM은 실험적 결합이나 친화도의 증거가 아니다.
+9. **합성 가능성 지표의 한계.** 최종 후보의 SCScore는 4.81–5.00, 평균 4.95로 1–5 척도의 상한에 가깝다. SA score 평균 2.99는 더 쉬운 합성을 시사해 두 지표의 방향이 상반된다. 전체 n=573에서 상관은 거의 없었다(Spearman ρ=−0.0018, p=0.9663); SCScore는 학습 기반 합성 복잡도이고 SA score는 조각 기여도 기반 휴리스틱이다.
+10. **활성 모델 비교의 한계.** Random Forest scaffold split 시험 집합은 68개 중 양성 65개여서 EF10=1.046은 순위 선별력을 거의 구분하지 못한다. AUC는 0.9026이다. 이 집합은 5절의 독립 평가 집합(활성 68개+배경 4,453개=4,521개)과 다르므로 시험값을 서로 섞어 쓰지 않는다.
+11. **JAK 패밀리 선택성의 한계.** RCSB Search API의 직접 JAK2 JH2 검색에서 고른 8B9H는 1.50 Å Z902-A3 공결정 구조이며 JAK2 UniProt O60674와 일치한다. 구조에 W659A, W777A, F794H 변이가 있어 wild-type JAK2 구조와 같지 않다. 동일 GNINA 설정으로 6개를 교차 도킹했을 때 minimizedAffinity는 8S9A의 −11.42~−8.73 kcal/mol, 8B9H의 −9.19~−7.37 kcal/mol이었고, 8B9H−8S9A 차이는 +0.52~+2.23 kcal/mol이었다. CNNscore는 8S9A의 0.79~0.98, 8B9H의 0.18~0.86이었다. 이 단일 mutant 구조에서의 계산 결과이므로 JAK2 선택성을 확정하지 않으며, 각자 공결정 리간드로 정한 상자와 다른 구조·포켓의 점수를 실험적 친화도 차이로 읽지 않는다.
 12. 최종 후보 5개는 Bemis–Murcko 기준으로는 골격 5종이지만, 화학적으로는 두 계열이다. A01·A07·A09·A10은 서로 Morgan Tanimoto 0.51~0.75로 묶이고 B10만 0.13~0.19로 떨어진다. 값은 `experiment/final_selection/pairwise_tanimoto.csv`에서 읽는다. 최종 선정의 구조 다양성이 골격 수가 시사하는 것보다 좁다는 점을 적는다.
 
 ## 8. 문체
