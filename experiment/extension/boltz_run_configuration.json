@@ -1,0 +1,16 @@
+{
+  "model": "Boltz-2",
+  "package_version": "2.2.1",
+  "actual_command": "boltz predict experiment/extension/boltz2/inputs --out_dir experiment/extension/boltz2/output --cache <external cache path> --model boltz2 --accelerator gpu --devices 1 --no_kernels --max_parallel_samples 1 --num_workers 1 --seed 20261130 --recycling_steps 3 --sampling_steps 200 --diffusion_samples 1 --override",
+  "first_attempt_error": "Temporary environment inherited a TensorBoard protobuf generated-code/runtime mismatch (gencode 6.31.1 vs runtime 5.29.6); corrected only in the temporary Boltz environment by installing protobuf 7.37.0.",
+  "final_status": "5/5 structure predictions completed, 0 failed",
+  "hardware": "NVIDIA GeForce RTX 4060, CUDA 12.6",
+  "python": "3.11.18",
+  "torch": "2.12.0+cu126",
+  "pytorch_lightning": "2.5.0",
+  "rdkit": "2026.09.3",
+  "single_sequence_mode": true,
+  "msa": "empty; no MSA server used",
+  "template": "none",
+  "inference_time_seconds": 174
+}

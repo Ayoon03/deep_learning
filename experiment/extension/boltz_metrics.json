@@ -1,0 +1,37 @@
+{
+  "model": "Boltz-2",
+  "package_version": "2.2.1",
+  "inference": {
+    "inputs": 5,
+    "predicted": 5,
+    "failed": 0,
+    "protein": "RCSB 8S9A entity 1, human TYK2 JH2, 295 aa",
+    "msa": "empty (single-sequence mode; no MSA server)",
+    "template": "none",
+    "diffusion_samples": 1,
+    "sampling_steps": 200,
+    "recycling_steps": 3,
+    "seed": 20261130,
+    "seconds_structure_prediction": 174,
+    "output": "confidence-ranked CIF structure plus per-sample confidence JSON"
+  },
+  "hardware": {
+    "GPU": "NVIDIA GeForce RTX 4060",
+    "CUDA_available": true,
+    "torch": "2.12.0+cu126",
+    "torch_cuda": "12.6"
+  },
+  "environment": {
+    "Python": "3.11.18",
+    "RDKit": "2026.09.3",
+    "pytorch_lightning": "2.5.0",
+    "protobuf": "7.37.0"
+  },
+  "confidence_range": {
+    "confidence_score_min": 0.8915306925773621,
+    "confidence_score_max": 0.906880795955658,
+    "ligand_iptm_min": 0.9145663976669312,
+    "ligand_iptm_max": 0.9643524885177612
+  },
+  "limitation": "Single-sequence mode was used because no MSA was supplied; Boltz documentation warns predictions may be suboptimal. Confidence metrics are model confidence, not evidence of experimental binding or affinity."
+}
