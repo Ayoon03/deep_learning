@@ -52,6 +52,10 @@ https://raw.githubusercontent.com/Ayoon03/deep_learning/main/
 | `experiment/reinvent4_expansion/final_filter/expansion_funnel.csv` | 첫 단계와 마지막 단계 분자 수 | 20,000 → 568 |
 | `experiment/report_figures/sources.csv` | 기재된 그림 파일명 | 아래 4절 표의 `report_figures/` 그림 6개가 모두 있을 것 |
 | `experiment/final_selection/structure_features.csv` | A01 행의 `molecular_weight`와 `functional_groups_detected` | 453.55 / 목록에 `아제티딘`과 `피페리딘`이 있고 `피페라진`은 없음 |
+| `experiment/extension/vina_results.json` | 대상 수, ZSB 재도킹 RMSD | 7개, 0.3337 Å |
+| `experiment/extension/activity_model_metrics.json` | 독립 평가 AUC와 EF10 | Random Forest AUC 0.9026, EF10 1.046 |
+| `experiment/extension/synthesis_metrics.json` | SCScore–SA score 상관, 표본 수 | n=573, Spearman ρ=−0.0018 |
+| `experiment/extension/boltz_metrics.json` | 최종 후보 예측 수 | 5개 성공, 실패 0개 |
 | `experiment/final_selection/pairwise_tanimoto.csv` | A01–B10 값 | 0.19 |
 
 **위 두 파일은 5절 구조 서술의 유일한 근거다. 1절에서 읽은 내용을 그대로 들고 가서 쓴다.** 여기서 확인한 뒤에도 SMILES를 보고 고리 이름을 다시 추측하면 안 된다.
@@ -100,17 +104,20 @@ https://raw.githubusercontent.com/Ayoon03/deep_learning/main/
    - **수용체를 어떻게 준비했는지 한 문단으로 적는다.** 그냥 PDB를 내려받아 쓴 것이 아니다. 8S9A chain A에서 물, 다른 사슬, 비단백질 화학종, 등록된 수소를 모두 제거하고(단백질 원자 2,093개, 잔기 264개), altloc은 점유율이 가장 높은 것을 택했다. PDB2PQR와 PROPKA로 pH 7.4에서 수소를 붙여 4,186원자(수소 2,092개)로 만들었고, AMBER 명명본과 표준 명명본을 따로 두어 **수소 없음·AMBER 명명·표준 명명 세 가지 수용체**를 준비했다. 근거는 `experiment/receptor/preparation_audit.json`과 `redocking_receptors.csv`이며, 세 파일의 SHA-256이 기록돼 있다.
    - **도킹 상자를 어떻게 정했는지 한두 문장으로 적는다.** 공결정 리간드 ZSB(중원자 34개)의 축 정렬 경계상자 중점을 중심으로 하되, 각 축을 22 Å 이상으로 잡았다. 처음 계산값은 21.6 × 21.1 × 16.2 Å이었는데, 분자량 500 이하 후보의 최대 축이 15~18 Å에 이를 수 있어 Z축 16.2 Å이 포즈 탐색을 제한할 우려가 있었기 때문이다(근거: `experiment/receptor/docking_box.json`의 `change_reason`). 상자를 왜 키웠는지가 계산 설계 판단이므로 빠뜨리지 않는다.
    - 판상 건선, 인간 TYK2 JH2 알로스테릭 포켓. 근거는 `experiment/target.md`에서 읽는다. 구조는 PDB 8S9A chain A, 공결정 리간드 ZSB. 비항암 타겟을 고른 이유를 한 문단.
-3. **모델 선정 근거** (4) — **아래 여섯 계열을 하나도 빠뜨리지 말고 이름과 버전까지 적는다.** 이름 없이 "ADMET 평가", "활성 예측"처럼만 쓰면 그 모델을 쓴 것이 보고서에 드러나지 않는다.
+3. **모델 선정 근거** (4) — 아래의 기존 모델과 확장 분석 모델을 구분해 이름과 버전을 적는다. 이름 없이 "ADMET 평가", "활성 예측"처럼만 쓰면 그 모델을 쓴 것이 보고서에 드러나지 않는다.
    1. 배포 기준선 `screen.py` — RDKit 기반 물성·골격 필터
    2. 배포 용해도 모델 `predict.py` — scikit-learn MLPRegressor, 기술자 6개
-   3. JH2 활성 모델 — 그래디언트 부스팅과 PyTorch MLP, 분류·회귀 합쳐 15개 학습·평가
+   3. JH2 활성 모델 — 그래디언트 부스팅과 PyTorch MLP, 분류·회귀 합쳐 15개 학습·평가. 확장 비교로 RandomForestClassifier 1개를 추가 학습
    4. **ADMET-AI 2.0.1** — Chemprop-RDKit D-MPNN, TDC 41개 데이터셋 학습, 승인 약물 2,579개 기준 백분위 출력
    5. **GNINA 1.3.3** — Vina 계열 affinity(kcal/mol)와 CNN 재채점(CNNscore 0~1, CNNaffinity pK)
    6. **REINVENT 4.8.24** — mol2mol, PubChem prior
+   7. **AutoDock Vina 1.2.7** — 8S9A 교차 엔진 도킹. 같은 리간드 셋의 Vina/GNINA 순위 비교
+   8. **SCScore** — 학습 기반 합성 복잡도 점수. REINVENT 통과 568개와 최종 5개에 계산
+   9. **Boltz-2 2.2.1** — GPU 공접힘 구조 및 confidence 지표. 실험적 친화도 점수로 해석하지 않는다
 
    각 계열마다 입력·출력·단위·판정 기준을 함께 적는다.
 
-   **그리고 모델마다 어디서 왔는지를 표 1에 밝힌다.** 출처는 배포 / 직접 학습 / 외부 도입 셋 중 하나다. 배포받은 것은 `screen.py`와 `predict.py` 둘뿐이고, JH2 활성 모델 15개는 직접 학습했으며, ADMET-AI 2.0.1·GNINA 1.3.3·REINVENT 4.8.24 세 가지는 사전학습 신경망을 직접 찾아 들여온 것이다. 표 1을 쓰는 방법은 4절에 적어두었다.
+   **그리고 모델마다 어디서 왔는지를 표 1에 밝힌다.** 배포받은 것은 `screen.py`와 `predict.py` 둘뿐이다. 기존 JH2 활성 모델 15개와 확장 RandomForestClassifier 1개는 직접 학습했다. ADMET-AI 2.0.1·GNINA 1.3.3·REINVENT 4.8.24·AutoDock Vina 1.2.7·SCScore·Boltz-2 2.2.1은 외부 도구 또는 사전학습 모델이다. 도구와 모델을 같은 종류로 세지 말고 표에 버전과 역할을 분명히 적는다.
    - **「계산 제약을 어떻게 반영했는가」라는 소절을 반드시 둔다.** 배점에서 모델 가짓수와 함께 평가하는 항목이므로, 그림을 싣는 것으로 대신하지 말고 아래 세 가지를 본문에 수치로 적는다. 근거 파일은 6절에 있다.
      1. 깔때기 순서 비교: 활성 먼저 939.767초, ADMET 먼저 27,399.240초, **29.2배**, 최종 후보 집합 동일(Jaccard 1.0). 같은 결과를 29.2배 적은 계산으로 얻었다는 점을 쓴다.
      2. 도킹 설정 비교: 같은 분자 100개 기준 `none_e8` 369.4초, `rescore_e8` 418.0초, `rescore_e16` 597.0초. CNN 재채점의 추가 비용은 약 13%이며, 그런데도 더 비싼 `rescore_e16`을 택한 이유를 쓴다.
@@ -274,9 +281,12 @@ https://raw.githubusercontent.com/Ayoon03/deep_learning/main/
 4. 도킹 점수를 생성 모델의 점수 함수에 넣지 않았으므로 확장 트랙에서 도킹 지표 개선은 기대 대상이 아니었고, 실제로 세 지표를 모두 넘은 분자는 없다.
 5. 재도킹에서 수소를 추가한 수용체 2종은 rank 1 RMSD가 7.451 Å였다. 더 가까운 포즈(0.722 Å)는 2순위에 있었다. 탐색이 아니라 순위 매기기가 틀린 사례다.
 6. 배경 분자는 미실험 화합물을 음성으로 가정한 것이며 실험으로 확인된 음성이 아니다.
-7. **모델 구성에 빠진 축이 있다.** 도킹 엔진은 GNINA 하나만 썼고 다른 엔진과의 consensus scoring이 없다. 단백질-리간드 공접힘(co-folding) 모델도 쓰지 않았다. 합성 가능성은 SA score로 평가했는데 이는 조각 기여도 기반 휴리스틱이며 학습된 합성 가능성 모델은 아니다. 각각이 결과에 어떤 불확실성을 남기는지 한 문장씩 적는다.
-8. **JAK 패밀리 선택성을 평가하지 않았다.** TYK2 JH2 알로스테릭 포켓을 고른 설계 논리 자체가 JAK1·JAK2·JAK3의 ATP 포켓을 피하는 데 있는데, 본 연구는 JAK1/JAK2 구조에 대한 교차 도킹이나 선택성 모델을 수행하지 않았다. 따라서 "TYK2 JH2에 잘 결합할 것으로 예측된다"는 말은 할 수 있어도 "JAK2에는 결합하지 않는다"는 근거는 없다. 최종 후보의 선택성은 미평가 상태다.
-9. 최종 후보 5개는 Bemis–Murcko 기준으로는 골격 5종이지만, 화학적으로는 두 계열이다. A01·A07·A09·A10은 서로 Morgan Tanimoto 0.51~0.75로 묶이고 B10만 0.13~0.19로 떨어진다. 값은 `experiment/final_selection/pairwise_tanimoto.csv`에서 읽는다. 최종 선정의 구조 다양성이 골격 수가 시사하는 것보다 좁다는 점을 적는다.
+7. **도킹 엔진 비교와 결합 예측의 한계.** AutoDock Vina 1.2.7에서 ZSB 재도킹 heavy-atom RMSD는 0.3337 Å였고, 기존 GNINA 점수와의 순위 상관은 공통 6개 분자에서 CNNscore 기준 ρ=0.7714, affinity 기준 ρ=0.3714였다. GNINA와 Vina 점수의 정의와 스케일이 달라 합의 점수로 간주하지 않는다. JAK 교차 도킹은 수행하지 못했고, 직접 검색한 비교 구조 세 개는 모두 JH1 도메인이므로 TYK2 JH2 선택성의 근거가 되지 않는다.
+8. **공접힘 결과의 한계.** Boltz-2 2.2.1은 RTX 4060 GPU에서 최종 후보 5개 모두 예측을 마쳤다. 입력에 MSA를 제공하지 않은 단일 서열 조건이며 confidence score와 ligand ipTM은 구조 예측 confidence이지 실험적 결합이나 친화도의 증거가 아니다.
+9. **합성 가능성 지표의 한계.** SCScore는 계산했으나 이 자료에서 SA score와 상관이 거의 없었다(Spearman ρ=−0.0018, n=573). SCScore는 합성 복잡도 계열의 학습 지표이고 SA score는 조각 기여도 기반 휴리스틱이므로 같은 속성을 측정한다고 해석하지 않는다.
+10. **활성 모델 비교의 한계.** scaffold split 독립 시험 집합은 68개 중 65개가 양성이어서 EF10=1.046은 순위 선별력을 거의 구분하지 못한다. Random Forest의 AUC 0.9026은 비교 모델과 유사했으며, 이 작은 불균형 시험 집합만으로 일반화 우위를 주장하지 않는다.
+11. **JAK 패밀리 선택성의 한계.** RCSB 직접 검색에서 확인한 JAK1 6AAH, JAK2 6AAJ, JAK3 6AAK는 모두 peficitinib 결합 JH1 구조였다. JH2 비교 구조 세트가 아니며 GNINA가 설치되지 않고 Docker Linux engine도 사용할 수 없어 GNINA 교차 도킹은 수행하지 못했다. 따라서 TYK2 JH2 후보의 JAK 선택성은 미평가다.
+12. 최종 후보 5개는 Bemis–Murcko 기준으로는 골격 5종이지만, 화학적으로는 두 계열이다. A01·A07·A09·A10은 서로 Morgan Tanimoto 0.51~0.75로 묶이고 B10만 0.13~0.19로 떨어진다. 값은 `experiment/final_selection/pairwise_tanimoto.csv`에서 읽는다. 최종 선정의 구조 다양성이 골격 수가 시사하는 것보다 좁다는 점을 적는다.
 
 ## 8. 문체
 
@@ -332,14 +342,14 @@ https://raw.githubusercontent.com/Ayoon03/deep_learning/main/
 - 도킹 설정 3종의 소요 시간이 본문에 적혀 있는지
 - 본문의 AUC·EF가 그림 2의 값과 같은지, EF 1%가 상한 66.49에 가까운 값인지
 - **아래 수치가 본문이나 표에 실제로 적혀 있는지 하나씩 찾아본다.** 하나라도 없으면 그 내용을 되살리고 다시 저장한다: `66.49`(EF 1%), `29.2`(깔때기 순서 배수), `3.693`(도킹 설정 분자당 초), `0.771`(재도킹 RMSD), `5,707`(ChEMBL에 없는 생성 골격 수), `568`(확장 트랙 최종), `2,897,819`(입력), `-5.407`(용해도 기준)
-  - 학습·평가한 활성 모델 **15개**, 그중 250만 개 전체 채점에 쓴 것은 **2개**(주 점수 JH2 혼합 분류 MLP, 보조 JH2 WT 분류 MLP)
-  - 모델 출처 구분이 표 1에 **배포 2개 / 직접 학습 15개 / 외부 도입 3개**로 적혀 있는지
+  - 기존 활성 모델 15개와 확장 Random Forest 1개를 구분하고, 250만 개 전체 채점에 쓴 기존 모델은 **2개**(주 점수 JH2 혼합 분류 MLP, 보조 JH2 WT 분류 MLP)라고 적었는지
+  - 모델 출처 구분이 표 1에 기존 모델 **배포 2개 / 직접 학습 15개 / 외부 도입 3개**와 확장 도구·모델을 구분해 적혀 있는지
 - 표가 일곱 개 모두 있는지. 분량 때문에 표를 지우지 않았는지
 - **저장한 DOCX 안에 `w:line="0"`이 하나라도 있으면 실패다.** 줄간격이 0으로 들어간 것이므로 1.0줄로 고치고 다시 저장한다. 쪽수가 20을 크게 넘으면 대개 이 문제다
 - 구조 설명의 대표 후보 두 개가 서로 다른 분자인지, 각자에게 붙인 순위 설명이 실제 순위와 맞는지
 - **구조 서술에 쓴 작용기 이름과 분자량이 `structure_features.csv`의 해당 행에 실제로 있는 값인지 한 글자씩 대조한다.** 그 파일에 없는 이름이 하나라도 있으면 지우고 다시 쓴다
 - 환경 검증(배포 `screen.py` 재현, 442개)과 수용체 준비(PDB2PQR·PROPKA, 수용체 3종, 도킹 상자 22 Å)가 본문에 있는지
-- **여섯 계열의 모델 이름과 버전이 모두 본문에 있는지**: `screen.py`, `predict.py`, JH2 활성 모델, `ADMET-AI 2.0.1`, `GNINA 1.3.3`, `REINVENT 4.8.24`. 하나라도 이름 없이 기능으로만 언급됐으면 고쳐서 다시 저장한다
+- 기존 모델과 확장 비교에 사용한 `RandomForestClassifier`, `AutoDock Vina 1.2.7`, `SCScore`, `Boltz-2 2.2.1`의 이름·버전·역할 및 각 평가 결과가 본문에 있는지
 - 본문에 `교수님`, `SKILL.md`, `스킬`, `지침`, `준수`, `빠뜨리면`, `명시된`이 남아 있지 않은지. 지시문 어투("~하지 않는다", "~와 구분한다")도 함께 찾는다
 - 그림 번호가 본문 등장 순서와 같은지. 4절 표의 순서대로 그림 1~9면 맞다. **A01 포켓이 그림 7, B10 포켓이 그림 8이며 이 순서로 나와야 한다**
 - 같은 수치가 본문·표·캡션에 두 번 이상 나오지 않는지. 특히 29.2배, DILI 백분위, 골격 수
