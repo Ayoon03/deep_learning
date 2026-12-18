@@ -1,0 +1,60 @@
+2026-12-18 22:38:18,361 INFO:main.py:265:print_splash_screen:PDB2PQR v3.8.0: biomolecular structure conversion software.
+2026-12-18 22:38:18,361 INFO:main.py:267:print_splash_screen:Please cite:  Jurrus E, et al.  Improvements to the APBS biomolecular solvation software suite.  Protein Sci 27 112-128 (2018).
+2026-12-18 22:38:18,361 INFO:main.py:267:print_splash_screen:Please cite:  Dolinsky TJ, et al.  PDB2PQR: expanding and upgrading automated preparation of biomolecular structures for molecular simulations. Nucleic Acids Res 35 W522-W525 (2007).
+2026-12-18 22:38:18,361 INFO:main.py:808:main_driver:Checking and transforming input arguments.
+2026-12-18 22:38:18,362 INFO:main.py:812:main_driver:Loading topology files.
+2026-12-18 22:38:18,433 INFO:main.py:814:main_driver:Loading molecule: C:\Users\DS\_work_deep_learning\experiment\extension\jak2_crossdock\structure\8B9E_chainA_raw.pdb
+2026-12-18 22:38:18,433 ERROR:pdb.py:2587:read_pdb:Error parsing line: invalid literal for int() with base 10: ''
+2026-12-18 22:38:18,433 ERROR:pdb.py:2588:read_pdb:<CRYST1   53.466   56.555  114.932  90.00  90.00  90.00 P 21 21 21>
+2026-12-18 22:38:18,433 ERROR:pdb.py:2589:read_pdb:Truncating remaining errors for record type:CRYST1
+2026-12-18 22:38:18,433 WARNING:io.py:511:get_molecule:Warning: C:\Users\DS\_work_deep_learning\experiment\extension\jak2_crossdock\structure\8B9E_chainA_raw.pdb is a non-standard PDB file.
+
+2026-12-18 22:38:18,433 ERROR:io.py:512:get_molecule:['CRYST1']
+2026-12-18 22:38:18,433 INFO:main.py:817:main_driver:Dropping water from structure.
+2026-12-18 22:38:18,433 INFO:main.py:819:main_driver:Setting up molecule.
+2026-12-18 22:39:38,399 INFO:main.py:265:print_splash_screen:PDB2PQR v3.8.0: biomolecular structure conversion software.
+2026-12-18 22:39:38,399 INFO:main.py:267:print_splash_screen:Please cite:  Jurrus E, et al.  Improvements to the APBS biomolecular solvation software suite.  Protein Sci 27 112-128 (2018).
+2026-12-18 22:39:38,399 INFO:main.py:267:print_splash_screen:Please cite:  Dolinsky TJ, et al.  PDB2PQR: expanding and upgrading automated preparation of biomolecular structures for molecular simulations. Nucleic Acids Res 35 W522-W525 (2007).
+2026-12-18 22:39:38,399 INFO:main.py:808:main_driver:Checking and transforming input arguments.
+2026-12-18 22:39:38,399 INFO:main.py:812:main_driver:Loading topology files.
+2026-12-18 22:39:38,424 INFO:main.py:814:main_driver:Loading molecule: C:\Users\DS\_work_deep_learning\experiment\extension\jak2_crossdock\structure\8B9H_chainA_raw.pdb
+2026-12-18 22:39:38,424 INFO:main.py:817:main_driver:Dropping water from structure.
+2026-12-18 22:39:38,424 INFO:main.py:819:main_driver:Setting up molecule.
+2026-12-18 22:41:20,544 INFO:main.py:265:print_splash_screen:PDB2PQR v3.8.0: biomolecular structure conversion software.
+2026-12-18 22:41:20,544 INFO:main.py:267:print_splash_screen:Please cite:  Jurrus E, et al.  Improvements to the APBS biomolecular solvation software suite.  Protein Sci 27 112-128 (2018).
+2026-12-18 22:41:20,544 INFO:main.py:267:print_splash_screen:Please cite:  Dolinsky TJ, et al.  PDB2PQR: expanding and upgrading automated preparation of biomolecular structures for molecular simulations. Nucleic Acids Res 35 W522-W525 (2007).
+2026-12-18 22:41:20,544 INFO:main.py:808:main_driver:Checking and transforming input arguments.
+2026-12-18 22:41:20,544 INFO:main.py:812:main_driver:Loading topology files.
+2026-12-18 22:41:20,569 INFO:main.py:814:main_driver:Loading molecule: C:\Users\DS\_work_deep_learning\experiment\extension\jak2_crossdock\structure\8B9H_chainA_raw.pdb
+2026-12-18 22:41:20,576 INFO:main.py:817:main_driver:Dropping water from structure.
+2026-12-18 22:41:20,578 INFO:main.py:819:main_driver:Setting up molecule.
+2026-12-18 22:41:20,583 INFO:main.py:451:setup_molecule:Created biomolecule object with 274 residues and 4254 atoms.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CA in MET A 600.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CB in MET A 600.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CG in MET A 600.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: SD in MET A 600.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CE in MET A 600.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: HB2 in MET A 600.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: HB3 in MET A 600.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: HG2 in MET A 600.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: HG3 in MET A 600.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: HE1 in MET A 600.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: HE2 in MET A 600.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: HE3 in MET A 600.
+2026-12-18 22:41:20,584 WARNING:main.py:467:setup_molecule:Multiple occupancies found in MET A 600. At least one of the instances is being ignored.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CA in MET A 601.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CB in MET A 601.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CG in MET A 601.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: SD in MET A 601.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CE in MET A 601.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: H in MET A 601.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: HB2 in MET A 601.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: HB3 in MET A 601.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: HG2 in MET A 601.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: HG3 in MET A 601.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: HE1 in MET A 601.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: HE2 in MET A 601.
+2026-12-18 22:41:20,584 WARNING:main.py:461:setup_molecule:Multiple occupancies found: HE3 in MET A 601.
+2026-12-18 22:41:20,584 WARNING:main.py:467:setup_molecule:Multiple occupancies found in MET A 601. At least one of the instances is being ignored.
+2026-12-18 22:41:20,584 INFO:main.py:823:main_driver:Setting termini states for biomolecule chains.
+2026-12-18 22:41:20,587 INFO:main.py:827:main_driver:Arguments specified cleaning only; skipping remaining steps.

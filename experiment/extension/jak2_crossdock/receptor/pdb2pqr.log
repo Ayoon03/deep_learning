@@ -1,0 +1,43 @@
+COMMAND: pdb2pqr --ff=AMBER --clean --keep-chain --drop-water --titration-state-method=propka --with-ph=7.4 --pdb-output C:\Users\DS\_work_deep_learning\experiment\extension\jak2_crossdock\receptor\8B9H_chainA_pH7.4.pdb C:\Users\DS\_work_deep_learning\experiment\extension\jak2_crossdock\structure\8B9H_chainA_raw.pdb C:\Users\DS\_work_deep_learning\experiment\extension\jak2_crossdock\receptor\8B9H_chainA_pH7.4.pqr
+
+STDOUT:
+
+STDERR:
+INFO:PDB2PQR v3.8.0: biomolecular structure conversion software.
+INFO:Please cite:  Jurrus E, et al.  Improvements to the APBS biomolecular solvation software suite.  Protein Sci 27 112-128 (2018).
+INFO:Please cite:  Dolinsky TJ, et al.  PDB2PQR: expanding and upgrading automated preparation of biomolecular structures for molecular simulations. Nucleic Acids Res 35 W522-W525 (2007).
+INFO:Checking and transforming input arguments.
+INFO:Loading topology files.
+INFO:Loading molecule: C:\Users\DS\_work_deep_learning\experiment\extension\jak2_crossdock\structure\8B9H_chainA_raw.pdb
+INFO:Dropping water from structure.
+INFO:Setting up molecule.
+INFO:Created biomolecule object with 274 residues and 4254 atoms.
+WARNING:Multiple occupancies found: CA in MET A 600.
+WARNING:Multiple occupancies found: CB in MET A 600.
+WARNING:Multiple occupancies found: CG in MET A 600.
+WARNING:Multiple occupancies found: SD in MET A 600.
+WARNING:Multiple occupancies found: CE in MET A 600.
+WARNING:Multiple occupancies found: HB2 in MET A 600.
+WARNING:Multiple occupancies found: HB3 in MET A 600.
+WARNING:Multiple occupancies found: HG2 in MET A 600.
+WARNING:Multiple occupancies found: HG3 in MET A 600.
+WARNING:Multiple occupancies found: HE1 in MET A 600.
+WARNING:Multiple occupancies found: HE2 in MET A 600.
+WARNING:Multiple occupancies found: HE3 in MET A 600.
+WARNING:Multiple occupancies found in MET A 600. At least one of the instances is being ignored.
+WARNING:Multiple occupancies found: CA in MET A 601.
+WARNING:Multiple occupancies found: CB in MET A 601.
+WARNING:Multiple occupancies found: CG in MET A 601.
+WARNING:Multiple occupancies found: SD in MET A 601.
+WARNING:Multiple occupancies found: CE in MET A 601.
+WARNING:Multiple occupancies found: H in MET A 601.
+WARNING:Multiple occupancies found: HB2 in MET A 601.
+WARNING:Multiple occupancies found: HB3 in MET A 601.
+WARNING:Multiple occupancies found: HG2 in MET A 601.
+WARNING:Multiple occupancies found: HG3 in MET A 601.
+WARNING:Multiple occupancies found: HE1 in MET A 601.
+WARNING:Multiple occupancies found: HE2 in MET A 601.
+WARNING:Multiple occupancies found: HE3 in MET A 601.
+WARNING:Multiple occupancies found in MET A 601. At least one of the instances is being ignored.
+INFO:Setting termini states for biomolecule chains.
+INFO:Arguments specified cleaning only; skipping remaining steps.

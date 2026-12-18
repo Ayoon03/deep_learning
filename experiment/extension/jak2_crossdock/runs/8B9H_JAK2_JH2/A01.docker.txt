@@ -1,0 +1,53 @@
+COMMAND: docker run --rm --gpus all --cpus 8 --mount type=bind,source=C:\Users\DS\_work_deep_learning,target=/work --workdir /work gnina/gnina:v1.3.3 gnina --receptor /work/experiment/extension/jak2_crossdock/receptor/8B9H_chainA_pH7.4.pdb --ligand /work/experiment/extension/jak2_crossdock/inputs/A01.sdf --config /work/experiment/extension/jak2_crossdock/box_jak2_jh2.txt --seed 20261130 --num_modes 9 --cpu 8 --exhaustiveness 16 --scoring vina --cnn_scoring rescore --pose_sort_order CNNscore --out /work/experiment/extension/jak2_crossdock/runs/8B9H_JAK2_JH2/A01.sdf --log /work/experiment/extension/jak2_crossdock/runs/8B9H_JAK2_JH2/A01.log
+
+STDOUT:
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.6.0
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+              _             
+             (_)            
+   __ _ _ __  _ _ __   __ _ 
+  / _` | '_ \| | '_ \ / _` |
+ | (_| | | | | | | | | (_| |
+  \__, |_| |_|_|_| |_|\__,_|
+   __/ |                    
+  |___/                     
+
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+gnina is based on smina and AutoDock Vina.
+Please cite appropriately.
+
+Commandline: gnina --receptor /work/experiment/extension/jak2_crossdock/receptor/8B9H_chainA_pH7.4.pdb --ligand /work/experiment/extension/jak2_crossdock/inputs/A01.sdf --config /work/experiment/extension/jak2_crossdock/box_jak2_jh2.txt --seed 20261130 --num_modes 9 --cpu 8 --exhaustiveness 16 --scoring vina --cnn_scoring rescore --pose_sort_order CNNscore --out /work/experiment/extension/jak2_crossdock/runs/8B9H_JAK2_JH2/A01.sdf --log /work/experiment/extension/jak2_crossdock/runs/8B9H_JAK2_JH2/A01.log
+Using random seed: 20261130
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+A01 | pose 0 | initial pose not within box
+
+mode |  affinity  |  intramol  |    CNN     |   CNN
+     | (kcal/mol) | (kcal/mol) | pose score | affinity
+-----+------------+------------+------------+----------
+    1       -8.69       -1.48       0.7827      7.095
+    2       -9.59       -0.87       0.7662      7.134
+    3       -8.59       -1.08       0.7408      7.159
+    4       -9.74       -0.54       0.6496      7.124
+    5       -8.37       -1.39       0.6150      6.799
+    6       -9.39       -0.37       0.6021      6.949
+    7       -8.13       -0.64       0.4781      6.890
+    8       -8.06       -1.02       0.4495      6.650
+    9       -9.63        0.26       0.3454      6.706
+
+STDERR:
