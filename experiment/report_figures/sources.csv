@@ -11,3 +11,5 @@ funnel_order_comparison.png,experiment/admet_ai_full/funnel_comparison.json,leve
 generated_chemical_space.png,experiment/reinvent4_expansion/analysis/scaffold_summary.csv,population; distinct_scaffolds_including_acyclic_bucket,6
 generated_chemical_space.png,experiment/reinvent4_expansion/final_filter/passed_candidates_report.csv,bm_scaffold_recomputed (unique count),568
 generated_chemical_space.png,experiment/reinvent4_expansion/final_filter/original_final_5_scaffold_context.csv,bemis_murcko_scaffold (unique count),5
+morgan_vs_pharm2d.png,experiment/ligand_based/pharm2d/evaluation_4521_similarity.csv,record_key; label; morgan_max_tc_train312; pharm2d_max_tc_train312; is_final_candidate,4521
+morgan_vs_pharm2d.png,experiment/ligand_based/pharm2d/candidate_similarity_for_scatter.csv,candidate_label; morgan_max_tc_train312; pharm2d_max_tc_train312,5
