@@ -1,0 +1,66 @@
+{
+  "model": "Chemprop D-MPNN",
+  "chemprop_version": "2.3.1",
+  "torch_version": "2.12.0+cu126",
+  "cuda_version": "12.6",
+  "gpu": "NVIDIA GeForce RTX 4060",
+  "device": "cuda:0",
+  "training_rows_total": 4947,
+  "training_positives_total": 447,
+  "training_background_total": 4500,
+  "split_counts": {
+    "test": 743,
+    "train": 3462,
+    "validation": 742
+  },
+  "split_positive_counts": {
+    "test": 68,
+    "train": 312,
+    "validation": 67
+  },
+  "split_reused": "experiment/activity_model/enhancement/jh2_mixed_classifier.csv; original jh2_scaffold_split.csv for active molecule folds; no new split generated",
+  "common_evaluation": {
+    "n": 4521,
+    "positives": 68,
+    "assumed_negatives": 4453,
+    "ROC_AUC": 0.99419096181028,
+    "average_precision": 0.8829112129937047,
+    "EF_1pct": {
+      "value": 63.530392156862746,
+      "selected_n": 45,
+      "expected_positive_hits": 43.0,
+      "recall": 0.6323529411764706,
+      "cutoff_score": 0.9946859,
+      "tied_at_cutoff": 1,
+      "tie_policy": "uniform expected hits",
+      "theoretical_ceiling": 66.5,
+      "ceiling_fraction": 0.955344242960342
+    },
+    "EF_5pct": {
+      "value": 19.121876626756897,
+      "selected_n": 226,
+      "expected_positive_hits": 65.0,
+      "recall": 0.9558823529411765,
+      "cutoff_score": 0.008787914,
+      "tied_at_cutoff": 1,
+      "tie_policy": "uniform expected hits",
+      "theoretical_ceiling": 20.0,
+      "ceiling_fraction": 0.9560938313378449
+    }
+  },
+  "training_wall_seconds": 24.88795920000007,
+  "prediction_wall_seconds": 10.346596499999805,
+  "total_wall_seconds": 35.27213810000012,
+  "input_sha256": {
+    "experiment\\activity_model\\enhancement\\jh2_mixed_classifier.csv": "89e386b444dd6ce9f22fc07d4175afceaf14b76dfb7ca0ff5fd597e708175e0b",
+    "experiment\\activity_model\\jh2_scaffold_split.csv": "d2a6a062ed32cb0f8ae28156a11bc4a838b2f48c01bce29571288fbc4314d8a9",
+    "experiment\\activity_model\\enhancement\\strict_classifier_external_scores.csv": "5a6cf9be29b34b81ba6d177a0e8194115dca9d58e9f5fad797c2c514e6e8101b"
+  },
+  "checkpoint": "experiment\\ligand_based\\chemprop\\model\\model_0\\checkpoints\\best-epoch=71-train_loss=0.01-v1.ckpt",
+  "notes": [
+    "Classifier labels denote measured JH2 BindingDB actives versus untested random ChEMBL background; output is a model score, not calibrated activity probability.",
+    "Table-compatible EF uses floor(N*f) top fractions and uniform expected-hit tie handling, matching the supplied EF ceilings of 66.5 and 20.0."
+  ],
+  "pytorch_seed": 20261219,
+  "rdkit_version_for_data_featurization": "2026.09.2"
+}

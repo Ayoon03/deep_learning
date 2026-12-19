@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-12-19T08:24:09.990861+00:00",
+  "seed": 20261219,
+  "input_sha256": {
+    "experiment\\final_selection\\final_candidates_5.csv": "b58b28aa1d9c739c1f41a3f27e5767b3981cc1fbfa0b21cae51290c9562852a2",
+    "experiment\\activity_model\\jh2_scaffold_split.csv": "d2a6a062ed32cb0f8ae28156a11bc4a838b2f48c01bce29571288fbc4314d8a9",
+    "experiment\\activity_model\\enhancement\\strict_classifier_external_scores.csv": "5a6cf9be29b34b81ba6d177a0e8194115dca9d58e9f5fad797c2c514e6e8101b",
+    "experiment\\ligand_based\\reference\\ZSB_ideal.sdf": "492045619b80238dfc7195fd0d102af6bfbba165a17f0df204719dd1b835308f",
+    "experiment\\receptor\\8S9A_ZSB_A901.sdf": "84fd5e8e37ee78b25cd42c6031bf2eefef5f6fe1988dfb16e4782e2f14fc5017",
+    "experiment\\activity_model\\molecule_medians.csv": "11766325b1de0f32c2555745f77b79521d50d97aca333c4b47539ae753a2e950",
+    "experiment\\sources\\8S9A.pdb": "991e3904d3b144e3650c8d86339684f3a7a879a1ceaee1619101cb985b54ad95"
+  },
+  "method": "RDKit GetUSRCAT/GetUSRScore; maximum across ETKDGv3 conformers optimized with MMFF94; RMSD pruning 0.5 A; CCD-defined ZSB reference.",
+  "failed_molecules": [],
+  "rdkit_version": "2026.09.2"
+}

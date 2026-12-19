@@ -1,0 +1,1122 @@
+{
+  "created_utc": "2026-12-19T08:17:16.345260+00:00",
+  "rdkit_version": "2026.09.2",
+  "seed": 20261219,
+  "method": "ETKDGv3; 50 requested conformers; RMSD pruning 0.5 A; one thread; MMFF94; maxIters=2000; only converged conformers may enter score calculation.",
+  "input_sha256": {
+    "experiment\\final_selection\\final_candidates_5.csv": "b58b28aa1d9c739c1f41a3f27e5767b3981cc1fbfa0b21cae51290c9562852a2",
+    "experiment\\ligand_based\\reference\\CHEMBL4435170.json": "fd01707a6253c0f437ef64a31f188922c8f7844414fadca8001cf5f36c238990"
+  },
+  "molecules": [
+    {
+      "molecule": "A01",
+      "requested": 50,
+      "rmsd_pruned_embedded": 50,
+      "converged": 50,
+      "max_iterations_reached": 0,
+      "parameter_unavailable": 0,
+      "failed_molecule": false,
+      "per_conformer_status": [
+        {
+          "conf_id": 0,
+          "status": "converged"
+        },
+        {
+          "conf_id": 1,
+          "status": "converged"
+        },
+        {
+          "conf_id": 2,
+          "status": "converged"
+        },
+        {
+          "conf_id": 3,
+          "status": "converged"
+        },
+        {
+          "conf_id": 4,
+          "status": "converged"
+        },
+        {
+          "conf_id": 5,
+          "status": "converged"
+        },
+        {
+          "conf_id": 6,
+          "status": "converged"
+        },
+        {
+          "conf_id": 7,
+          "status": "converged"
+        },
+        {
+          "conf_id": 8,
+          "status": "converged"
+        },
+        {
+          "conf_id": 9,
+          "status": "converged"
+        },
+        {
+          "conf_id": 10,
+          "status": "converged"
+        },
+        {
+          "conf_id": 11,
+          "status": "converged"
+        },
+        {
+          "conf_id": 12,
+          "status": "converged"
+        },
+        {
+          "conf_id": 13,
+          "status": "converged"
+        },
+        {
+          "conf_id": 14,
+          "status": "converged"
+        },
+        {
+          "conf_id": 15,
+          "status": "converged"
+        },
+        {
+          "conf_id": 16,
+          "status": "converged"
+        },
+        {
+          "conf_id": 17,
+          "status": "converged"
+        },
+        {
+          "conf_id": 18,
+          "status": "converged"
+        },
+        {
+          "conf_id": 19,
+          "status": "converged"
+        },
+        {
+          "conf_id": 20,
+          "status": "converged"
+        },
+        {
+          "conf_id": 21,
+          "status": "converged"
+        },
+        {
+          "conf_id": 22,
+          "status": "converged"
+        },
+        {
+          "conf_id": 23,
+          "status": "converged"
+        },
+        {
+          "conf_id": 24,
+          "status": "converged"
+        },
+        {
+          "conf_id": 25,
+          "status": "converged"
+        },
+        {
+          "conf_id": 26,
+          "status": "converged"
+        },
+        {
+          "conf_id": 27,
+          "status": "converged"
+        },
+        {
+          "conf_id": 28,
+          "status": "converged"
+        },
+        {
+          "conf_id": 29,
+          "status": "converged"
+        },
+        {
+          "conf_id": 30,
+          "status": "converged"
+        },
+        {
+          "conf_id": 31,
+          "status": "converged"
+        },
+        {
+          "conf_id": 32,
+          "status": "converged"
+        },
+        {
+          "conf_id": 33,
+          "status": "converged"
+        },
+        {
+          "conf_id": 34,
+          "status": "converged"
+        },
+        {
+          "conf_id": 35,
+          "status": "converged"
+        },
+        {
+          "conf_id": 36,
+          "status": "converged"
+        },
+        {
+          "conf_id": 37,
+          "status": "converged"
+        },
+        {
+          "conf_id": 38,
+          "status": "converged"
+        },
+        {
+          "conf_id": 39,
+          "status": "converged"
+        },
+        {
+          "conf_id": 40,
+          "status": "converged"
+        },
+        {
+          "conf_id": 41,
+          "status": "converged"
+        },
+        {
+          "conf_id": 42,
+          "status": "converged"
+        },
+        {
+          "conf_id": 43,
+          "status": "converged"
+        },
+        {
+          "conf_id": 44,
+          "status": "converged"
+        },
+        {
+          "conf_id": 45,
+          "status": "converged"
+        },
+        {
+          "conf_id": 46,
+          "status": "converged"
+        },
+        {
+          "conf_id": 47,
+          "status": "converged"
+        },
+        {
+          "conf_id": 48,
+          "status": "converged"
+        },
+        {
+          "conf_id": 49,
+          "status": "converged"
+        }
+      ]
+    },
+    {
+      "molecule": "A07",
+      "requested": 50,
+      "rmsd_pruned_embedded": 39,
+      "converged": 39,
+      "max_iterations_reached": 0,
+      "parameter_unavailable": 0,
+      "failed_molecule": false,
+      "per_conformer_status": [
+        {
+          "conf_id": 0,
+          "status": "converged"
+        },
+        {
+          "conf_id": 1,
+          "status": "converged"
+        },
+        {
+          "conf_id": 2,
+          "status": "converged"
+        },
+        {
+          "conf_id": 3,
+          "status": "converged"
+        },
+        {
+          "conf_id": 4,
+          "status": "converged"
+        },
+        {
+          "conf_id": 5,
+          "status": "converged"
+        },
+        {
+          "conf_id": 6,
+          "status": "converged"
+        },
+        {
+          "conf_id": 7,
+          "status": "converged"
+        },
+        {
+          "conf_id": 8,
+          "status": "converged"
+        },
+        {
+          "conf_id": 9,
+          "status": "converged"
+        },
+        {
+          "conf_id": 10,
+          "status": "converged"
+        },
+        {
+          "conf_id": 11,
+          "status": "converged"
+        },
+        {
+          "conf_id": 12,
+          "status": "converged"
+        },
+        {
+          "conf_id": 13,
+          "status": "converged"
+        },
+        {
+          "conf_id": 14,
+          "status": "converged"
+        },
+        {
+          "conf_id": 15,
+          "status": "converged"
+        },
+        {
+          "conf_id": 16,
+          "status": "converged"
+        },
+        {
+          "conf_id": 17,
+          "status": "converged"
+        },
+        {
+          "conf_id": 18,
+          "status": "converged"
+        },
+        {
+          "conf_id": 19,
+          "status": "converged"
+        },
+        {
+          "conf_id": 20,
+          "status": "converged"
+        },
+        {
+          "conf_id": 21,
+          "status": "converged"
+        },
+        {
+          "conf_id": 22,
+          "status": "converged"
+        },
+        {
+          "conf_id": 23,
+          "status": "converged"
+        },
+        {
+          "conf_id": 24,
+          "status": "converged"
+        },
+        {
+          "conf_id": 25,
+          "status": "converged"
+        },
+        {
+          "conf_id": 26,
+          "status": "converged"
+        },
+        {
+          "conf_id": 27,
+          "status": "converged"
+        },
+        {
+          "conf_id": 28,
+          "status": "converged"
+        },
+        {
+          "conf_id": 29,
+          "status": "converged"
+        },
+        {
+          "conf_id": 30,
+          "status": "converged"
+        },
+        {
+          "conf_id": 31,
+          "status": "converged"
+        },
+        {
+          "conf_id": 32,
+          "status": "converged"
+        },
+        {
+          "conf_id": 33,
+          "status": "converged"
+        },
+        {
+          "conf_id": 34,
+          "status": "converged"
+        },
+        {
+          "conf_id": 35,
+          "status": "converged"
+        },
+        {
+          "conf_id": 36,
+          "status": "converged"
+        },
+        {
+          "conf_id": 37,
+          "status": "converged"
+        },
+        {
+          "conf_id": 38,
+          "status": "converged"
+        }
+      ]
+    },
+    {
+      "molecule": "A09",
+      "requested": 50,
+      "rmsd_pruned_embedded": 49,
+      "converged": 49,
+      "max_iterations_reached": 0,
+      "parameter_unavailable": 0,
+      "failed_molecule": false,
+      "per_conformer_status": [
+        {
+          "conf_id": 0,
+          "status": "converged"
+        },
+        {
+          "conf_id": 1,
+          "status": "converged"
+        },
+        {
+          "conf_id": 2,
+          "status": "converged"
+        },
+        {
+          "conf_id": 3,
+          "status": "converged"
+        },
+        {
+          "conf_id": 4,
+          "status": "converged"
+        },
+        {
+          "conf_id": 5,
+          "status": "converged"
+        },
+        {
+          "conf_id": 6,
+          "status": "converged"
+        },
+        {
+          "conf_id": 7,
+          "status": "converged"
+        },
+        {
+          "conf_id": 8,
+          "status": "converged"
+        },
+        {
+          "conf_id": 9,
+          "status": "converged"
+        },
+        {
+          "conf_id": 10,
+          "status": "converged"
+        },
+        {
+          "conf_id": 11,
+          "status": "converged"
+        },
+        {
+          "conf_id": 12,
+          "status": "converged"
+        },
+        {
+          "conf_id": 13,
+          "status": "converged"
+        },
+        {
+          "conf_id": 14,
+          "status": "converged"
+        },
+        {
+          "conf_id": 15,
+          "status": "converged"
+        },
+        {
+          "conf_id": 16,
+          "status": "converged"
+        },
+        {
+          "conf_id": 17,
+          "status": "converged"
+        },
+        {
+          "conf_id": 18,
+          "status": "converged"
+        },
+        {
+          "conf_id": 19,
+          "status": "converged"
+        },
+        {
+          "conf_id": 20,
+          "status": "converged"
+        },
+        {
+          "conf_id": 21,
+          "status": "converged"
+        },
+        {
+          "conf_id": 22,
+          "status": "converged"
+        },
+        {
+          "conf_id": 23,
+          "status": "converged"
+        },
+        {
+          "conf_id": 24,
+          "status": "converged"
+        },
+        {
+          "conf_id": 25,
+          "status": "converged"
+        },
+        {
+          "conf_id": 26,
+          "status": "converged"
+        },
+        {
+          "conf_id": 27,
+          "status": "converged"
+        },
+        {
+          "conf_id": 28,
+          "status": "converged"
+        },
+        {
+          "conf_id": 29,
+          "status": "converged"
+        },
+        {
+          "conf_id": 30,
+          "status": "converged"
+        },
+        {
+          "conf_id": 31,
+          "status": "converged"
+        },
+        {
+          "conf_id": 32,
+          "status": "converged"
+        },
+        {
+          "conf_id": 33,
+          "status": "converged"
+        },
+        {
+          "conf_id": 34,
+          "status": "converged"
+        },
+        {
+          "conf_id": 35,
+          "status": "converged"
+        },
+        {
+          "conf_id": 36,
+          "status": "converged"
+        },
+        {
+          "conf_id": 37,
+          "status": "converged"
+        },
+        {
+          "conf_id": 38,
+          "status": "converged"
+        },
+        {
+          "conf_id": 39,
+          "status": "converged"
+        },
+        {
+          "conf_id": 40,
+          "status": "converged"
+        },
+        {
+          "conf_id": 41,
+          "status": "converged"
+        },
+        {
+          "conf_id": 42,
+          "status": "converged"
+        },
+        {
+          "conf_id": 43,
+          "status": "converged"
+        },
+        {
+          "conf_id": 44,
+          "status": "converged"
+        },
+        {
+          "conf_id": 45,
+          "status": "converged"
+        },
+        {
+          "conf_id": 46,
+          "status": "converged"
+        },
+        {
+          "conf_id": 47,
+          "status": "converged"
+        },
+        {
+          "conf_id": 48,
+          "status": "converged"
+        }
+      ]
+    },
+    {
+      "molecule": "A10",
+      "requested": 50,
+      "rmsd_pruned_embedded": 48,
+      "converged": 48,
+      "max_iterations_reached": 0,
+      "parameter_unavailable": 0,
+      "failed_molecule": false,
+      "per_conformer_status": [
+        {
+          "conf_id": 0,
+          "status": "converged"
+        },
+        {
+          "conf_id": 1,
+          "status": "converged"
+        },
+        {
+          "conf_id": 2,
+          "status": "converged"
+        },
+        {
+          "conf_id": 3,
+          "status": "converged"
+        },
+        {
+          "conf_id": 4,
+          "status": "converged"
+        },
+        {
+          "conf_id": 5,
+          "status": "converged"
+        },
+        {
+          "conf_id": 6,
+          "status": "converged"
+        },
+        {
+          "conf_id": 7,
+          "status": "converged"
+        },
+        {
+          "conf_id": 8,
+          "status": "converged"
+        },
+        {
+          "conf_id": 9,
+          "status": "converged"
+        },
+        {
+          "conf_id": 10,
+          "status": "converged"
+        },
+        {
+          "conf_id": 11,
+          "status": "converged"
+        },
+        {
+          "conf_id": 12,
+          "status": "converged"
+        },
+        {
+          "conf_id": 13,
+          "status": "converged"
+        },
+        {
+          "conf_id": 14,
+          "status": "converged"
+        },
+        {
+          "conf_id": 15,
+          "status": "converged"
+        },
+        {
+          "conf_id": 16,
+          "status": "converged"
+        },
+        {
+          "conf_id": 17,
+          "status": "converged"
+        },
+        {
+          "conf_id": 18,
+          "status": "converged"
+        },
+        {
+          "conf_id": 19,
+          "status": "converged"
+        },
+        {
+          "conf_id": 20,
+          "status": "converged"
+        },
+        {
+          "conf_id": 21,
+          "status": "converged"
+        },
+        {
+          "conf_id": 22,
+          "status": "converged"
+        },
+        {
+          "conf_id": 23,
+          "status": "converged"
+        },
+        {
+          "conf_id": 24,
+          "status": "converged"
+        },
+        {
+          "conf_id": 25,
+          "status": "converged"
+        },
+        {
+          "conf_id": 26,
+          "status": "converged"
+        },
+        {
+          "conf_id": 27,
+          "status": "converged"
+        },
+        {
+          "conf_id": 28,
+          "status": "converged"
+        },
+        {
+          "conf_id": 29,
+          "status": "converged"
+        },
+        {
+          "conf_id": 30,
+          "status": "converged"
+        },
+        {
+          "conf_id": 31,
+          "status": "converged"
+        },
+        {
+          "conf_id": 32,
+          "status": "converged"
+        },
+        {
+          "conf_id": 33,
+          "status": "converged"
+        },
+        {
+          "conf_id": 34,
+          "status": "converged"
+        },
+        {
+          "conf_id": 35,
+          "status": "converged"
+        },
+        {
+          "conf_id": 36,
+          "status": "converged"
+        },
+        {
+          "conf_id": 37,
+          "status": "converged"
+        },
+        {
+          "conf_id": 38,
+          "status": "converged"
+        },
+        {
+          "conf_id": 39,
+          "status": "converged"
+        },
+        {
+          "conf_id": 40,
+          "status": "converged"
+        },
+        {
+          "conf_id": 41,
+          "status": "converged"
+        },
+        {
+          "conf_id": 42,
+          "status": "converged"
+        },
+        {
+          "conf_id": 43,
+          "status": "converged"
+        },
+        {
+          "conf_id": 44,
+          "status": "converged"
+        },
+        {
+          "conf_id": 45,
+          "status": "converged"
+        },
+        {
+          "conf_id": 46,
+          "status": "converged"
+        },
+        {
+          "conf_id": 47,
+          "status": "converged"
+        }
+      ]
+    },
+    {
+      "molecule": "B10",
+      "requested": 50,
+      "rmsd_pruned_embedded": 43,
+      "converged": 43,
+      "max_iterations_reached": 0,
+      "parameter_unavailable": 0,
+      "failed_molecule": false,
+      "per_conformer_status": [
+        {
+          "conf_id": 0,
+          "status": "converged"
+        },
+        {
+          "conf_id": 1,
+          "status": "converged"
+        },
+        {
+          "conf_id": 2,
+          "status": "converged"
+        },
+        {
+          "conf_id": 3,
+          "status": "converged"
+        },
+        {
+          "conf_id": 4,
+          "status": "converged"
+        },
+        {
+          "conf_id": 5,
+          "status": "converged"
+        },
+        {
+          "conf_id": 6,
+          "status": "converged"
+        },
+        {
+          "conf_id": 7,
+          "status": "converged"
+        },
+        {
+          "conf_id": 8,
+          "status": "converged"
+        },
+        {
+          "conf_id": 9,
+          "status": "converged"
+        },
+        {
+          "conf_id": 10,
+          "status": "converged"
+        },
+        {
+          "conf_id": 11,
+          "status": "converged"
+        },
+        {
+          "conf_id": 12,
+          "status": "converged"
+        },
+        {
+          "conf_id": 13,
+          "status": "converged"
+        },
+        {
+          "conf_id": 14,
+          "status": "converged"
+        },
+        {
+          "conf_id": 15,
+          "status": "converged"
+        },
+        {
+          "conf_id": 16,
+          "status": "converged"
+        },
+        {
+          "conf_id": 17,
+          "status": "converged"
+        },
+        {
+          "conf_id": 18,
+          "status": "converged"
+        },
+        {
+          "conf_id": 19,
+          "status": "converged"
+        },
+        {
+          "conf_id": 20,
+          "status": "converged"
+        },
+        {
+          "conf_id": 21,
+          "status": "converged"
+        },
+        {
+          "conf_id": 22,
+          "status": "converged"
+        },
+        {
+          "conf_id": 23,
+          "status": "converged"
+        },
+        {
+          "conf_id": 24,
+          "status": "converged"
+        },
+        {
+          "conf_id": 25,
+          "status": "converged"
+        },
+        {
+          "conf_id": 26,
+          "status": "converged"
+        },
+        {
+          "conf_id": 27,
+          "status": "converged"
+        },
+        {
+          "conf_id": 28,
+          "status": "converged"
+        },
+        {
+          "conf_id": 29,
+          "status": "converged"
+        },
+        {
+          "conf_id": 30,
+          "status": "converged"
+        },
+        {
+          "conf_id": 31,
+          "status": "converged"
+        },
+        {
+          "conf_id": 32,
+          "status": "converged"
+        },
+        {
+          "conf_id": 33,
+          "status": "converged"
+        },
+        {
+          "conf_id": 34,
+          "status": "converged"
+        },
+        {
+          "conf_id": 35,
+          "status": "converged"
+        },
+        {
+          "conf_id": 36,
+          "status": "converged"
+        },
+        {
+          "conf_id": 37,
+          "status": "converged"
+        },
+        {
+          "conf_id": 38,
+          "status": "converged"
+        },
+        {
+          "conf_id": 39,
+          "status": "converged"
+        },
+        {
+          "conf_id": 40,
+          "status": "converged"
+        },
+        {
+          "conf_id": 41,
+          "status": "converged"
+        },
+        {
+          "conf_id": 42,
+          "status": "converged"
+        }
+      ]
+    },
+    {
+      "molecule": "deucravacitinib",
+      "requested": 50,
+      "rmsd_pruned_embedded": 32,
+      "converged": 32,
+      "max_iterations_reached": 0,
+      "parameter_unavailable": 0,
+      "failed_molecule": false,
+      "per_conformer_status": [
+        {
+          "conf_id": 0,
+          "status": "converged"
+        },
+        {
+          "conf_id": 1,
+          "status": "converged"
+        },
+        {
+          "conf_id": 2,
+          "status": "converged"
+        },
+        {
+          "conf_id": 3,
+          "status": "converged"
+        },
+        {
+          "conf_id": 4,
+          "status": "converged"
+        },
+        {
+          "conf_id": 5,
+          "status": "converged"
+        },
+        {
+          "conf_id": 6,
+          "status": "converged"
+        },
+        {
+          "conf_id": 7,
+          "status": "converged"
+        },
+        {
+          "conf_id": 8,
+          "status": "converged"
+        },
+        {
+          "conf_id": 9,
+          "status": "converged"
+        },
+        {
+          "conf_id": 10,
+          "status": "converged"
+        },
+        {
+          "conf_id": 11,
+          "status": "converged"
+        },
+        {
+          "conf_id": 12,
+          "status": "converged"
+        },
+        {
+          "conf_id": 13,
+          "status": "converged"
+        },
+        {
+          "conf_id": 14,
+          "status": "converged"
+        },
+        {
+          "conf_id": 15,
+          "status": "converged"
+        },
+        {
+          "conf_id": 16,
+          "status": "converged"
+        },
+        {
+          "conf_id": 17,
+          "status": "converged"
+        },
+        {
+          "conf_id": 18,
+          "status": "converged"
+        },
+        {
+          "conf_id": 19,
+          "status": "converged"
+        },
+        {
+          "conf_id": 20,
+          "status": "converged"
+        },
+        {
+          "conf_id": 21,
+          "status": "converged"
+        },
+        {
+          "conf_id": 22,
+          "status": "converged"
+        },
+        {
+          "conf_id": 23,
+          "status": "converged"
+        },
+        {
+          "conf_id": 24,
+          "status": "converged"
+        },
+        {
+          "conf_id": 25,
+          "status": "converged"
+        },
+        {
+          "conf_id": 26,
+          "status": "converged"
+        },
+        {
+          "conf_id": 27,
+          "status": "converged"
+        },
+        {
+          "conf_id": 28,
+          "status": "converged"
+        },
+        {
+          "conf_id": 29,
+          "status": "converged"
+        },
+        {
+          "conf_id": 30,
+          "status": "converged"
+        },
+        {
+          "conf_id": 31,
+          "status": "converged"
+        }
+      ]
+    }
+  ]
+}

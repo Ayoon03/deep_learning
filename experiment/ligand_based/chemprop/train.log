@@ -1,0 +1,113 @@
+W1219 16:55:36.084000 9564 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+2026-12-19T16:55:36 - INFO:chemprop.cli.main - Running in mode 'train' with args: {'smiles_columns': ['model_smiles'], 'reaction_columns': None, 'no_header_row': False, 'num_workers': 0, 'batch_size': 128, 'accelerator': 'gpu', 'devices': '1', 'rxn_mode': 'REAC_DIFF', 'multi_hot_atom_featurizer_mode': 'V2', 'keep_h': False, 'add_h': False, 'ignore_stereo': False, 'reorder_atoms': False, 'molecule_featurizers': None, 'descriptors_path': None, 'descriptors_columns': None, 'no_descriptor_scaling': False, 'no_atom_feature_scaling': False, 'no_atom_descriptor_scaling': False, 'no_bond_feature_scaling': False, 'no_bond_descriptor_scaling': False, 'atom_features_path': None, 'atom_descriptors_path': None, 'bond_features_path': None, 'bond_descriptors_path': None, 'constraints_path': None, 'constraints_to_targets': None, 'use_cuikmolmaker_featurization': False, 'config_path': None, 'data_path': [WindowsPath('C:/Users/DS/deep-learning/final/experiment/ligand_based/chemprop/training_4947_reused_split.csv')], 'output_dir': WindowsPath('C:/Users/DS/deep-learning/final/experiment/ligand_based/chemprop/model'), 'remove_checkpoints': False, 'checkpoint': None, 'freeze_encoder': False, 'model_frzn': None, 'frzn_ffn_layers': 0, 'from_foundation': None, 'ensemble_size': 1, 'message_hidden_dim': [300], 'message_bias': False, 'depth': [3], 'undirected': False, 'dropout': 0.1, 'mpn_shared': False, 'aggregation': 'norm', 'aggregation_norm': 100, 'atom_messages': False, 'activation': 'RELU', 'activation_args': None, 'ffn_hidden_dim': [300], 'ffn_num_layers': 2, 'batch_norm': False, 'multiclass_num_classes': 3, 'atom_task_weights': None, 'atom_ffn_hidden_dim': [300], 'atom_ffn_num_layers': 1, 'atom_multiclass_num_classes': 3, 'bond_task_weights': None, 'bond_ffn_hidden_dim': [300], 'bond_ffn_num_layers': 1, 'bond_multiclass_num_classes': 3, 'atom_constrainer_ffn_hidden_dim': [300], 'atom_constrainer_ffn_num_layers': 1, 'bond_constrainer_ffn_hidden_dim': [300], 'bond_constrainer_ffn_num_layers': 1, 'weight_column': None, 'target_columns': ['label'], 'mol_target_columns': None, 'atom_target_columns': None, 'bond_target_columns': None, 'ignore_columns': None, 'no_cache': False, 'splits_column': 'split', 'task_type': 'classification', 'loss_function': None, 'v_kl': 0.0, 'eps': 1e-08, 'alpha': 0.1, 'metrics': None, 'tracking_metric': 'val_loss', 'show_individual_scores': False, 'task_weights': None, 'warmup_epochs': 2, 'init_lr': 0.0001, 'max_lr': 0.001, 'final_lr': 0.0001, 'epochs': 100, 'patience': 15, 'min_delta': 0.0, 'grad_clip': None, 'class_balance': True, 'split': 'RANDOM', 'split_sizes': [0.8, 0.1, 0.1], 'split_key_molecule': 0, 'num_replicates': 1, 'num_folds': None, 'save_smiles_splits': False, 'save_data_splits': False, 'splits_file': None, 'data_seed': 0, 'pytorch_seed': 20261219}
+2026-12-19T16:55:36 - INFO:chemprop.cli.train - Pulling data from file(s): [WindowsPath('C:/Users/DS/deep-learning/final/experiment/ligand_based/chemprop/training_4947_reused_split.csv')]
+2026-12-19T16:55:36 - INFO:chemprop.cli.train - train/val/test split_0 sizes: [3462, 0, 743]
+2026-12-19T16:55:36 - INFO:chemprop.cli.train - 
+   Summary of Training Data    
+┌───────┬─────────────────────┐
+│ Class │ Count/Percent label │
+├───────┼─────────────────────┤
+│   0.0 │            3150/91% │
+│   1.0 │              312/9% │
+│   NaN │                0/0% │
+│ Total │         3462/100.0% │
+└───────┴─────────────────────┘
+
+2026-12-19T16:55:36 - INFO:chemprop.cli.train - 
+Validation set is empty.
+2026-12-19T16:55:36 - INFO:chemprop.cli.train - 
+     Summary of Test Data      
+┌───────┬─────────────────────┐
+│ Class │ Count/Percent label │
+├───────┼─────────────────────┤
+│   0.0 │             675/91% │
+│   1.0 │               68/9% │
+│   NaN │                0/0% │
+│ Total │          743/100.0% │
+└───────┴─────────────────────┘
+
+2026-12-19T16:55:36 - INFO:chemprop.cli.train - Caching training and validation datasets...
+2026-12-19T16:55:38 - INFO:chemprop.cli.train - No loss function was specified! Using class default: <class 'chemprop.nn.metrics.BCELoss'>
+2026-12-19T16:55:38 - INFO:chemprop.cli.train - MPNN(
+  (message_passing): BondMessagePassing(
+    (W_i): Linear(in_features=86, out_features=300, bias=False)
+    (W_h): Linear(in_features=300, out_features=300, bias=False)
+    (W_o): Linear(in_features=372, out_features=300, bias=True)
+    (dropout): Dropout(p=0.1, inplace=False)
+    (tau): ReLU()
+    (V_d_transform): Identity()
+    (graph_transform): GraphTransform(
+      (V_transform): Identity()
+      (E_transform): Identity()
+    )
+  )
+  (agg): NormAggregation()
+  (bn): Identity()
+  (predictor): BinaryClassificationFFN(
+    (ffn): MLP(
+      (0): Sequential(
+        (0): Linear(in_features=300, out_features=300, bias=True)
+      )
+      (1): Sequential(
+        (0): ReLU()
+        (1): Dropout(p=0.1, inplace=False)
+        (2): Linear(in_features=300, out_features=300, bias=True)
+      )
+      (2): Sequential(
+        (0): ReLU()
+        (1): Dropout(p=0.1, inplace=False)
+        (2): Linear(in_features=300, out_features=1, bias=True)
+      )
+    )
+    (criterion): BCELoss(task_weights=[[1.0]])
+    (output_transform): Identity()
+  )
+  (X_d_transform): Identity()
+  (metrics): ModuleList(
+    (0): BinaryAUROC()
+    (1): BCELoss(task_weights=[[1.0]])
+  )
+)
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+C:\Users\DS\miniconda3\envs\reinvent4\Lib\site-packages\lightning\pytorch\trainer\configuration_validator.py:70: You defined a `validation_step` but have no `val_dataloader`. Skipping val loop.
+You are using a CUDA device ('NVIDIA GeForce RTX 4060') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+C:\Users\DS\miniconda3\envs\reinvent4\Lib\site-packages\lightning\pytorch\callbacks\model_checkpoint.py:881: Checkpoint directory C:\Users\DS\deep-learning\final\experiment\ligand_based\chemprop\model\model_0\checkpoints exists and is not empty.
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Loading `train_dataloader` to estimate number of stepping batches.
+C:\Users\DS\miniconda3\envs\reinvent4\Lib\site-packages\lightning\pytorch\utilities\_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+C:\Users\DS\miniconda3\envs\reinvent4\Lib\site-packages\lightning\pytorch\trainer\connectors\data_connector.py:434: The 'train_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=27` in the `DataLoader` to improve performance.
+C:\Users\DS\miniconda3\envs\reinvent4\Lib\site-packages\lightning\pytorch\loops\fit_loop.py:321: The number of training batches (5) is smaller than the logging interval Trainer(log_every_n_steps=50). Set a lower value for log_every_n_steps if you want to see logs for the training epoch.
+Wrote config file to C:\Users\DS\deep-learning\final\experiment\ligand_based\chemprop\model\config.toml
+┌───┬─────────────────┬─────────────────────────┬────────┬───────┬───────┐
+│   │ Name            │ Type                    │ Params │ Mode  │ FLOPs │
+├───┼─────────────────┼─────────────────────────┼────────┼───────┼───────┤
+│ 0 │ message_passing │ BondMessagePassing      │  227 K │ train │     0 │
+│ 1 │ agg             │ NormAggregation         │      0 │ train │     0 │
+│ 2 │ bn              │ Identity                │      0 │ train │     0 │
+│ 3 │ predictor       │ BinaryClassificationFFN │  180 K │ train │     0 │
+│ 4 │ X_d_transform   │ Identity                │      0 │ train │     0 │
+│ 5 │ metrics         │ ModuleList              │      0 │ train │     0 │
+└───┴─────────────────┴─────────────────────────┴────────┴───────┴───────┘
+Trainable params: 408 K                                                        
+Non-trainable params: 0                                                        
+Total params: 408 K                                                            
+Total estimated model params size (MB): 1.634                                  
+Modules in train mode: 27                                                      
+Modules in eval mode: 0                                                        
+Total FLOPs: 0                                                                 
+Epoch 86/99 ----------------- 5/5 0:00:00 • 0:00:00 28.37it/s v_num: 1.000     
+                                                              train_loss_step: 
+                                                              0.006            
+                                                              train_loss_epoch:
+                                                              0.009            
+C:\Users\DS\miniconda3\envs\reinvent4\Lib\site-packages\lightning\pytorch\trainer\connectors\checkpoint_connector.py:149: `.predict(ckpt_path=None)` was called without a model. The best model of the previous `fit` call will be used. You can pass `.predict(ckpt_path='best')` to use the best model or `.predict(ckpt_path='last')` to use the last model. If you pass a value, this warning will be silenced.
+Restoring states from the checkpoint path at C:\Users\DS\deep-learning\final\experiment\ligand_based\chemprop\model\model_0\checkpoints\best-epoch=71-train_loss=0.01-v1.ckpt
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Loaded model weights from the checkpoint at C:\Users\DS\deep-learning\final\experiment\ligand_based\chemprop\model\model_0\checkpoints\best-epoch=71-train_loss=0.01-v1.ckpt
+C:\Users\DS\miniconda3\envs\reinvent4\Lib\site-packages\lightning\pytorch\trainer\connectors\data_connector.py:434: The 'predict_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=27` in the `DataLoader` to improve performance.
+Predicting ----------------------------------- 6/6 0:00:00 • 0:00:00 8.20it/s 
+2026-12-19T16:55:55 - INFO:chemprop.cli.train - Test Set results:
+2026-12-19T16:55:55 - INFO:chemprop.cli.train - test/roc: 0.9928322434425354
+2026-12-19T16:55:55 - INFO:chemprop.cli.train - Best model saved to 'C:\Users\DS\deep-learning\final\experiment\ligand_based\chemprop\model\model_0\best.pt'

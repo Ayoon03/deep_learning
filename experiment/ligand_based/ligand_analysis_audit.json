@@ -1,0 +1,104 @@
+{
+  "created_utc": "2026-12-19T08:24:09.990861+00:00",
+  "rdkit_version": "2026.09.2",
+  "seed": 20261219,
+  "conformer_protocol": "ETKDGv3, 50 requested, RMSD pruning 0.5 A, one thread; MMFF94 maxIters=2000; only status=0 converged conformers used for scores",
+  "conformers": {
+    "A01": {
+      "chembl_id": "CHEMBL5876157",
+      "requested_conformers": 50,
+      "converged_unique_conformers": 50,
+      "error": null,
+      "ETKDGv3_seed": 20261219,
+      "RMSD_pruning_A": 0.5,
+      "threads": 1,
+      "MMFF_variant": "MMFF94",
+      "MMFF_max_iterations": 2000
+    },
+    "A07": {
+      "chembl_id": "CHEMBL5988346",
+      "requested_conformers": 50,
+      "converged_unique_conformers": 39,
+      "error": null,
+      "ETKDGv3_seed": 20261219,
+      "RMSD_pruning_A": 0.5,
+      "threads": 1,
+      "MMFF_variant": "MMFF94",
+      "MMFF_max_iterations": 2000
+    },
+    "A09": {
+      "chembl_id": "CHEMBL6037818",
+      "requested_conformers": 50,
+      "converged_unique_conformers": 49,
+      "error": null,
+      "ETKDGv3_seed": 20261219,
+      "RMSD_pruning_A": 0.5,
+      "threads": 1,
+      "MMFF_variant": "MMFF94",
+      "MMFF_max_iterations": 2000
+    },
+    "A10": {
+      "chembl_id": "CHEMBL5814056",
+      "requested_conformers": 50,
+      "converged_unique_conformers": 48,
+      "error": null,
+      "ETKDGv3_seed": 20261219,
+      "RMSD_pruning_A": 0.5,
+      "threads": 1,
+      "MMFF_variant": "MMFF94",
+      "MMFF_max_iterations": 2000
+    },
+    "B10": {
+      "chembl_id": "CHEMBL4991561",
+      "requested_conformers": 50,
+      "converged_unique_conformers": 43,
+      "error": null,
+      "ETKDGv3_seed": 20261219,
+      "RMSD_pruning_A": 0.5,
+      "threads": 1,
+      "MMFF_variant": "MMFF94",
+      "MMFF_max_iterations": 2000
+    },
+    "deucravacitinib": {
+      "chembl_id": "CHEMBL4435170",
+      "requested_conformers": 50,
+      "converged_unique_conformers": 32,
+      "error": null,
+      "ETKDGv3_seed": 20261219,
+      "RMSD_pruning_A": 0.5,
+      "threads": 1,
+      "MMFF_variant": "MMFF94",
+      "MMFF_max_iterations": 2000
+    }
+  },
+  "failed_molecules": [],
+  "inputs": {
+    "experiment\\final_selection\\final_candidates_5.csv": "b58b28aa1d9c739c1f41a3f27e5767b3981cc1fbfa0b21cae51290c9562852a2",
+    "experiment\\activity_model\\jh2_scaffold_split.csv": "d2a6a062ed32cb0f8ae28156a11bc4a838b2f48c01bce29571288fbc4314d8a9",
+    "experiment\\activity_model\\enhancement\\strict_classifier_external_scores.csv": "5a6cf9be29b34b81ba6d177a0e8194115dca9d58e9f5fad797c2c514e6e8101b",
+    "experiment\\ligand_based\\reference\\ZSB_ideal.sdf": "492045619b80238dfc7195fd0d102af6bfbba165a17f0df204719dd1b835308f",
+    "experiment\\receptor\\8S9A_ZSB_A901.sdf": "84fd5e8e37ee78b25cd42c6031bf2eefef5f6fe1988dfb16e4782e2f14fc5017",
+    "experiment\\activity_model\\molecule_medians.csv": "11766325b1de0f32c2555745f77b79521d50d97aca333c4b47539ae753a2e950",
+    "experiment\\sources\\8S9A.pdb": "991e3904d3b144e3650c8d86339684f3a7a879a1ceaee1619101cb985b54ad95"
+  },
+  "ccd_source": "RCSB PDB Chemical Component Dictionary ZSB ideal SDF supplies atom/bond graph and bond orders; heavy-atom crystal coordinates from experiment/receptor/8S9A_ZSB_A901.sdf transferred after complete graph isomorphism; hydrogens added using RDKit",
+  "deucravacitinib_source": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL4435170.json",
+  "deucravacitinib_canonical_isotope_free_smiles": "[H]C([H])([H])NC(=O)c1nnc(NC(=O)C2CC2)cc1Nc1cccc(-c2ncn(C)n2)c1OC",
+  "evaluation_reuse": "Reused experiment/activity_model/enhancement/strict_classifier_external_scores.csv (4521 rows, 68 positive, 4453 assumed-negative), and existing jh2_scaffold_split.csv; no new split created.",
+  "pharm2d_reference": "447 unique JH2 actives for candidate max Tc; 312 original train-fold actives for unbiased all-evaluation scatter; Gobbi 2D pharmacophore fingerprint; no Morgan or docking values used as model inputs.",
+  "scatter_spearman_rho": 0.37971100719620493,
+  "scatter_output": "experiment/ligand_based/figures/morgan_vs_pharm2d.png",
+  "zsb_conformer_source": "8S9A crystal heavy-atom coordinates with CCD-restored graph; candidate conformers generated with ETKDGv3 and MMFF94.",
+  "caveats": [
+    "O3A is a ligand alignment score and does not establish binding or potency.",
+    "USRCAT score is a descriptor similarity to the CCD ideal ZSB conformation.",
+    "Pharm2D similarity is a structural pharmacophore comparison, not an activity prediction."
+  ],
+  "zsb_structure_validation": {
+    "ccd_to_pdb_heavy_atom_graph_isomorphism": true,
+    "heavy_atom_count": 34,
+    "hydrogen_atoms_added_from_ccd_chemistry": 24,
+    "heavy_atom_coordinates": "8S9A chain A, ZSB residue 901 crystal pose"
+  },
+  "figure_caption_source": "experiment/ligand_based/pharm2d/evaluation_4521_similarity.csv and experiment/ligand_based/pharm2d/candidate_similarity_for_scatter.csv"
+}
