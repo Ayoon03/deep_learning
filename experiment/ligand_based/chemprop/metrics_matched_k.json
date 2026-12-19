@@ -1,0 +1,34 @@
+{
+  "purpose": "Chemprop D-MPNN enrichment recomputed with the repository-wide top-k convention",
+  "convention": "selected_n = ceil(fraction * N); matches activity_model/enhancement/descriptor_only_baseline.json and model_review/README.md",
+  "reason": "metrics.json used floor (45 / 226); every other model in this repository uses ceil (46 / 227). Values computed under different k are not comparable in one table.",
+  "source_file": "common_evaluation_scored.csv",
+  "source_sha256": "eb4da9110b95f38351be42e0154088b72318bdcea8835004a0edf31458828fae",
+  "common_evaluation": {
+    "n": 4521,
+    "positives": 68,
+    "assumed_negatives": 4453,
+    "EF_1pct": {
+      "value": 62.14929667519182,
+      "selected_n": 46,
+      "expected_positive_hits": 43.0,
+      "recall": 0.6323529411764706,
+      "cutoff_score": 0.99435294,
+      "tied_at_cutoff": 1,
+      "tie_policy": "uniform expected hits",
+      "theoretical_ceiling": 66.48529411764706,
+      "ceiling_fraction": 0.9347826086956522
+    },
+    "EF_5pct": {
+      "value": 19.037639284788806,
+      "selected_n": 227,
+      "expected_positive_hits": 65.0,
+      "recall": 0.9558823529411765,
+      "cutoff_score": 0.008559217,
+      "tied_at_cutoff": 1,
+      "tie_policy": "uniform expected hits",
+      "theoretical_ceiling": 19.916299559471366,
+      "ceiling_fraction": 0.9558823529411765
+    }
+  }
+}
