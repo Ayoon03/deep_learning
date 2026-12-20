@@ -69,7 +69,32 @@ https://raw.githubusercontent.com/Ayoon03/deep_learning/main/
 | `experiment/ligand_based/usrcat/usrcat_scores.csv` | 행 수, deucravacitinib `USRCAT_max` | 6행, 0.2310 |
 | `experiment/ligand_based/pharm2d/pharm2d_max_tc.csv` | 행 수, B10 `max_tc_pharm2d` | 5행, 0.2191 |
 | `experiment/ligand_based/o3a/o3a_scores.csv` | 행 수, B10 `O3A_score` | 6행, 134.18 |
-| `experiment/final_selection/residue_contacts_5A.csv` | A01 행의 접촉 잔기 개수 | 세어서 본문 수치로 쓴다(지침에 적힌 숫자를 그대로 옮기지 않는다) |
+| `experiment/final_selection/residue_contacts_5A.csv` | 후보별 접촉 잔기 개수와 최근접 3개 | 아래 표와 정확히 같을 것 |
+
+**접촉 잔기는 반복해서 틀린 항목이다. 아래 기대값과 하나라도 다르면 보고서를 만들지 말고 멈춘다.**
+
+| 후보 | 5 Å 이내 접촉 잔기 수 | `min_distance_A` 오름차순 최근접 3개 |
+|---|---|---|
+| A01 | 25 | THR599 2.758 Å(O–OG1); GLU688 2.801 Å(N–O); ARG775 2.808 Å(O–NH2) |
+| A07 | 27 | GLU688 2.779 Å(N–O); VAL690 2.798 Å(N–O); LYS642 2.899 Å(O–NZ) |
+| A09 | 25 | ARG775 2.812 Å(O–NH2); GLU688 2.831 Å(N–O); THR599 2.890 Å(O–OG1) |
+| A10 | 27 | GLU688 2.798 Å(N–O); LYS642 2.827 Å(O–NZ); LEU595 2.958 Å(F–O) |
+| B10 | 25 | ARG775 2.713 Å(O–NH2); ASN734 2.799 Å(O–ND2); THR599 2.853 Å(O–OG1) |
+
+**개수가 후보마다 다르다. 25를 다섯 후보에 그대로 쓰면 A07과 A10이 틀린다.**
+
+이 값은 눈으로 세지 말고 아래를 실행해 얻는다. `min_distance_A`는 문자열이므로 반드시 `float`으로 바꿔 정렬한다. 문자열로 정렬하면 "10.2"가 "2.7"보다 앞에 와서 최근접 3개가 통째로 틀린다.
+
+      python3 -c "
+      import csv
+      from collections import defaultdict
+      rows=list(csv.DictReader(open('experiment/final_selection/residue_contacts_5A.csv',encoding='utf-8-sig')))
+      d=defaultdict(list)
+      for r in rows: d[r['candidate_label']].append(r)
+      for k in ['A01','A07','A09','A10','B10']:
+          v=sorted(d[k], key=lambda r: float(r['min_distance_A']))
+          print(k, len(v), '|', '; '.join('%s%s %.3f A(%s-%s)'%(x['residue_name'],x['residue_number'],float(x['min_distance_A']),x['closest_ligand_element'],x['closest_receptor_atom']) for x in v[:3]))
+      "
 
 **위 두 파일은 5절 구조 서술의 유일한 근거다. 1절에서 읽은 내용을 그대로 들고 가서 쓴다.** 여기서 확인한 뒤에도 SMILES를 보고 고리 이름을 다시 추측하면 안 된다.
 
@@ -99,6 +124,7 @@ https://raw.githubusercontent.com/Ayoon03/deep_learning/main/
 
 표 다섯 개·80행, 그림 열 개(문서 안 이미지 파일 12개), 한계 절 1,200자 기준은 유지한다. 범위 안이더라도 8절의 간결성 규칙을 적용한다. 수치와 캡션 출처, 한계, 부록 검산 로그는 지우지 않는다.
 
+**`문턱값·기준` 열은 원본 CSV의 `threshold` 값을 그대로 옮기지 않고 다듬어 쓴다.** `final_funnel.csv`와 `expansion_funnel.csv`의 `threshold` 열에는 `교수님 예측 logS ≥ -5.4070321554440035`처럼 금지어와 긴 소수가 들어 있다. 표에 넣기 전에 `교수님`을 `배포 용해도 모델`로 바꾸고, 소수는 셋째 자리로 줄여 `배포 용해도 모델 예측 logS ≥ −5.407`로 적는다. ADMET 단계의 `≤ 98.25513765025204`, `≥ 1.7448623497479616`도 `≤ 98.26`, `≥ 1.74`로 줄인다. 원본 값을 그대로 옮기면 표가 한 줄에 들어가지 않고 금지어가 그대로 실린다.
 1. **21단계 깔때기 표는 세 열로만 만든다: `단계 이름`, `남은 수`, `문턱값·기준`.** `부모 단계`(input, valid, ro5, A_pool 같은 내부 식별자), `단위`, `제외 수` 열은 넣지 않는다. 내부 식별자는 읽는 사람에게 정보를 주지 않으면서 다른 열을 좁혀 줄바꿈을 만들고, 제외 수는 남은 수의 차이로 알 수 있으며, 세는 단위는 표 아래 한 줄로 설명하면 된다. 세 열이면 각 행이 한 줄에 들어가 표가 한 쪽 남짓으로 줄고 21단계 기록은 그대로 남는다. 단계 번호는 행 머리에 `1`, `2`처럼 붙이되 별도 열로 만들지 않는다.
 
    읽기 쉽게 다음을 함께 적용한다.
@@ -108,7 +134,7 @@ https://raw.githubusercontent.com/Ayoon03/deep_learning/main/
    - **단계 이름은 20자 이내로 줄인다.** 예: "원본 canonical 구조 중복 제거" → "canonical 중복 제거", "병렬 대조군: 유사도 상위 5,000" → "유사도 상위 대조군".
    - 문턱값 열은 기호로 짧게 쓴다. 예: "MW>500, cLogP>5, HBD>5, HBA>10 중 1개 이하 위반" → "Ro5 위반 ≤ 1".
 2. **파일 경로 목록 표를 따로 만들지 않는다.** 모든 그림과 표의 캡션에 이미 출처 경로가 붙어 있고 부록 검산 목록에도 파일이 나오므로, 같은 경로를 모은 별도 표는 중복이다. 8절은 데이터베이스 접근자와 주소만 담는다.
-3. 질환과 타겟 절의 포켓 주변 잔기 목록을 본문 한 줄로 내린다. **잔기 개수는 `experiment/final_selection/residue_contacts_5A.csv`에서 A01 행을 세어 쓰고, 그림 캡션에 적힌 개수와 같은지 확인한다.** 본문과 그림이 다른 개수를 말하면 안 된다.
+3. 질환과 타겟 절의 포켓 주변 잔기 목록을 본문 한 줄로 내린다. **잔기 개수는 A01 기준 25개다.** 1절 검산 표의 값을 그대로 쓰고, 그림 캡션에 적힌 개수와 같은지 확인한다. 본문과 그림이 다른 개수를 말하면 안 된다. **잔기 이름을 나열할 때 목록을 중간에서 끊지 않는다.** 25개를 다 적거나, 길면 최근접 몇 개만 적고 "그 밖에 N개"로 닫는다. 17개만 적어 놓고 "17개다"라고 쓰면 실제 개수를 틀리게 보고하는 것이다.
 4. 3절과 4절에서 같은 내용을 두 번 설명한 곳이 있으면 한쪽을 지운다.
 5. 그래도 그림 앞에 빈 공간이 남으면, 4절의 높이 상한을 100mm에서 85mm로 낮춰 다시 넣는다. 너비를 임의로 정하지 말고 높이 기준으로만 줄인다.
 6. 부록 검산 로그에서 항목 밖의 설명 문장을 줄인다. 검산 항목은 모두 남긴다.
@@ -172,7 +198,7 @@ https://raw.githubusercontent.com/Ayoon03/deep_learning/main/
    - 구조 설명은 **최종 후보 5개 전부에 후보당 한 문단씩** 쓴다. `final_candidates_5.csv`의 `affinity` 오름차순으로 배열하고, 동률이면 `ligand_efficiency_docking`이 높은 후보를 먼저 쓴다. 두 열을 각각 정렬해 순위를 확인하고, 순위를 언급할 때는 실제 값에 맞춰 "affinity 2위", "LE 최상위"처럼 쓴다. A 계열 네 후보를 가리킬 때는 "A01·A07·A09·A10"으로 네 라벨을 모두 적는다. "A01~A10" 같은 범위 표기는 A07이 빠진 것처럼 보이므로 쓰지 않는다. 한 후보에만 있는 작용기(예: A01의 아제티딘, A09의 피페라진, A10의 모르폴린)를 A 계열 공통 특징처럼 적지 않는다. 공통으로 적을 수 있는 것은 네 후보 작용기 집합의 교집합뿐이다.
    - 각 문단은 3~4문장으로 제한한다. 모든 구조값은 `experiment/final_selection/structure_features.csv`에서 `candidate_label` 행을 먼저 맞춘 뒤 읽는다. 분자량(`molecular_weight`), 중원자 수(`heavy_atoms`), 고리 수와 크기(`ring_count`, `ring_sizes`), 방향족 고리 수(`aromatic_rings`), HBD, HBA, cLogP를 넣고, 작용기는 `functional_groups_detected`에 있는 이름만 쓴다.
    - **방향족 고리 수를 쓸 때 `aromatic_rings`와 `ring_count`를 비교한 뒤 문장을 만든다.** 두 값이 같을 때만 "고리 N개가 모두 방향족"이라고 쓸 수 있고, 다르면 "고리 N개 중 방향족은 M개"라고 쓴다. 같은 문단에 피페리딘·피페라진·모르폴린·아제티딘처럼 포화 고리 작용기를 적어 놓고 모두 방향족이라고 쓰면 모순이다. 다섯 후보 모두 이 대조를 거친다.
-   - 각 후보 문단에는 `experiment/final_selection/residue_contacts_5A.csv`에서 해당 후보 행을 `min_distance_A` 오름차순으로 정렬해 가장 가까운 잔기 3개를 거리(Å), `closest_ligand_element`, `closest_receptor_atom`과 함께 쓴다. `contact_definition`에 적힌 대로 이는 **5 Å 이내 중원자 접촉**이며, 수소결합·π 상호작용 등 결합 유형은 주장하지 않는다.
+   - 각 후보 문단에는 `experiment/final_selection/residue_contacts_5A.csv`에서 **`candidate_label`로 먼저 행을 거른 뒤**, `min_distance_A`를 `float`으로 바꿔 오름차순 정렬해 가장 가까운 잔기 3개를 거리(Å, 소수 셋째 자리), `closest_ligand_element`, `closest_receptor_atom`과 함께 쓴다. **1절 검산 표의 다섯 줄이 정답이므로 그 값과 글자 하나까지 같아야 한다.** 다섯 후보에 같은 잔기 조합을 돌려쓰지 않는다. 직전 판에서 A01만 맞고 A07·A09·A10·B10이 모두 틀렸으며, 네 후보에 THR599·GLU688을 기계적으로 반복해 넣은 것이 원인이었다. 후보마다 최근접 잔기가 다르다: A07과 A10은 GLU688이 첫째이고, A09와 B10은 ARG775가 첫째다. `contact_definition`에 적힌 대로 이는 **5 Å 이내 중원자 접촉**이며, 수소결합·π 상호작용 등 결합 유형은 주장하지 않는다.
    - 다섯 후보 문단 뒤에 후보 간 비교 문단을 하나 둔다. `pairwise_tanimoto.csv`에서 A01·A07·A09·A10 사이 유사도(0.51~0.75)와 각 A 후보-B10 유사도(0.13~0.19)를 읽어 두 계열로 구분한다. 네 A 후보의 `functional_groups_detected` 집합 교집합을 계산해 공통 작용기를, B10 작용기 집합에서 네 A 후보 작용기 집합의 합집합을 뺀 차집합을 계산해 B10에만 있는 작용기를 쓴다.
     - 포켓 그림은 그림 7(A01)과 그림 8(B10)만 유지한다. 나머지 세 후보의 접촉 정보도 해당 후보 본문 문단에 쓴다. 그림은 열 개, 표는 다섯 개를 유지하고 늘리지 않는다. 표 5의 점수·물성 값은 본문에 반복하지 않는다.
     - **리간드 기반 지표를 별도 표로 만들지 않고 표 5에 합친다.** 표 5는 최대 여덟 열로 구성한다: `후보 | 도킹·LE | 최대 Tc(Morgan) | USRCAT(vs ZSB) | O3A 점수·정렬 RMSD | 최대 Tc(파마코어) | logS | DILI 백분위`. `도킹·LE` 셀에는 affinity, CNNscore, CNNaffinity, LE를 그 순서대로 넣고, `O3A 점수·정렬 RMSD` 셀에는 점수와 Å 단위 RMSD를 넣는다. 나머지 지표는 각각 별도 열로 둔다. 표 아래 한 줄에서 묶음 셀의 값 순서와 단위를 정의한다. 최종 후보 5개와 deucravacitinib 대조 행을 포함하며, 값은 `experiment/ligand_based/`의 단계별 결과 파일에서 읽는다.
@@ -434,7 +460,8 @@ Chemprop EF는 `metrics.json`의 계산 정의 및 저장값을 그대로 옮긴
 - **저장한 DOCX 안에 `w:line="0"`이 하나라도 있으면 실패다.** 줄간격이 0으로 들어간 것이므로 1.0줄로 고치고 다시 저장한다. 쪽수가 20을 크게 넘으면 대개 이 문제다
 - 5개 후보가 각각 한 번씩만 설명됐는지, 순위 설명이 실제 순위와 맞는지
 - **5개 후보 전부에 대해 구조 서술의 작용기 이름과 분자량이 `structure_features.csv`의 해당 후보 행에 실제로 있는 값인지 한 글자씩 대조한다.** 그 파일에 없는 이름이 하나라도 있으면 지우고 다시 쓴다
-- 접촉 잔기 이름과 거리(Å)가 `residue_contacts_5A.csv`의 해당 후보 행과 일치하는지 대조한다
+- **접촉 잔기 대조(필수).** 다섯 후보 문단의 잔기 이름·번호·거리를 1절 검산 표의 다섯 줄과 한 글자씩 대조한다. 하나라도 다르면 그 문단을 고쳐 다시 저장한다. 2.3절의 잔기 개수가 25인지도 함께 확인한다. A01만 맞고 나머지가 틀리는 일이 반복됐으므로 A01을 맞혔다고 넘어가지 않는다
+- **표 4에 `교수님`과 긴 소수(`-5.4070321554440035`, `98.25513765025204`, `1.7448623497479616`)가 남아 있지 않은지 문자열로 검색한다. 하나라도 있으면 4절의 다듬기 규칙대로 고쳐 다시 저장한다**
 - 보고서에 'HCNscore', 'CNN score' 같은 변형 없이 'CNNscore'로만 적혔는지 검색한다.
 - 작용기 이름을 본문·그림 캡션·표 캡션에서 모두 뽑아 `structure_features.csv`의 `functional_groups_detected` 값과 대조한다. 그 파일에 없는 이름이 하나라도 있으면 지운다.
 - 백분율과 배수를 쓴 모든 문장에서 계산에 쓴 두 값을 찾아 직접 나눠 검산한다.
